@@ -1,4 +1,0 @@
-- Student
-  - [Account Creation](https://github.com/edurange/edurange-flask/wiki/Student---Account-Creation)
-- Dev
-- Instructor

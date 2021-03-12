@@ -1,0 +1,11 @@
+- Dev
+  - [Database Guide](https://github.com/edurange/edurange-flask/wiki/Dev---Database-Guide)
+  - [File system Guide](https://github.com/edurange/edurange-flask/wiki/Dev---File-system-Guide)
+- Instructor
+  - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Page-Guide)
+  - [Scenario Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Scenario-Guide)
+  - [Student groups Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Student-groups-Guide)
+- Student
+  - [Account Creation](https://github.com/edurange/edurange-flask/wiki/Student---Account-Creation)
+  - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Student---Page-Guide)
+  - [Scenario Guide](https://github.com/edurange/edurange-flask/wiki/Student---Scenario-Guide)
