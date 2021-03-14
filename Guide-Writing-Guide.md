@@ -56,7 +56,7 @@ The following example shows the format that will be properly rendered by EDURang
 
 > `# Scenario Title Section`           <br>
 > `\n`                                 <br>
-> `[Optioal title section content]`    <br>
+> `[Optional title section content]`   <br>
 > `\n`                                 <br>
 > `---`                                <br>
 > `\n`                                 <br>
