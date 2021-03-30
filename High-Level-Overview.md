@@ -6,7 +6,7 @@ This is a reference guide for new developers who want to understand how the proj
 
 ### High level 
 
-Edurange is a self-contained cybersecurity platform. Instructors can use the web portal to assign work (scenarios) to groups of students. Each of the scenarios are designed to teach students cyber-security related topics.
+Edurange is a self-contained cybersecurity learning platform. Instructors can use the web portal to assign work (scenarios) to groups of students. Each of the scenarios are designed to teach students cyber-security related topics.
 
 Edurange is made from several components: Node.js, Webpack, Python, Python-flask, Postgresql, Redis, Celery, Flower, Docker, Terraform, and shell scripts.
 
