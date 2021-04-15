@@ -17,5 +17,5 @@
   - [Total Recon](https://github.com/edurange/edurange-flask/wiki/Scenarios---Total-Recon)
   - [Strace](https://github.com/edurange/edurange-flask/wiki/Scenarios---Strace)
   - [Elf Infection](https://github.com/edurange/edurange-flask/wiki/Scenarios---Elf-Infection)
-  - [Treasure Hunt](https://github.com/edurange/edurange-flask/wiki/Scenarios---Total-Recon)
+  - [Treasure Hunt](https://github.com/edurange/edurange-flask/wiki/Scenarios---Treasure-Hunt)
   - [Web Fu](https://github.com/edurange/edurange-flask/wiki/Scenarios---Web-Fu)
