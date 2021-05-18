@@ -29,10 +29,10 @@ Auxiliary modules – the programs that can perform fuzzing, scanning, and sniff
 
 At the end of this scenario, the participants will:
 
-Be able to perform network reconnaissance, server enumeration, port and service enumeration using nmap to identify a vulnerable Linux server on an isolated network;
-Be able to run the Metasploit framework on a Linux virtual machine;
-Be able to identify a relevant exploit to use to gain command line access to a Linux server;
-Locate and hash any of the following cards: joker, 2 of spades, 10 of spades, king of spades, 6 of clubs, 8 of clubs, 10 of clubs, ace of clubs, 3 of hearts, 5 of hearts, 8 of hearts, 5 of diamonds, 7 of diamonds, 9 of diamonds.
+- Be able to perform network reconnaissance, server enumeration, port and service enumeration using nmap to identify a vulnerable Linux server on an isolated network;
+- Be able to run the Metasploit framework on a Linux virtual machine;
+- Be able to identify a relevant exploit to use to gain command line access to a Linux server;
+- Locate and hash any of the following cards: joker, 2 of spades, 10 of spades, king of spades, 6 of clubs, 8 of clubs, 10 of clubs, ace of clubs, 3 of hearts, 5 of hearts, 8 of hearts, 5 of diamonds, 7 of diamonds, 9 of diamonds.
 ###Instructions
 
 Connect to the VM via your instructor’s directions, or as displayed on your EDURange account.
