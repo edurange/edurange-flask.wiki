@@ -49,3 +49,10 @@ SERVICE/VERSION DETECTION:
            be applied. The higher the number, the more likely it is the
 
 ---
+### potential walkthrough guides for reference:
+https://www.hackingarticles.in/comprehensive-guide-on-metasploitable-2/
+https://bluestarcyber.com/metasploitable-two-my-walkthrough/
+https://metaspolitable2.wordpress.com/2017/10/06/first-blog-post/
+
+
+
