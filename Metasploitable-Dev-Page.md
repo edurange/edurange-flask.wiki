@@ -26,3 +26,25 @@
    - how does one learn which exploits are which in the first place?
 
 ---
+
+### suggested nmap scans
+
+SERVICE/VERSION DETECTION:
+  `-sV`: Probe open ports to determine service/version info
+  `--version-intensity <level>`: Set from 0 (light) to 9 (try all probes)
+
+
+`--version-trace` (Trace version scan activity)
+           This causes Nmap to print out extensive debugging info about what
+           version scanning is doing. It is a subset of what you get with
+           `--packet-trace`.
+
+
+`--version-intensity` intensity (Set version scan intensity)
+           When performing a version scan (`-sV`), Nmap sends a series of
+           probes, each of which is assigned a rarity value between one and
+           nine. The lower-numbered probes are effective against a wide
+           variety of common services, while the higher-numbered ones are
+           rarely useful. The intensity level specifies which probes should
+           be applied. The higher the number, the more likely it is the
+
