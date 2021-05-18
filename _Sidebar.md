@@ -20,3 +20,4 @@
   - [Treasure Hunt](https://github.com/edurange/edurange-flask/wiki/Scenarios---Treasure-Hunt)
   - [Web Fu](https://github.com/edurange/edurange-flask/wiki/Scenarios---Web-Fu)
   - [Old Metasploitable Guide](https://github.com/edurange/edurange-flask/wiki/Old-Metasploitable-Guide)
+  - [Metasploitable Dev Page](https://github.com/edurange/edurange-flask/wiki/Metasploitable-Dev-Page)
