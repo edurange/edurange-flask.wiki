@@ -51,9 +51,9 @@ SERVICE/VERSION DETECTION:
 ---
 ### potential walkthrough guides for reference:
 https://www.hackingarticles.in/comprehensive-guide-on-metasploitable-2/
-https://bluestarcyber.com/metasploitable-two-my-walkthrough/
+
 https://metaspolitable2.wordpress.com/2017/10/06/first-blog-post/
 https://matrixlabsblog.wordpress.com/2019/04/02/metasploitable-2-full-walkthrough/
-
+https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 
 
