@@ -1,10 +1,10 @@
-##Metasploitable
+## Metasploitable
 
-###Description
+### Description
 
 Metasploitable poses the challenge of identifying a vulnerable server, enumerating the services and ports, and using the Metasploit Framework to gain access to the server. Finally, you will locate and exfiltrated capture the flag target cards and provide the hashes of the image files for scoring.
 
-###Background
+### Background
 
 Identifying servers on your network and determining their vulnerabilities is an important skill for penetration testers and system administrators. Using tools, like nmap and the Metasploit Framework, you can learn about the threats to your servers.
 
@@ -25,7 +25,7 @@ Payloads – the code that can be run on a target that has been compromised. MSF
 
 Auxiliary modules – the programs that can perform fuzzing, scanning, and sniffing. MSF currently has > 1,000 auxiliary modules.
 
-###Learning Objectives
+### Learning Objectives
 
 At the end of this scenario, the participants will:
 
@@ -33,13 +33,14 @@ At the end of this scenario, the participants will:
 - Be able to run the Metasploit framework on a Linux virtual machine;
 - Be able to identify a relevant exploit to use to gain command line access to a Linux server;
 - Locate and hash any of the following cards: joker, 2 of spades, 10 of spades, king of spades, 6 of clubs, 8 of clubs, 10 of clubs, ace of clubs, 3 of hearts, 5 of hearts, 8 of hearts, 5 of diamonds, 7 of diamonds, 9 of diamonds.
-###Instructions
+
+### Instructions
 
 Connect to the VM via your instructor’s directions, or as displayed on your EDURange account.
 
 Begin the process by getting information about the VM that you are connecting to using ssh. Commands that might be helpful include ifconfig, hostname, netstat, uname, etc. Once you have gained knowledge about your VM you need to look on the closed network (10.0.*) to find any other VMs that are potential targets. Use nmap to scan the network and find the available servers. Once you have identified the available servers you then need to gain additional information about the server including open ports, services running on those ports, versions of software running on those ports. Again, you can use nmap to perform all these actions. Once you have detailed as much information about the target as possible, you can turn to the Metasploit Framework to identify potential exploits and breach the server.
 
-###Typical process:
+### Typical process:
 
 Gain info about your virtual machine (Linux commands)
 Identify the servers on the network segment (nmap).
@@ -65,7 +66,7 @@ Below are some examples of searches you might perform:
 
       msf5> search mysql -- returns exploits, auxiliary modules, and payloads
 
-####Other key MSF commands: #####(commands are in bold, arguments highlighted)
+#### Other key MSF commands: #####(commands are in bold, arguments highlighted)
 
       msf5 > use auxiliary/scanner/ftp/ftp_version
 
@@ -98,9 +99,9 @@ You can also run some Linux commands while in the msfconsole including: pwd, ls,
 
 Also, once you are using an exploit that gains you access to a server, you can try to run OS commands to get additional information.
 
-###Hints
+### Hints
 
-####Using nmap:
+#### Using nmap:
 
 nmap -sn 10.0.0-100.0-100
 
@@ -112,17 +113,20 @@ Output includes port, state, service, version for TCP ports, and MAC address.
 nmap -sT -sV -sC -v -p <ports-to-scan> --reason --open <ip-address>
 
 Output includes specific ports, states, services, and versions of software for TCP ports for the specified ip-address.
-####Gaining access:
+
+#### Gaining access:
 
 FTP and ssh are great avenues for accessing the system.
 Using an ssh_login scanner is a great way to attempt passwords to gain access.
 Use a SQL injection to attack a website on the target using lynx (a text browser).
-####Escalation:
+
+#### Escalation:
 
 Gain access to the server and get a dump of the /etc/passwd file to identify users.
 Use the ssh_login scanner to attempt typical passwords.
 Get access to the /etc/shadow file to identify password hashes.
-####SQL Injection:
+
+#### SQL Injection:
 
 There are typical attacks that can be used to enumerate the users on the system. (And other info if you are diligent!). Do some Google searches for SQL injection!
 Incorrectly filtered escape characters Wikipedia Reference :
@@ -150,7 +154,7 @@ If this code were to be used in an authentication procedure then this example co
 It is also possible to use the UNION SELECT to pull data from database tables using (for example):
       ' OR 1=1 UNION SELECT null,null,username,password FROM users#
 
-####File work:
+#### File work:
 
 Files may be txt, zip, wav, pcapng! And some may be hidden inside files! Some may be hidden in super-secret directories and not named like a card!
 Some of the files can be hashed as is to get the answer. Some, however, require some work.
