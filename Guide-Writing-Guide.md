@@ -1,5 +1,3 @@
-__DRAFT__
-
 # Writing Guides
 ---
 
