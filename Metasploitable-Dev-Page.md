@@ -22,7 +22,7 @@
 ### questions:
    - how do we let students know which ports / services to try and exploit and which to ignore?
    - mh.splt sometimes has multiple exploits for certain services, how do we guide students to the intended exploit? 
-   -Should we guide students to one exploit for a service or should we expand the exercise to use all exploits for a given service?
+   - should we guide students to one exploit for a service or should we expand the exercise to use all exploits for a given service?
    - how does one learn which exploits are which in the first place?
 
 ---
