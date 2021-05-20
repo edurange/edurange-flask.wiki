@@ -7,8 +7,7 @@
       - give them a target to scan
       - get the student to recognize which ports are vulnerable and which are not?
 
-   - exploit vulnerabilities using metasploit
-  	- msfconsole
+   - exploit vulnerabilities using metasploit- msfconsole
 	- search [vuln]
 	- use [exploit path]
 	- options
