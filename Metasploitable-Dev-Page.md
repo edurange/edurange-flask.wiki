@@ -18,6 +18,7 @@
 
    - exploit vulnerabilities using metasploit
       - msfconsole
+      - help
       - search [vuln]
       - use [exploit path]
       - options
