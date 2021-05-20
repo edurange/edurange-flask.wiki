@@ -1,6 +1,15 @@
 # Created Metasploitable Dev Page
 
 ---
+
+## draft learning objectives
+   - Learn to identify which services running on open ports are exploitable vulnerabilities.
+   - Learn which exploits provided by the metasploitable framework to use.
+   - Learn to use the metasploit framework to exploit a vulnerable service.
+   - [?] Learn how the present vulnerabilities work and how they can be fixed or avoided.
+
+---
+
 ## predrafted steps and questions
 ### steps:
    - find the vulnerabilities
