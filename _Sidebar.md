@@ -2,7 +2,7 @@
   - [Database Guide](https://github.com/edurange/edurange-flask/wiki/Dev---Database-Guide)
   - [File system Guide](https://github.com/edurange/edurange-flask/wiki/Dev---File-system-Guide)
   - [High Level Overview](https://github.com/edurange/edurange-flask/wiki/High-Level-Overview)
-  - [Scenario Guide Creation Guide]
+  - [Scenario Guide Creation Guide](https://github.com/edurange/edurange-flask/wiki/Guide-Writing-Guide)
 - Instructor
   - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Page-Guide)
   - [Scenario Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Scenario-Guide)
