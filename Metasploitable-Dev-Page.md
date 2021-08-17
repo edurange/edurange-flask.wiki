@@ -133,7 +133,7 @@ https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 ---
 ---
 
-### Metasploitable 2
+### Metasploitable 2 Services
 
 | Port  | Service      | Identified          |
 |-------|--------------|---------------------|
@@ -183,7 +183,7 @@ https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 
 ---
 
-### Metasploitable 3
+### Metasploitable 3 Services
 
 | Port | Service     | Identified            | Path        |
 |------|-------------|-----------------------|-------------|
