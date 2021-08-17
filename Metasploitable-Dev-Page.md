@@ -1,76 +1,76 @@
 # Created Metasploitable Dev Page
 
 ---
----
-> # drafted sections
+<!---->
+<!--> # drafted sections-->
 
-## learning objectives
-   - Learn to identify which services running on open ports are exploitable vulnerabilities.
-   - Learn which exploits provided by the metasploitable framework to use.
-   - Learn to use the metasploit framework to exploit a vulnerable service.
-   - [?] Learn how the present vulnerabilities work and how they can be fixed or avoided.
-
----
-
-<h2 class="colH3"> Basic Metasploit Commands </h2>
-
-> Square brackets indicate the command input.
-
-- `msfconsole`: opens the Metasploit shell, which allows for Metasploit commands to be run.
-
-- `help`: when used alone, shows the possible options; when used with a command as input, shows information on the specified command.
-
-- `search [search_term]`: searches the Metasploit vulnerability database and returns the available exploit module names.
-
-- `use [module_name]`: tells Metasploit which exploit is being used.
-
-- `back`: tells Metasploit to stop using the current exploit.
-
-- `options`: shows the options that can be set for the exploit currently in use. (NOTE: some options are required for the exploit to be run.)
-
-- `set [option] [value]`: sets the given option to the given value for the exploit currently in use.
-
-- `exploit`: tells Metasploit to try to run the current exploit.
-
-- `exit`: can be used to exit the Metasploit command line and return to the bash shell (`quit` can be used for the same purpose).
-
-> Note: options such as RHOSTS which holds information for the target ip address will likely have to be set for each exploit used.
-
-### Example use of Metasploit
-
-The following is an example use of the metasploit framework that has been generalized to show how the given commands can be used.
+<!--## learning objectives-->
+   <!-- Learn to identify which services running on open ports are exploitable vulnerabilities.-->
+   <!-- Learn which exploits provided by the metasploitable framework to use.-->
+   <!-- Learn to use the metasploit framework to exploit a vulnerable service.-->
+   <!-- [?] Learn how the present vulnerabilities work and how they can be fixed or avoided.-->
 
 ---
 
-## Services
+<!--<h2 class="colH3"> Basic Metasploit Commands </h2>-->
 
-The following is a list of the types of vulnerable services provided by Metasploitable
+<!--> Square brackets indicate the command input.-->
 
-- A compiler
+<!-- `msfconsole`: opens the Metasploit shell, which allows for Metasploit commands to be run.-->
 
-- An internet relay chat (irc)
+<!-- `help`: when used alone, shows the possible options; when used with a command as input, shows information on the specified command.-->
 
-- Two file transfer protocols (ftp)
+<!-- `search [search_term]`: searches the Metasploit vulnerability database and returns the available exploit module names.-->
 
-- An http service (php_cgi)
+<!-- `use [module_name]`: tells Metasploit which exploit is being used.-->
 
-- An sql database
+<!-- `back`: tells Metasploit to stop using the current exploit.-->
 
----
+<!-- `options`: shows the options that can be set for the exploit currently in use. (NOTE: some options are required for the exploit to be run.)-->
 
-## Information
+<!-- `set [option] [value]`: sets the given option to the given value for the exploit currently in use.-->
 
-Once you have logged into the attacker machine, the target machine can be accessed using the keyword `target` instead of using an IP Address.
+<!-- `exploit`: tells Metasploit to try to run the current exploit.-->
 
-It is recommended that when you scan the target machine, to scan all ports from 0 to 65535. Once you have identified the open ports you can narrow down the range of ports that you scan.
+<!-- `exit`: can be used to exit the Metasploit command line and return to the bash shell (`quit` can be used for the same purpose).-->
 
-When you scan the target machine you should see 15 open ports.
+<!--> Note: options such as RHOSTS which holds information for the target ip address will likely have to be set for each exploit used.-->
 
-When looking for exploits to use on a service, we highly recommend that you only try exploits that are ranked `excellent`.
+<!--### Example use of Metasploit-->
+
+<!--The following is an example use of the metasploit framework that has been generalized to show how the given commands can be used.-->
+
+<!---->
+
+<!--## Services-->
+
+<!--The following is a list of the types of vulnerable services provided by Metasploitable-->
+
+<!-- A compiler-->
+
+<!-- An internet relay chat (irc)-->
+
+<!-- Two file transfer protocols (ftp)-->
+
+<!-- An http service (php_cgi)-->
+
+<!-- An sql database-->
+
+<!---->
+
+<!--## Information-->
+
+<!--Once you have logged into the attacker machine, the target machine can be accessed using the keyword `target` instead of using an IP Address.-->
+
+<!--It is recommended that when you scan the target machine, to scan all ports from 0 to 65535. Once you have identified the open ports you can narrow down the range of ports that you scan.-->
+
+<!--When you scan the target machine you should see 15 open ports.-->
+
+<!--When looking for exploits to use on a service, we highly recommend that you only try exploits that are ranked `excellent`.-->
 
 
----
----
+<!---->
+<!---->
 
 ## predrafted steps and questions
 ### steps:
@@ -130,4 +130,63 @@ https://matrixlabsblog.wordpress.com/2019/04/02/metasploitable-2-full-walkthroug
 
 https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 
+---
+---
+
+### Metasploitable 2
+
+| Port  | Service      | Identified          |
+|-------|--------------|---------------------|
+|   21  | ftp          | vsftpd              |
+|       |              |                     |
+|   22  | ssh          |                     |
+|   23  | telnet       |                     |
+|   25  | smtp         |                     |
+|   53  | domain       |                     |
+|   80  | http         |                     |
+|  111  | rpcbind      |                     |
+|       |              |                     |
+|  139  | netbios-ssn  | samba               |
+|  445  | microsoft-ds | samba               |
+|       |              |                     |
+|  512  | exec         | r services          |
+|  513  | login        | r services          |
+|  514  | shell        | r services          |
+|       |              |                     |
+| 1099  | rmiregistry  |                     |
+|       |              |                     |
+| 1524  | ingreslock   |                     |
+|       |              |                     |
+| 2049  | nfs          | network file system |
+|       |              |                     |
+| 2121  | ccproxy-ftp  | ccproxy ftp server  |
+|       |              |                     |
+| 3306  | mysql        |                     |
+|       |              |                     |
+| 3632  | distccd      |                     |
+|       |              |                     |
+| 5432  | postgresql   |                     |
+|       |              |                     |
+| 5900  | vnc          |                     |
+| 6000  | X11          |                     |
+|       |              |                     |
+| 6667  | irc          | unrealircd          |
+|       |              |                     |
+| 6697  | unknown      |                     |
+| 8009  | ajp13        |                     |
+| 8180  | unknown      |                     |
+| 8787  | unknown      |                     |
+| 39292 | unknown      |                     |
+| 43729 | unknown      |                     |
+| 44813 | unknown      |                     |
+| 55852 | unknown      |                     |
+
+---
+
+### Metasploitable 3
+
+| Port | Service | Identified | Path       |
+|------|---------|------------|------------|
+|   21 | ftp     | proftpd    | etc/init.d |
+|   22 |
 
