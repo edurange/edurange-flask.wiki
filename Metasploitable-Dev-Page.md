@@ -185,8 +185,43 @@ https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 
 ### Metasploitable 3
 
-| Port | Service | Identified | Path       |
-|------|---------|------------|------------|
-|   21 | ftp     | proftpd    | etc/init.d |
-|   22 |
+| Port | Service     | Identified            | Path        |
+|------|-------------|-----------------------|-------------|
+|   21 | ftp         | proftpd               | /etc/init.d |
+|   22 | ssh         | openssh               | /etc/init.d |
+|   80 | http        | apache 2              | /etc/init.d |
+|   80 | http ?      | drupal                |             |
+|   80 | http ?      | phpmyadmin            |             |
+|  445 | netbios-ssn | samba                 | /etc/init.d |
+|  631 | ipp         | cups                  | /etc/init.d |
+| 3000 | ppp         | user-level ppp daemon | /etc/init.d |
+| 3306 | mysql       | mysql                 | /etc/init.d |
+| 3500 | http        | webrick               |             |
+| 6697 | irc         | unrealircd            | /etc/init.d |
+| 8080 | http ?      | apache continuum      |             |
+| 8181 | http        | webrick               |             |
 
+#### Possible Service Paths:
+
+- Drupal:
+    - ./var/www/html/drupal
+    - ./var/lib/mysql-default/drupal
+
+- phpMyAdmin:
+    - ./var/www/html/phpmyadmin
+    - ./usr/local/php
+    - ./usr/local/lib/php
+    - ./usr/local/include/php
+    - ./usr/local/bin/php
+    - ./var/www/html/drupal/modules/php
+
+- WEBrick:
+    - ./usr/lib/ruby/1.9.1/webrick
+    - ./usr/lib/ruby/2.3.0/webrick
+    - ./opt/chef/embedded/lib/ruby/2.4.0/webrick
+
+- Apache Continuum:
+    - ./etc/init.d
+    - ./opt/apache_continuum/apache-continuum-1.4.2/bin/continuum
+
+---
