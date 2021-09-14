@@ -11,7 +11,7 @@
   - [Account Creation](https://github.com/edurange/edurange-flask/wiki/Student---Account-Creation)
   - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Student---Page-Guide)
   - [Scenario Guide](https://github.com/edurange/edurange-flask/wiki/Student---Scenario-Guide)
-- Individual Scenarios
+- Guides for Individual Scenarios
   - [Getting Started](https://github.com/edurange/edurange-flask/wiki/Scenarios---Getting-Started)
   - [File Wrangler](https://github.com/edurange/edurange-flask/wiki/Scenarios---File-Wrangler)
   - [SSH Inception](https://github.com/edurange/edurange-flask/wiki/Scenarios---SSH-Inception)
