@@ -7,6 +7,10 @@ The guide for Metasploitable 2 can be found [here](https://github.com/edurange/e
 ---
 
 ## predrafted steps and questions
+### Learning objectives: students will be able to
+   - scan a target to find vulnerabilities
+   - use the metasploit console to evaluate vulerabilities
+   - use the metasploit console to exploit vulnerabilities
 ### steps:
    - find the vulnerabilities
       - give them a target to scan
