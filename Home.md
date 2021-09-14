@@ -13,7 +13,7 @@ Listed here is a table of contents for the documentation in this repository:
   - [High level overview](https://github.com/edurange/edurange-flask/wiki/High-Level-Overview)
 - Instructor
   - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Page-Guide)
-  - [Scenario Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Scenario-Guide)
+  - [Scenario Management Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Scenario-Guide)
   - [Student groups Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Student-groups-Guide)
 - Student
   - [Account creation](https://github.com/edurange/edurange-flask/wiki/Student---Account-Creation)
