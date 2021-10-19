@@ -73,51 +73,51 @@ https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 
 ### Metasploitable 2 Services
 
-| Port  | Service      | Identified          |
-|-------|--------------|---------------------|
-|   21  | ftp          | vsftpd              |
-|       |              |                     |
-|   22  | ssh          |                     |
-|   23  | telnet       |                     |
-|   25  | smtp         |                     |
-|   53  | domain       |                     |
-|   80  | http         |                     |
-|  111  | rpcbind      |                     |
-|       |              |                     |
-|  139  | netbios-ssn  | samba               |
-|  445  | microsoft-ds | samba               |
-|       |              |                     |
-|  512  | exec         | r services          |
-|  513  | login        | r services          |
-|  514  | shell        | r services          |
-|       |              |                     |
-| 1099  | rmiregistry  |                     |
-|       |              |                     |
-| 1524  | ingreslock   |                     |
-|       |              |                     |
-| 2049  | nfs          | network file system |
-|       |              |                     |
-| 2121  | ccproxy-ftp  | ccproxy ftp server  |
-|       |              |                     |
-| 3306  | mysql        |                     |
-|       |              |                     |
-| 3632  | distccd      |                     |
-|       |              |                     |
-| 5432  | postgresql   |                     |
-|       |              |                     |
-| 5900  | vnc          |                     |
-| 6000  | X11          |                     |
-|       |              |                     |
-| 6667  | irc          | unrealircd          |
-|       |              |                     |
-| 6697  | unknown      |                     |
-| 8009  | ajp13        |                     |
-| 8180  | unknown      |                     |
-| 8787  | unknown      |                     |
-| 39292 | unknown      |                     |
-| 43729 | unknown      |                     |
-| 44813 | unknown      |                     |
-| 55852 | unknown      |                     |
+| Port  | Service      | Identity            | Path                       | Command       |
+|-------|--------------|---------------------|----------------------------|---------------|
+|   21  | ftp          | vsftpd              | /etc/init.d/xinetd         | [path] start  |
+|       |              |                     |                            |               |
+|   22  | ssh          |                     | /etc/init.d/ssh            | [path] start  |
+|   23  | telnet       |                     | /etc/init.d/xinetd         | [path] start  |
+|   25  | smtp         |                     | [path not used]            | postfix start |
+|   80  | http         | apache              | /etc/init.d/apache2        | [path] start  |
+|       |              |                     |                            |               |
+|  139  | netbios-ssn  | samba               | /etc/init.d/samba          | [path] start  |
+|  445  | microsoft-ds | samba               | /etc/init.d/samba          | [path] start  |
+|       |              |                     |                            |               |
+|  512  | exec         | r services          | /etc/init.d/xinetd         | [path] start  |
+|  513  | login        | r services          | /etc/init.d/xinetd         | [path] start  |
+|  514  | shell        | r services          | /etc/init.d/xinetd         | [path] start  |
+|       |              |                     |                            |               |
+| 1524  | ingreslock   |                     | /etc/init.d/xinetd         | [path] start  |
+|       |              |                     |                            |               |
+| 3306  | mysql        |                     | /etc/init.d/mysql          | [path] start  |
+|       |              |                     |                            |               |
+| 3632  | distccd      |                     | /etc/init.d/distcc         | [path] start  |
+|       |              |                     |                            |               |
+| 5432  | postgresql   |                     | /etc/init.d/postgresql-8.3 | [path] start  |
+|       |              |                     |                            |               |
+| 6667  | irc          | unrealircd          | /etc/unreal/unreal         | [path] start  |
+
+Problem Services:
+
+| Port  | Service     | Identity               | Problem                                                |
+|-------|-------------|------------------------|--------------------------------------------------------|
+|    53 | domain      | dns                    | could not be found or identified in file system        |
+|   111 | rpcbind     |                        | could not be found or identified in file system        |
+|  1099 | rmiregistry |                        | maybe found, but error received when "started"         |
+|  2049 | nfs         | network file system    | maybe found, but error received when "started"         |
+|  2121 | ccproxy-ftp | ccproxy ftp server?    | could not be found or identified in file system        |
+|  5900 | vnc         |                        | possibly in 2 locations, received error when "started" |
+|  6000 | X11         |                        | maybe found, but no response when "started"            |
+|  6697 | unknown     | irc via ssl?           | unknown service, may be irc via ssl, nothing yet found |
+|  8009 | ajp13       | apache jserv protocol? | could not be found or identified in file system        |
+|  8180 | unknown     |                        | unknown service                                        |
+|  8787 | unknown     | message server?        | unknown service, may be a message server?              |
+| 39292 | unknown     |                        | unknown service                                        |
+| 43729 | unknown     |                        | unknown service                                        |
+| 44813 | unknown     |                        | unknown service                                        |
+| 55852 | unknown     |                        | unknown service                                        |
 
 ---
 
