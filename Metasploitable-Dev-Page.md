@@ -76,27 +76,19 @@ https://bluestarcyber.com/metasploitable-two-my-walkthrough/
 | Port  | Service      | Identity            | Path                       | Command       |
 |-------|--------------|---------------------|----------------------------|---------------|
 |   21  | ftp          | vsftpd              | /etc/init.d/xinetd         | [path] start  |
-|       |              |                     |                            |               |
 |   22  | ssh          |                     | /etc/init.d/ssh            | [path] start  |
 |   23  | telnet       |                     | /etc/init.d/xinetd         | [path] start  |
 |   25  | smtp         |                     | [path not used]            | postfix start |
 |   80  | http         | apache              | /etc/init.d/apache2        | [path] start  |
-|       |              |                     |                            |               |
 |  139  | netbios-ssn  | samba               | /etc/init.d/samba          | [path] start  |
 |  445  | microsoft-ds | samba               | /etc/init.d/samba          | [path] start  |
-|       |              |                     |                            |               |
 |  512  | exec         | r services          | /etc/init.d/xinetd         | [path] start  |
 |  513  | login        | r services          | /etc/init.d/xinetd         | [path] start  |
 |  514  | shell        | r services          | /etc/init.d/xinetd         | [path] start  |
-|       |              |                     |                            |               |
 | 1524  | ingreslock   |                     | /etc/init.d/xinetd         | [path] start  |
-|       |              |                     |                            |               |
 | 3306  | mysql        |                     | /etc/init.d/mysql          | [path] start  |
-|       |              |                     |                            |               |
 | 3632  | distccd      |                     | /etc/init.d/distcc         | [path] start  |
-|       |              |                     |                            |               |
 | 5432  | postgresql   |                     | /etc/init.d/postgresql-8.3 | [path] start  |
-|       |              |                     |                            |               |
 | 6667  | irc          | unrealircd          | /etc/unreal/unreal         | [path] start  |
 
 Problem Services:
@@ -123,7 +115,7 @@ Problem Services:
 
 ### Metasploitable 3 Services
 
-| Port | Service     | Identified            | Path        |
+| Port | Service     | Identity              | Path        |
 |------|-------------|-----------------------|-------------|
 |   21 | ftp         | proftpd               | /etc/init.d |
 |   22 | ssh         | openssh               | /etc/init.d |
