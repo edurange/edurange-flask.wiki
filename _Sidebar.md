@@ -21,6 +21,6 @@
   - [Elf Infection](https://github.com/edurange/edurange-flask/wiki/Scenarios---Elf-Infection)
   - [Treasure Hunt](https://github.com/edurange/edurange-flask/wiki/Scenarios---Treasure-Hunt)
   - [Web Fu](https://github.com/edurange/edurange-flask/wiki/Scenarios---Web-Fu)
-  - [Metasploitable 2]()
+  - [Metasploitable 2](https://github.com/edurange/edurange-flask/wiki/Scenarios---Metasploitable)
   - [Old Metasploitable Guide](https://github.com/edurange/edurange-flask/wiki/Old-Metasploitable-Guide)
   - [Metasploitable Dev Page](https://github.com/edurange/edurange-flask/wiki/Metasploitable-Dev-Page)
