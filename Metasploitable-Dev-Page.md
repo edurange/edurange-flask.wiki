@@ -10,7 +10,12 @@ The guide for Metasploitable 2 can be found [here](https://github.com/edurange/e
 
 ### Metasploitable 2:
 
+Very little work is still needed for Metasploitable 2. The scenario and the guide should be ready for use. However, both would likely benefit from revision in the future, perhaps after being tested on students.
+
 ### Metasploitable 3:
+
+Metasploitable 3 still needs a lot of work. The scenario is currently only a container on docker hub, edurange is still lacking the files to create this scenario so it can be used.
+A guide must also be written to inform players what to do in the scenario.
 
 ---
 
