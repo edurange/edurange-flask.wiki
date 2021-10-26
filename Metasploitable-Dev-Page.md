@@ -6,6 +6,14 @@ The guide for Metasploitable 2 can be found [here](https://github.com/edurange/e
 
 ---
 
+## What remains to be done:
+
+### Metasploitable 2:
+
+### Metasploitable 3:
+
+---
+
 ## predrafted steps and questions
 ### Learning objectives: students will be able to
    - scan a target to find vulnerabilities
