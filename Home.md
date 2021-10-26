@@ -11,6 +11,8 @@ Listed here is a table of contents for the documentation in this repository:
   - [File system Guide](https://github.com/edurange/edurange-flask/wiki/Dev---File-system-Guide)
   - [Installation Documentation](https://github.com/edurange/edurange-flask/blob/master/README.md)
   - [High level overview](https://github.com/edurange/edurange-flask/wiki/High-Level-Overview)
+  - [Scenario Creation Documentation](https://github.com/edurange/edurange-flask/wiki/Creating-a-New-Scenario-from-Template-Files-Without-a-GUI)
+  - [Scenario Guide Creation Documentation](https://github.com/edurange/edurange-flask/wiki/Guide-Writing-Guide)
 - Instructor
   - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Page-Guide)
   - [Scenario Management Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Scenario-Guide)
