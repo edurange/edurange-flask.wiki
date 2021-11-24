@@ -70,7 +70,7 @@ Files for the EDURange ecenarios can be found in two directories, `data/tmp/` an
 
 Files in the `scenarios/prod/` directories are the basis for each type of scenario. If a new type of scenario is introduced, its files should be places within these directories.
 
-Files in the `data/tmp` directories are files for instances of each type of scenario. They will have the name that the instance of the scenario was given when it was created. In these directories will be `.tfstate` files, which will contain information about the current state of the scenario and the students who are a part of it.
+Files in the `data/tmp` directories are files for instances of each type of scenario. They will have the name that the instance of the scenario was given when it was created. In these directories will be `.tfstate` files, which will contain information about the current state of the scenario and the students who are a part of it, including passwords.
 
 ---
 
