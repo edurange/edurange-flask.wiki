@@ -15,13 +15,13 @@ Use the credentials and IP Address provided on the scenario page to SSH into the
 
 ## 2. Using the Terminal Commands
 
-When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the terminal. The terminal is a text based representation of your computer (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
+When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a visual way for you to interact with the computer, but it limits what you can do and doesn't scale to large, complex tasks. To precisely control your computer, you need learn how to use the terminal (command line). The terminal is a text based interface (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
 
 Why should you learn the command line?
 
 - You gain greater control over the system (computer)
 
-- A GUI interface just doesn't have the power needed to run repetitive tasks.
+- A GUI interface just doesn't have the power needed to run repetitive (complex) tasks.
 
 - Doing anything from a simple task of renaming a file, changing a user information and searching for files is faster and easier through command line once it is learned.
 
