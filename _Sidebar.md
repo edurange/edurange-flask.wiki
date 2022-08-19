@@ -25,3 +25,4 @@
   - [Metasploitable 2](https://github.com/edurange/edurange-flask/wiki/Scenarios---Metasploitable)
   - [Old Metasploitable Guide](https://github.com/edurange/edurange-flask/wiki/Old-Metasploitable-Guide)
   - [Metasploitable Dev Page](https://github.com/edurange/edurange-flask/wiki/Metasploitable-Dev-Page)
+  - [Data Science](https://github.com/edurange/edurange-flask/wiki/)
