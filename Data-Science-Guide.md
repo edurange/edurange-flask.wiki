@@ -4,48 +4,26 @@
 
 ### What You'll Learn
 
-Congratulations recruit and welcome to CyberSec ULC. As you should know we provide security services to you, our communities, and small businesses. You've made it this far, I suppose that means you may be helpful. But first comes the training. We need to strengthen your skills before you can truly be of use. Remember, this world is being controlled by the malicious corporations and individuals and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here. To protect yourself, your company and your community. And it all starts here, at the beginning, with a terminal command.
+- How to use command line tools to analyze log files from an nginx website.
+- How to use pandas to analyze log files
 
 ### How to Connect
 
-Use the credentials and IP Address provided on the scenario page to SSH into the exercise
+Use the credentials and IP Address provided on your EDURange scenario page to SSH into the exercise
 
 
 ---
 
-## 2. Using the Terminal Commands
+## 2. awk
 
-When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a visual way for you to interact with the computer, but it limits what you can do and doesn't scale to large, complex tasks. To precisely control your computer, you need learn how to use the terminal (command line). The terminal is a text based interface (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
-
-Why should you learn the command line?
-
-- You gain greater control over the system (computer)
-
-- A GUI interface just doesn't have the power needed to run repetitive (complex) tasks.
-
-- Doing anything from a simple task of renaming a file, changing a user information and searching for files is faster and easier through command line once it is learned.
-
-- Scalability
-
-- Scriptability
-
-- Simple design
-
-- Simple interface
-
-- Stable design: sometimes it is the only interface you have
-
-In summation, it allows you to do stuff faster than GUI and provides built in automation support.
 
 ---
 
-## 3. Linux File System
+## 3. grep
 
-### Hierarchy
 
-Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders.
 
-### `/` vs. logging in as root
+## 4. uniq
 
 The *root directory*, signified by a `/` , is the beginning of your files. But you can also log in as the *root user*. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as bermic you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
 
