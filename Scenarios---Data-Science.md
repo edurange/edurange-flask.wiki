@@ -15,12 +15,13 @@ Use the credentials and IP Address provided on your EDURange scenario page to SS
 ---
 
 ## 2. awk
+- awk is a text processing tool that can combine matching with replacement. It can do pattern matching and then manipulate the matched string
 
 
 ---
 
 ## 3. grep
-
+- grep matches text using regular expressions
 
 ---
 
