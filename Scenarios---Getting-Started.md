@@ -97,7 +97,7 @@ Then hit enter.
 
 That's a lot of info! What you see is all the files and folders in the folder you are at currently.
 
-- The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. Each file has 3 access groups: User, Group, Other (Anyone). For each of these, there are three types of access or permissions: `rwx` read, write and execute. These types of access are represented in octal (3 bits). `rwx` is represented by `7` so `rwxrwxrwx` would be `777`. You can convert each of the octal digits to binary. `0` would stand for `000`. `111` is `7`. `101` is `5`, etc., so `5` represents `r_x`.
+- The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. Each file has 3 access groups: User, Group, Other (Anyone). For each of these, there are three types of access or permissions: `rwx` read, write and execute. These types of access are represented in octal (3 bits). `rwx` is represented by `7` so `rwxrwxrwx` would be `777`. You can convert each of the octal digits to binary. `0` would stand for `000`, and `111` is `7`. Since `101` is `5`, then `5` corresponds to `r_x`.
 
 - The next column is the number of links or directories in the folder
 
