@@ -10,7 +10,7 @@ The `models.py` file contains code that allows for the creation of the databse u
 
 #### Postgresql Database
 
-The database can be accessed by using the command `sudo -u postgres psql` in the application root folder. The `\c` command followed by the name of your database will connct you to the database. The `\dt` command will show you all of the tables in the database.
+The database can be accessed by using the command `sudo -u postgres psql` in the application root folder. The `\c` command followed by the name of your database will connect you to the database. The `\dt` command will show you all of the tables in the database.
 
 
 ###### Users Table
