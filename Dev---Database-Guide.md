@@ -23,8 +23,8 @@ The stored information is:
 - `password` - the users password hash
 - `created_at` - the date and time when the user account was created
 - `active` - whether the user account has shown recent activity
-- `is_admin` - a boolean value showing whether the user has admin privelages
-- `is_instructor` - a boolean value showing whether the user has instructor privelages
+- `is_admin` - a boolean value showing whether the user has admin privileges
+- `is_instructor` - a boolean value showing whether the user has instructor privileges
 
 
 ###### Groups Table
