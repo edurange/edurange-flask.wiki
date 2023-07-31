@@ -4,14 +4,14 @@ EDURange is build on a hybrid system of various component software that serve va
 
 Lots of very good code and doubtless countless hours were put into this, however, there are many things that Flask->React can offer in terms of advantages to EDURange that Flask->Jinja can't.
 
-### Secure variable passing 
-The way that flask->jinja renders all webcontent ultimately involves the passing of HTML to the front end. This means that a simple inspection of the elements in any browser will show the variables openly in the HTML elements as properties. While this doesn't inherently mean a security vulnerability, it does mean that devs will have to be extra careful not to expose anything that could potentially lead to further unexpected security issues.
+### More secure variable passing 
+The way that flask->jinja renders all webcontent ultimately involves the passing of HTML to the front end. This means that a simple inspection of the elements in any browser will show the variables openly in the HTML elements as properties. While this doesn't inherently mean a security vulnerability, it does mean that devs will have to be extra careful not to expose anything that could potentially lead to unexpected security issues.
 
-React, on the other hand, allows for simple variable passing by way of imports or any number of other methods.
+React, on the other hand, allows for simple variable passing by way of imports or any number of other methods, which is more secure.  However, as always, **no high-security data should ever be stored long-term in the front-end or passed between components.**
 
 ### Ease of development
 
-Put quite simply: the number of tools and quality of life features that are available through React make it an easy choice for scalable projects like EDURange. With react-router library, all of the front-end routing, logic, and rendering can be handled in-house by React. Database related functions and logic will be handled by React making queries to the back-end with very little changes to the primary logic of the previous EDURange system other than a lightened load on the back-end due to React handling a majority of what Flask used to.
+Put quite simply: the number of tools and quality of life features that are available through React make it an easy choice for scalable projects like EDURange. With react-router library, all of the front-end routing, logic, and rendering can be handled in-house by React. Database related functions and logic will be handled by React making queries to the back-end with very little changes to the back-end logic or the general function of the previous EDURange system other than a lightened load on the back-end due to React handling a majority of what Flask used to.
 
 ### Lightened load on server and general performance gains
 
