@@ -1,5 +1,5 @@
 
   - [The **excellent** React Official Docs](https://react.dev/)
-  - [React Hooks - Web Dev Simplified](https://youtu.be/O6P86uwfdR0)
+  - [React Hooks - Web Dev Simplified](https://www.youtube.com/playlist?list=PLZlA0Gpn_vH-aEDXnaFNLsqiJWFpIWV03)
   - [react-router library tutorial - Net Ninja](https://www.youtube.com/watch?v=OMQ2QARHPo0&list=PL4cUxeGkcC9iVKmtNuCeIswnQ97in2GGf)
  
