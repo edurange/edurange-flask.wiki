@@ -17,4 +17,4 @@ Put quite simply: the number of tools and quality of life features that are avai
 
 As previously mentioned, if React is doing all of the rendering and routing in the browser, that means the server is doing less. And since the web-app's front-end is quite lightweight, this shouldn't really cause any issues as far as user experience. In general, this should increase the performance of the app quite a bit.
 
-Ultimately, Jinja and React serve the same role but React does it a way that is more easy to scale, and being standard HTML/JavaScript, is much more approachable than Jinja for most people.  Cutting Jinja completely out of the loop and going completely to Flask/React is the way forward.
+Ultimately, Jinja and React serve the same role but React does it a way that is more easy to scale, and being standard HTML/JavaScript, is much more approachable than Jinja for most people.  Cutting Jinja completely out of the loop and going to Flask/React is the way forward.
