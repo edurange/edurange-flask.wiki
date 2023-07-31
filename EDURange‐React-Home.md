@@ -6,3 +6,4 @@
   - [Unpacking Webpack](https://github.com/edurange/edurange-flask/wiki/Unpacking-Webpack)
   - [Conventions](https://github.com/edurange/edurange-flask/wiki/React-Project-Conventions)
   - [Security](https://github.com/edurange/edurange-flask/wiki/Front-End-Security)
+  - [Accessibility](https://github.com/edurange/edurange-flask/wiki/Accessibility-Matters)
