@@ -1,7 +1,7 @@
 
   - [Migrating EDURange to React: Why?](https://github.com/edurange/edurange-flask/wiki/Why-React)
   - [Front-End Structure and Overview](https://github.com/edurange/edurange-flask/wiki/Front-End-Overview)
-  - [Getting Started With React](https://github.com/edurange/edurange-flask/wiki/Getting-Started-React)
+  - [Getting Started With React](https://github.com/edurange/edurange-flask/wiki/Getting-Started-with-React)
   - [Flask API / Routing](https://github.com/edurange/edurange-flask/wiki/Understanding-Flask)
   - [Unpacking Webpack](https://github.com/edurange/edurange-flask/wiki/Unpacking-Webpack)
   - [Conventions](https://github.com/edurange/edurange-flask/wiki/React-Project-Conventions)
