@@ -1,6 +1,6 @@
 
   - [Getting Started With React](https://github.com/edurange/edurange-flask/wiki/EDURange‐React-Home/Getting-Started-React)
-  - [Migrating EDURange to React: Why?](https://github.com/edurange/edurange-flask/wiki/Why-React)
+  - [Migrating EDURange to React: Why?](https://github.com/edurange/edurange-flask/wiki/EDURange‐React-Home/Why-React)
 Migrating EDURange to React: Why?
 
 EDURange is build on a hybrid system of various component software that serve various roles, and as of the beginning of this process, the rendering of webpages in users browsers was handled by a combination of Flask generating prepared HTML on the backend paired with jinja templates, which it then passed to the webserver. The HTML was in turn interpreted by jinja and the final webpage was presented to the user.
