@@ -7,7 +7,7 @@ Lots of very good code and doubtless countless hours were put into this, however
 ### Secure variable passing 
 The way that flask->jinja renders all webcontent ultimately involves the passing of HTML to the front end. This means that a simple inspection of the elements in any browser will show the variables openly in the HTML elements as properties. While this doesn't inherently mean a security vulnerability, it does mean that devs will have to be extra careful not to expose anything that could potentially lead to further unexpected security issues.
 
-React, on the other hand, allows for simple variable passing by way of imports of any number of other methods.
+React, on the other hand, allows for simple variable passing by way of imports or any number of other methods.
 
 ### Ease of development
 
