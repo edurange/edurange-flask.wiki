@@ -5,7 +5,7 @@
   - [High Level Overview](https://github.com/edurange/edurange-flask/wiki/High-Level-Overview)
   - [Scenario Creation Documentation](https://github.com/edurange/edurange-flask/wiki/Creating-a-New-Scenario-from-Template-Files-Without-a-GUI)
   - [Scenario Guide Creation Documentation](https://github.com/edurange/edurange-flask/wiki/Guide-Writing-Guide)
-  - [React Home](https://github.com/edurange/edurange-flask/wiki/react_migration_and_convention)
+  - [EDURange-React Home](https://github.com/edurange/edurange-flask/wiki/React-migration-and-convention)
 - Instructor
   - [Page Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Page-Guide)
   - [Scenario Guide](https://github.com/edurange/edurange-flask/wiki/Instructor---Scenario-Guide)
