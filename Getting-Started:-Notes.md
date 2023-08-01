@@ -20,7 +20,7 @@ A shell is a program that takes text input from the user and calls the operating
 Relative vs absolute addresses
 
 ### man
-The '''man''' command is important because it allows you to learn about other commands.
+The ```man``` command is important because it allows you to learn about other commands.
 
 ### pwd
 Again relative and absolute paths
