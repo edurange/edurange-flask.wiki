@@ -1,387 +1,457 @@
-# Getting Started
+> # Getting Started
 
-## 1. Welcome to Cybersec
 
-### What You'll Learn
 
-Congratulations recruit and welcome to CyberSec ULC. As you should know we provide security services to you, our communities, and small businesses. You've made it this far, I suppose that means you may be helpful. But first comes the training. We need to strengthen your skills before you can truly be of use. Remember, this world is being controlled by the malicious corporations and individuals and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here. To protect yourself, your company and your community. And it all starts here, at the beginning, with a terminal command.
+> ## Welcome to Cybersec
 
-### How to Connect
+> ### Your Briefing
 
-Use the credentials and IP Address provided on the scenario page to SSH into the exercise
+> Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by the malicious corporations and individuals and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here. To protect yourself, your company and your community. And it all starts here, at the beginning, with a terminal command prompt.
 
+> ### How to Connect
 
----
+> Use the credentials and IP Address provided on the scenario page to SSH into the exercise
 
-## 2. Using the Terminal Commands
 
-When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a visual way for you to interact with the computer, but it limits what you can do and doesn't scale to large, complex tasks. To precisely control your computer, you need learn how to use the terminal (command line). The terminal is a text based interface (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
 
-Why should you learn the command line?
 
-- You gain greater control over the system (computer)
 
-- A GUI interface just doesn't have the power needed to run repetitive (complex) tasks.
 
-- Doing anything from a simple task of renaming a file, changing a user information and searching for files is faster and easier through command line once it is learned.
+> ## Using the Terminal Commands
 
-- Scalability
+> When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the terminal. The terminal is a text based representation of your computer (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
 
-- Scriptability
+> Why should you learn the command line?
 
-- Simple design
+> - You gain greater control over the system (computer) because you have more options
 
-- Simple interface
+> - You can script repetitive tasks. A GUI interface just doesn't have the option to loop.
 
-- Stable design: sometimes it is the only interface you have
+> - Doing anything from a simple task of renaming a file, changing a user information and searching for files is faster and easier through command line once you are comfortable with it.
 
-In summation, it allows you to do stuff faster than GUI and provides built in automation support.
+> - Scalability
 
----
+> - Scriptability
 
-## 3. Linux File System
+> - Simple design
 
-### Hierarchy
+> - Simple interface
 
-Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders.
+> - Stable design: sometimes it is the only interface you have
 
-### `/` vs. logging in as root
+> In summation, it allows you to do stuff faster than GUI and provides built in automation support.
 
-The *root directory*, signified by a `/` , is the beginning of your files. But you can also log in as the *root user*. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as student, you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
 
-### Important
 
-A root user is someone who has access to everything on the computer. They could even delete everything in a computer. It is best practices to disable login as root or use a VERY strong password. For example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words.
 
----
 
-## 4. Commands
+> ## Linux File System
 
-What is a command? Commands are executable programs that you can call from your command-line terminal. The most common place to look for bash commands is in the `/bin` folder. Let's get started right away and use two different commands.
+> ### Hierarchy
 
-### cd
+> Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`
 
-`cd` stands for "change directory", meaning to navigate to a new folder.
-Type each of the following. One at a time. Hitting enter after each
+> ### `/` vs. logging in as root
 
-- `cd /`
-- `cd /root`
-- `cd`
-- `cd ../`
+> The root, signified by a `/` , is the beginning of your files. But you can also log in as the root user. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as student you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
 
-The first command sends you to the root of your entire file system.
+> ### Important
 
-The second command sends you to the user root folder, but notice that you don't have permissions to that directory.
+> A root user is someone who has access to everything on the computer. They could even delete everything in a computer. It is best practices to disable root or use a VERY strong password. For example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words.
 
-The third command sends you to your home directory
 
-The fourth sends you backwards (up) a level.
 
-TASK: `cd` to `/bin` then `cd` back to your home directory.
+> ## Commands 
 
-### ls
+> What is a command? Commands are executable programs that you can call from your command-line terminal. The most common place to look for bash commands is in the `/bin` folder. Let's get started right away and use two different commands.
 
-`ls` "lists" the files and directories of where you are now.
+> ### cd
 
-Type
+> `cd` stands for "change directory", meaning to navigate to a new folder.
+> Type each of the following. One at a time. Hitting enter after each
 
-- `ls`
+> ```sh
+> cd /
+> cd /root
+> cd
+> cd ../
+> ```
 
-There are parameters and options you can give a command. What if you wanted to list the permissions of a file and find hidden files? (Yes there are hidden files!)
+> The first command sends you to the root of your entire file system.
 
-Now type
+> The second command sends you to the user root folder, but notice that you don't have permissions to that directory.
 
-- `ls -la`
+> The third command sends you to your home directory
 
-Then hit enter.
+> The fourth sends you backwards (up) a level.
 
-That's a lot of info! What you see is all the files and folders in the folder you are at currently.
+> TASK: `cd` to `/bin` then `cd` back to your home directory.
 
-- The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. Each file has 3 access groups: User, Group, Other (Anyone). For each of these, there are three types of access or permissions: `rwx` read, write and execute. These types of access are represented in octal (3 bits). `rwx` is represented by `7` so `rwxrwxrwx` would be `777`. You can convert each of the octal digits to binary. `0` would stand for `000`, and `111` is `7`. Since `101` is `5`, then `5` corresponds to `r_x`.
+> ### ls
 
-- The next column is the number of links or directories in the folder
+> `ls` "lists" the files and directories of where you are now.
 
-- The 3rd column is the user that owns the folder/file
+> Type
 
-- The 4th column is the group that owns the folder/file
+> ```sh
+> ls
+> ```
 
-- The 5th is the size of the file/folder
+> <question 1>
 
-- The 6th is the month day and time it was last edited/touched
+> <question 2>
 
-- And finally the file name
+> There are parameters and options you can give a command. What if you wanted to list the permissions of a file and find hidden files? (Yes there are hidden files!)
 
-### Man Pages
+> Now type
 
-Man Pages is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
+> ```sh
+> ls -la
+> ```
 
-Type
+> Then hit enter.
 
-- `man ls`
+> That's a lot of info! What you see is all the files and folders in the folder you are at currently.
 
-and hit enter.
+> - The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. `rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.
 
-Remember we typed `ls -la`? Let's learn what `-l` and `-a` is!
+> - The next column is the number of links or directories in the folder
 
-### -l
+> - The 3rd column is the user that owns the folder/file
 
-To search inside a man page, you use a `/` . Now type `/-l` and hit enter. You will probably see the page move to the first occurrence found and on top of that you should see that `-l` was highlighted. To move around your search keep hitting `n` (stands for next) until you see `-l` highlighted to the left. This will be above `-L` Long listing stands for listing the items in a row as seen in figure 2
+> - The 4th column is the group that owns the folder/file
 
-### -a
+> - The 5th is the size of the file/folder
 
-Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (stands for back) until you find the entry for `-a` which is above `-A`. The man page is telling you that files that start with `.` like `.bashrc` (which are typically hidden) are now going to be displayed.
+> - The 6th is the month day and time it was last edited/touched
 
-### q
+> - And finally the file name
 
-When in a man page and you need to get out, just type `q`
 
-TASK: Open the man page for `mv`. Can you give a brief description of what the command `mv` does?
 
-- If you don't see it highlighted, you may have typed something by mistake or your console colors may not be optimized. If you typed something by mistake, just retype `/-l` etc.
 
----
-### pwd
+> ### Man Pages
 
-`pwd` stands for "Print working directory" - it will tell you where you are within the filesystem.
-Now type in
+> Man Pages is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
 
-- `pwd`
- You should see something similar to `/home/yourusername`. To learn more type `man pwd` , then to get out of that page type `q`
+> Type
 
+> ```sh
+> man ls
+> ```
 
-TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
+> and hit enter.
 
-### sudo
+> Remember we typed `ls -la`? Let's learn what `-l` and `-a` is!
 
-Sometimes commands can only be run as a super user. This is when the command sudo comes to use (which stands for: superuser do). This gives unprivileged users access to privileged commands. The use of sudo in EDURange is restricted, however.
 
----
 
-## File Types
+> #### -l
 
-Not all files appear as they really are. Just because you see a file that says, `imanimage.png` does not mean that it is an image. It could be a text file or a harmful file if executed! So... how do you protect yourself? One way is with the file command!
+> To search inside a man page, you use a `/` . Now type `/-l` and hit enter. You will probably see the page move to the first occurrence found and on top of that you should see that `-l` was highlighted. To move around your search keep hitting `n` (stands for next) until you see `-l` highlighted to the left. This will be above `-L` Long listing stands for listing the items in a row as seen in figure 2
 
-### file
+> #### -a
 
-To find out what a file really is regardless of its extension is file. Check out the man page. Give it a peruse by typing in man file. What type of options are there with file? Now let's test it. Type `q` to get out of the man page.
+> Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (stands for back) until you find the entry for `-a` which is above `-A`. The man page is telling you that files that start with `.` like `.bashrc` (which are typically hidden) are now going to be displayed.
 
-There are 2 files in your Linux box in a folder at your home directory called `/toLearn` . One is called `cat.jpg` and the other is `dog.jpg`
+> #### q
 
-Both look like images to me! But if you type in `ls -l` you will notice that one is a lot larger in size than the other. One is about 25,000 bytes whereas the other is only about 20. Now let's see what is really going on.
+> When in a man page and you need to get out, just type `q`
 
-Type
+> TASK: Open the man page for `mv`. Can you give a brief description of what the command `mv` does?
 
-- `file dog.jpg`
+> - If you don't see it highlighted, you may have typed something by mistake or your console colors may not be optimized. If you typed something by mistake, just retype `/-l` etc.
 
-You'll see something like, dog.jpg: ASCII text
+> <question 3>
 
-Now type
 
-- `file cat.jpg`
 
-You'll see something like, cat.jpg: JPEG image data, Exif standard: TIFF image data, ... etc.
+> ### pwd
 
-### cat
+> `pwd` stands for "Print working directory" - it will tell you where you are within the filesystem.
+> Now type in
 
-Now let's learn a new command, cat. cat prints out the text from a file.
+> ```sh
+> pwd
+> ```
+>  You should see something similar to `/home/yourusername`. To learn more type `man pwd` , then to get out of that page type `q`
 
-Type
 
-- `cat dog.jpg`
-Go throu
-You should see something like:
+> TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
 
-`meow I am a doggo`
+> ### sudo
 
-TASK: In your home directory there is a folder called `stuff`. Open that up and find out what file types are in there. One is a text file (ASCII). `cat` that and find the secret code inside.
+> Sometimes commands can only be run as a super user. This is when the command sudo comes to use (which stands for: superuser do). This gives unprivileged users access to privileged commands. The use of sudo in EDURange is restricted, however.
 
----
 
-## 7. Case Sensitivity/touch/echo/Angle Brackets
 
-### Case Sensitivity
 
-Case sensitivity means that HoW yoU labEL yoUR files matters. If you search for a file called hiya.docx, it would not be the same as finding a file, hiyA.docX.
 
-### touch
+> ## File Types
 
-`touch` is a command that ‘touches' a file. If the file exists it updates its modified date. If the file does not exist, then the file will be created with nothing in it. `man touch` to learn more.
+> Not all files appear as they really are. Just because you see a file that says, `imanimage.png` does not mean that it is an image. It could be a text file or a harmful file if executed! So... how do you protect yourself? One way is with the file command!
 
-### echo
+> ### file
 
-`echo` will copy what you write to stdout (standard out, explained more later). You can use this in many different ways.
+> To find out what a file really is regardless of its extension is file. Check out the man page. Give it a peruse by typing in man file. What type of options are there with file? Now let's test it. Type `q` to get out of the man page.
 
-Type
+> There are 2 files in your Linux box in a folder at your home directory called `/toLearn` . One is called `cat.jpg` and the other is `dog.jpg`
 
-- `echo "This is echoed"`
+> Both look like images to me! But if you type in `ls -l` you will notice that one is a lot larger in size than the other. One is about 25,000 bytes whereas the other is only about 20. Now let's see what is really going on.
 
-You will see that it was repeated back to you!
+> Type
 
-### Angle Brackets
+> ```sh
+> file dog.jpg
+> ```
 
-Angle Brackets are `>` `>>` `<` `<<` . They have many uses. `>` Will replace a file with what you input. If the file already existed `>` will delete everything in that file and replace it with what you sent it. In contrast if you use `>>` , this will append what you sent to the bottom of the file, leaving the rest of the file intact. Let's give it a try.
+> You'll see something like, dog.jpg: ASCII text
 
-Type
+> Now type
 
-- `echo "This is cool" > newfile`
+> ```sh
+> file cat.jpg
+> ```
 
-- `cat newfile`
+> You'll see something like, cat.jpg: JPEG image data, Exif standard: TIFF image data, ... etc.
 
-Now type
+> ### cat
 
-- `echo "This is cool too" > newfile`
+> Now let's learn a new command, cat. cat prints out the text from a file.
 
-- `cat newfile`
+> Type
 
-You can see that `>` will replace any text with what you send it. While `>>` will append to a file
+> ```sh
+> cat dog.jpg
+> ```
+> Go through to the end
+> You should see something like:
 
-Type
+> `meow I am a doggo`
 
-- `echo "This is another thing" >> secondfile`
+> TASK: In your home directory there is a folder called `stuff`. Open that up and find out what file types are in there. One is a text file (ASCII). `cat` that and find the secret code inside.
 
-- `echo "Hello World" >> secondfile`
 
-- `cat secondfile`
 
-Now let's combine the two files.
+> <question 4>
 
-Type
 
-- `cat newfile >> secondfile`
+> ## Case Sensitivity/touch/echo/Angle Brackets
 
-- `cat secondfile`
+> ### Case Sensitivity
 
-You can see the newfile appended to the end of secondfile whereas if you cat newfile it will still only have what we added to it earlier.
+> Case sensitivity means that HoW yoU labEL yoUR files matters. If you search for a file called hiya.docx, it would not be the same as finding a file, hiyA.docX.
 
-TASK: There is a folder in your home directory called `textfiles`. There are three files, append them all to a new file called, `alltogether.txt` in your personal directory. (Your home directory)
+> ### touch
 
-The tip below is NOT required but only if you want a harder task!
+> `touch` is a command that ‘touches' a file. If the file exists it updates its modified date. If the file does not exist, then the file will be created with nothing in it. `man touch` to learn more.
 
-There are many ways to accomplish this in one line, here is a hint for one way, type
+> ### echo
 
-`echo "one"; echo "two"; echo "three";`
+> `echo` will copy what you write to stdout (standard out, explained more later). You can use this in many different ways.
 
-One of the most useful tricks you can use angle brackets for is suppressing error messages. If you want to suppress all errors that may result from a command, add '2>/dev/null' to the end of your command. Ex: "find . filename 2>/dev/null". To learn more about what the number 2 stands for there, and what /dev/null is, read this reference on tty streams: <link TODO>
+> Type
 
----
+> ```sh
+> echo "This is echoed"
+> ```
 
-## 8. vim, Regular expresssions, and find
+> You will see that it was repeated back to you!
 
-### vim
+> ### Angle Brackets
 
-vim is a program that is used to edit files, and will hopefully be your new best friend! There are different editors out there for example, nano and emacs. To create a file just type
+> Angle Brackets are `>` `>>` `<` `<<` . They have many uses. `>` Will replace a file with what you input. If the file already existed `>` will delete everything in that file and replace it with what you sent it. In contrast if you use `>>` , this will append what you sent to the bottom of the file, leaving the rest of the file intact. Let's give it a try.
 
-- `vim mynewfile.txt`
+> Type
 
-Or
+> ```sh
+> echo "This is cool" > newfile
+> cat newfile
+> ```
 
-- `vim thisisfun`
+> Now type
 
-To edit a file that is already created it's the same procedure, just make sure not to misspell it or you'll create a new file with that spelling.
+> ```sh
+> echo "This is cool too" > newfile
+> cat newfile
+> ```
 
-Once you are in vim the main key strokes to editing a file are:
+> You can see that `>` will replace any text with what you send it. While `>>` will append to a file
 
-- `i` - This puts you in edit mode to type and delete text like you normally would
+> Type
 
-- `esc` - Hitting the escape key will take you out of edit mode. `:w` - These keystrokes will save the file. `w` stands for write. `:q!` - To quit without saving. Did you edit a file and don't want to commit that change? These keystrokes will exit vim and NOT save your file.
+> ```sh
+> echo "This is another thing" >> secondfile
+> echo "Hello World" >> secondfile
+> cat secondfile
+> ```
 
-- `:q` - These keystrokes will quit the vim program. You can also do `:wq` to save the file and quit right away. `:q` will not work unless you have saved your file or you have made no changes what-so-ever.
+> Now let's combine the two files.
 
-`dd` - When you are NOT in edit mode this will delete an entire line. (Make sure your cursor is on the line you want to delete).
+> Type
 
-`u` - If you make changes that you didn't mean to, you can press `u` for 'undo' - And if you undo too many things you can press Ctrl+R to 'redo'
+> ```sh
+> cat newfile >> secondfile
+> cat secondfile
+> ```
 
-`0` - zero will take you to the beginning of a line
+> You can see the newfile appended to the end of secondfile whereas if you cat newfile it will still only have what we added to it earlier.
 
-`$` - will take you to the end of a line
+> TASK: There is a folder in your home directory called `textfiles`. There are three files, append them all to a new file called, `alltogether.txt` in your personal directory. (Your home directory)
 
-There is a LOT that vim can do but we won't list it all here. Do a search on the internet to learn more! You can also check out a vim command cheat sheet, here and here. But at the end of this lesson will be a couple more commands that you will find to be amazingly helpful! You can also check out vimtutor:
+> The tip below is NOT required but only if you want a harder task!
 
-- `vimtutor`
+> There are many ways to accomplish this in one line, here is a hint for one way, type
 
-TASK: In your home directory in a folder called `editme` there is a file called `editme.txt`, open that up in vim. Delete lines 4 and 5 and add 2 more lines of anything you would like at the end of the file. Don't forget to save.
+> `echo "one"; echo "two"; echo "three";`
 
-### Regular Expressions
+> One of the most useful tricks you can use angle brackets for is suppressing error messages. If you want to suppress all errors that may result from a command, add '2>/dev/null' to the end of your command. Ex: "find . filename 2>/dev/null". To learn more about what the number 2 stands for there, and what /dev/null is, read this reference on tty streams: <link TODO>
 
-Regular expressions are used to help you find something on your computer and can be used in programming to enhance your programs. There are a LOT of websites out there that teach you all about it but the gist is that you can use symbols like a `*` to mean something when parsing through text. For example the `*` is a wild card. Let's say I wanted to find a file with the word spekter in it. But there could be other text before and after the word spekter. So I could say search for, spekter. This means, search for spekter and I don't care if there is anything else before or after.
 
-To learn about how powerful regular expressions are check out these sites:
+> <question 5>
 
-[regular expressions 1](https://regexone.com)
 
-[regular expressions 2](https://regexr.com)
 
-### find
+> ## vim, Regular expresssions, and find
 
-This leads us to find. find is a very helpful tool that you can use to find things on your computer. Take a moment to peruse the man page for find. (man find) Get an idea of how it is used.
+> ### vim
 
-An example as given earlier:
+> vim is a program that is used to edit files, and will hopefully be your new best friend! There are different editors out there for example, nano and emacs. To create a file just type
 
-- `find . -type f -iname *spekter*`
+> ```sh
+> vim mynewfile.txt
+> ```
 
-- What you see is the command find. The next `.` is telling us where we want to find. It's the path. The dot means, search in this location where I am at. We could also type in `/Documents` or a full path from the root. Where ever you need to search.
+> Or
 
-- The parameter `-type` is telling find that you specifically want to find a type of object, in this case, `f` stands for a regular file.
+> ```sh
+> vim thisisfun
+> ```
 
-- `-iname` is telling the name of the file we are looking for. You can also use `-name` but `-iname` is case insensitive. This means that my search will pull up, SpeKter as well.
+> To edit a file that is already created it's the same procedure, just make sure not to misspell it or you'll create a new file with that spelling.
 
-- Lastly, the `*`'s on either side again tell find that I want everything with spekter in it, regardless of what is around it. If I did not add that, my find will pull up nothing.
+> Once you are in vim the main key strokes to editing a file are:
 
-TASK: Hidden throughout your home directory are image files with the name, `edurange`. Take your skills and find all 6. Create a new file in your home directory and put the location and type of each in that file. Remember there are many types of file images. Png, jpg, jpeg, and gif to name the widely used ones.
+> - `i` - This puts you in edit mode to type and delete text like you normally would
 
----
+> - `esc` - Hitting the escape key will take you out of edit mode. `:w` - These keystrokes will save the file. `w` stands for write. `:q!` - To quit without saving. Did you edit a file and don't want to commit that change? These keystrokes will exit vim and NOT save your file.
 
-## 9. More Commands
+> - `:q` - These keystrokes will quit the vim program. You can also do `:wq` to save the file and quit right away. `:q` will not work unless you have saved your file or you have made no changes what-so-ever.
 
-### mv
+> `dd` - When you are NOT in edit mode this will delete an entire line. (Make sure your cursor is on the line you want to delete).
 
-`mv` is used to move a file from one location to another, or to rename a file. type `man mv`
-to learn more.
+> `u` - If you make changes that you didn't mean to, you can press `u` for 'undo' - And if you undo too many things you can press Ctrl+R to 'redo'
 
-### cp
+> `0` - zero will take you to the beginning of a line
 
-`cp` is used to copy a file to a new location. Type `man cp` to learn more.
+> `$` - will take you to the end of a line
 
-### less
+> There is a LOT that vim can do but we won't list it all here. Do a search on the internet to learn more! You can also check out a vim command cheat sheet, here and here. But at the end of this lesson will be a couple more commands that you will find to be amazingly helpful! You can also check out vimtutor:
 
-less is more. The command less is used to open larger files, page by page. It allows you more tools to read a file in an organized fashion.
+> ```sh
+> vimtutor
+> ```
 
-### cowsay
+> TASK: In your home directory in a folder called `editme` there is a file called `editme.txt`, open that up in vim. Delete lines 4 and 5 and add 2 more lines of anything you would like at the end of the file. Don't forget to save.
 
-cowsay is probably one of the best commands... ever. Well maybe not ever, but it is fun!
+> ### Regular Expressions
 
-- `cowsay "this is fun"`
+> Regular expressions are used to help you find something on your computer and can be used in programming to enhance your programs. There are a LOT of websites out there that teach you all about it but the gist is that you can use symbols like a `*` to mean something when parsing through text. For example the `*` is a wild card. Let's say I wanted to find a file with the word spekter in it. But there could be other text before and after the word spekter. So I could say search for, spekter. This means, search for spekter and I don't care if there is anything else before or after.
 
-### fortune
+> To learn about how powerful regular expressions are check out these sites:
 
-fortune gives you, well, a fortune! Go ahead give it a whirl!
+> [regular expressions 1](https://regexone.com)
 
-### Piping
+> [regular expressions 2](https://regexr.com)
 
-Piping is a new concept but stick with me on this one. When you give input to a command it is considered a standard in (STDIN). In other words it is data that is fed to a program/command. Whereas when you see something printed out back to you it is using standard out (STDOUT). A pipe, also recognized as `|` is used when you want something that is a STDOUT to then be used as the STDIN. To understand this we will use a fun example.
+> ### find
 
-Remember fortune? If we just type fortune we get a fortune back. That fortune we get back is a STDOUT. But when we use cowsay we type something for the cow to say, which is STDIN. So we can use a pipe to take our fortune and have the cow say it!
+> This leads us to find. find is a very helpful tool that you can use to find things on your computer. Take a moment to peruse the man page for find. (man find) Get an idea of how it is used.
 
-- `fortune | cowsay`
+> An example as given earlier:
 
-### More vim
+> ```sh
+> find . -type f -iname *spekter*
+> ```
 
-There are a few more really useful commands I would like to teach you about vim.
+> - What you see is the command find. The next `.` is telling us where we want to find. It's the path. The dot means, search in this location where I am at. We could also type in `/Documents` or a full path from the root. Where ever you need to search.
 
-If you want to open up multiple files at the same time you can do:
+> - The parameter `-type` is telling find that you specifically want to find a type of object, in this case, `f` stands for a regular file.
 
-- `vim fileone filetwo.c filethree.h filefour.cc`
+> - `-iname` is telling the name of the file we are looking for. You can also use `-name` but `-iname` is case insensitive. This means that my search will pull up, SpeKter as well.
 
-Or you can open up another file or create a new file while you are still in vim with:
+> - Lastly, the `*`'s on either side again tell find that I want everything with spekter in it, regardless of what is around it. If I did not add that, my find will pull up nothing.
 
-- `:e anotherfile.js`
+> TASK: Hidden throughout your home directory are image files with the name, `edurange`. Take your skills and find all 6. Create a new file in your home directory and put the location and type of each in that file. Remember there are many types of file images. Png, jpg, jpeg, and gif to name the widely used ones.
 
-And you can jump from file to file with the `:b` keystrokes and using tab to go through which file you would like to edit next.
 
----
+> <question 6>
 
-## 10. Final Mission
 
-Here at CyberSec you have been well trained recruit, now let's put your training to test! This is a real mission of the utmost importance. Complete this and you are assured a spot on our team.
 
-TASK: Our intelligence has told us that somewhere in your computer is an image that is vital to our company. This image has a weird name but we know for certain that it contains the word `cowFJS` in it. This file is somewhere on the system, but it is NOT in your home directory. Through our sources we also know that there is ANOTHER file in that folder. COPY both the image and second file to your home directory in a new folder, called `final-mission`. Then create a new file in the folder, `final-mission`, called `cowsay.file` with the contents of the cowsay man file in it.
+> ## More Commands
+
+> ### mv
+
+> `mv` is used to move a file from one location to another, or to rename a file. type `man mv`
+> to learn more.
+
+> ### cp
+
+> `cp` is used to copy a file to a new location. Type `man cp` to learn more.
+
+> ### less
+
+> less is more. The command less is used to open larger files, page by page. It allows you more tools to read a file in an organized fashion.
+
+> ### cowsay
+
+> cowsay is probably one of the best commands... ever. Well maybe not ever, but it is fun!
+
+> ```sh
+> cowsay "this is fun"
+> ```
+
+> ### fortune
+
+> fortune gives you, well, a fortune! Go ahead give it a whirl!
+
+> ### Piping
+
+> Piping is a new concept but stick with me on this one. When you give input to a command it is considered a standard in (STDIN). In other words it is data that is fed to a program/command. Whereas when you see something printed out back to you it is using standard out (STDOUT). A pipe, also recognized as `|` is used when you want something that is a STDOUT to then be used as the STDIN. To understand this we will use a fun example.
+
+> Remember fortune? If we just type fortune we get a fortune back. That fortune we get back is a STDOUT. But when we use cowsay we type something for the cow to say, which is STDIN. So we can use a pipe to take our fortune and have the cow say it!
+
+> ```sh
+> fortune | cowsay
+> ```
+
+> ### More vim
+
+> There are a few more really useful commands I would like to teach you about vim.
+
+> If you want to open up multiple files at the same time you can do:
+
+> ```sh
+> vim fileone filetwo.c filethree.h filefour.cc
+> ```
+
+> Or you can open up another file or create a new file while you are still in vim with:
+
+> ```sh
+> :e anotherfile.js
+> ```
+
+> And you can jump from file to file with the `:b` keystrokes and using tab to go through which file you would like to edit next.
+
+
+
+> ## Final Mission
+
+> Here at CyberSec you have been well trained recruit, now let's put your training to test! This is a real mission of the utmost importance. Complete this and you are assured a spot on our team.
+
+> TASK: Our intelligence has told us that somewhere in your computer is an image that is vital to our company. This image has a weird name but we know for certain that it contains the word `cowFJS` in it. This file is somewhere on the system, but it is NOT in your home directory. Through our sources we also know that there is ANOTHER file in that folder. COPY both the image and second file to your home directory in a new folder, called `final-mission`. Then create a new file in the folder, `final-mission`, called `cowsay.file` with the contents of the cowsay man file in it.
+
+
+
+> <question 7>
