@@ -1,6 +1,9 @@
+JWG: Preliminary thoughts - For this first edit pass I'm going to exclude a few things. For one, there's a lot of authorial intent in the "CyberSec" storytelling aspect of the scenarios and I don't have a good feel for what's desired there yet. Two, there's a number of places where I'd like to contest factual content, but so far the inconsistencies I've found don't seem severe enough to pose a problem to the educational value of the scenario. In both cases I felt it was safe to leave edits aside until I've had time to gather information from senior members of the group.
+
+
 > # Getting Started
 
-
+JWG: The de facto introductory scenario. I felt this one was a bit on the easy side, and had some repetitions and digressions that could be trimmed, but overall it seems like a good example.
 
 > ## Welcome to Cybersec
 
@@ -8,9 +11,17 @@
 
 > Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by the malicious corporations and individuals and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here. To protect yourself, your company and your community. And it all starts here, at the beginning, with a terminal command prompt.
 
+JWG: I'm tempted to rework this significantly but I'd like to have a larger discussion about what we're doing with this prose throughout the scenarios. Just a few basic corrections for now. I did feel like "corporations and individuals" was a weird mix of specific and vague (ie why not state actors, terrorists?) and so I substituted an umbrella term. Perhaps we could use something of a story bible to introduce some standards and guidance on how the fictional aspect of the scenarios are presented.
+
+> Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by ~~the~~ malicious ~~corporations and individuals~~ ^influences^ and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here~~.~~ ^; /to protect yourself, your company and your community. ^This is^ O the beginning - ~~And~~ it all starts here, ~~at ~~O~~the beginning,~~ with a terminal command prompt.
+
 > ### How to Connect
 
 > Use the credentials and IP Address provided on the scenario page to SSH into the exercise
+
+JWG: May come back to this to elaborate instructions, add styling for emphasis.
+
+> Use the credentials and IP Address provided on the scenario page to SSH into the exercise^.^
 
 
 
@@ -25,21 +36,53 @@
 
 > - You gain greater control over the system (computer) because you have more options
 
+JWG: Just punctuation consistency.
+
+> - You gain greater control over the system (computer) because you have more options^.^
+
 > - You can script repetitive tasks. A GUI interface just doesn't have the option to loop.
 
 > - Doing anything from a simple task of renaming a file, changing a user information and searching for files is faster and easier through command line once you are comfortable with it.
 
+JWG: Kind of a preferential change here; trying to appeal to students' prior experience.
+
+> - ^Just like keyboard shortcuts in a GUI, the command line is quick to use.^ ~~Doing~~ /Anything from ~~a simple task of renaming a file,~~ changing a user information ~~and~~ ^to^ searching for files is faster and easier through command line once you are comfortable with it.
+
 > - Scalability
 
+JWG: Added elaboration in place of bullet point.
+
+> - ~~Scalability~~ ^Creating scripts and having logical control structures like loops provide all the tools you need to create new programs and commands. This isn't just a convenience feature - it allows you handle tasks simultaneously and automatically so that you can concentrate on the big picture.
+
 > - Scriptability
+
+JWG: This isn't saying anything we haven't both alluded to and stated explicitly.
+
+> ~~- Scriptability~~
 
 > - Simple design
 
 > - Simple interface
 
+JWG: These are vague and overlapping, both with each other and the other adjacent items on the list. I think they're better served by concrete arguments. It's a little wordy and also manages to not explicitly explain that CLI commands can be composed together.
+
+> ~~- Simple design~~
+
+> ~~- Simple interface~~
+
+> ^- In a GUI, the computer sorts information into windows, menus, buttons, etc. - to make it easier for a human operator to perform certain workflows. The command line takes a much simpler approach - to make it more flexible for a programmer to design new workflows. While there are many commands that do many things, on the command line, everything is controlled and reported by text.
+
 > - Stable design: sometimes it is the only interface you have
 
+JWG: Do we want topical titles on all of these? I can do that.
+
+> - ^Stable design: sometimes it is the only interface you have^ The command line has been a part of computing for a long time. It is ubiquitous, even if it is often invisible to the end user. Because so many systems depend on it, it is stable, reliable, fast and lightweight. So lightweight, in fact, that you might be surprised at how many devices you can talk to through the command line. As cybersecurity specialist, it will be an important tool - sometimes the only tool you have.
+
 > In summation, it allows you to do stuff faster than GUI and provides built in automation support.
+
+JWG: 
+
+> In summation, it allows you to ~~do stuff~~ ^work^ faster than ^a^ GUI^,^ ~~and~~ provides built^-^in automation^,^ ~~support~~ ^and you'll find it on almost any system^.
 
 
 
@@ -51,13 +94,27 @@
 
 > Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`
 
+JWG: I think this could use a general rework and/or some illustrations to help. For now I'm just going to add a trailing period.
+
+> Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`^.^
+
 > ### `/` vs. logging in as root
 
 > The root, signified by a `/` , is the beginning of your files. But you can also log in as the root user. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as student you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
 
+JWG: I think it's unnecessary to jump into this ambiguity in this manner. It's like we've sought out a confusing bit of UNIX trivia, not something that flows from educational content being presented in this scenario. Additionally, it seems incongruous to be presenting this information as something students need to be warned of, but assuming that they are already familiar enough with the filesystem to know confidently where their own home directory is. I won't remove it, but I think it goes down easier with a little additional context provided before.
+
+> ^In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because they have control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. For example:^
+
+> The root, signified by ~~a~~ ^just^ `/`, is the beginning of ~~your~~ ^all the system's^ files. But ~~you can also~~ ^if you were to^ log in as the root user~~. When you do this~~, your home directory ~~(~~ ^-^where your files are typically saved ^-^ ~~)~~ ~~is in~~ ^would be^ the folder `/root`^,^ not ^the root node^~~at~~, `/`. The `/root` folder is not to be confused with the ~~slash (root)~~ ^`/`^ the beginning of all the files. Just like if you were logged in as ~~student~~ ^the user `student`^ you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
+
 > ### Important
 
 > A root user is someone who has access to everything on the computer. They could even delete everything in a computer. It is best practices to disable root or use a VERY strong password. For example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words.
+
+JWG: The first of several things presented as important or urgent that have no bearing on the task at hand. Does this serve the tone of the scenario? I tried to qualify it a little but I fear my addition was more of a tangent than anything else.
+
+> A root user is someone who has access to everything on the computer. They could even delete everything in a computer. ~~It is~~ /Best practices ^are^ to disable root or use a VERY strong password~~.~~ ^(^for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words^)^. ^When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!^
 
 
 
