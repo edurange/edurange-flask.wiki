@@ -64,7 +64,7 @@ JWG: This isn't saying anything we haven't both alluded to and stated explicitly
 
 > - Simple interface
 
-JWG: These are vague and overlapping, both with each other and the other adjacent items on the list. I think they're better served by concrete arguments. It's a little wordy and also manages to not explicitly explain that CLI commands can be composed together.
+JWG: These are vague and overlapping, both with each other and the other adjacent items on the list. I think they're better served by concrete arguments. Not satisfied with my addition. It's a little wordy and also manages to not explicitly explain that CLI commands can be composed together.
 
 > ~~- Simple design~~
 
