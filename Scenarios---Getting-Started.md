@@ -1,3 +1,7 @@
+# Full Text
+
+# Edit Notes
+
 JWG: Preliminary thoughts - For this first edit pass I'm going to exclude a few things. For one, there's a lot of authorial intent in the "CyberSec" storytelling aspect of the scenarios and I don't have a good feel for what's desired there yet. Two, there's a number of places where I'd like to contest factual content, but so far the inconsistencies I've found don't seem severe enough to pose a problem to the educational value of the scenario. In both cases I felt it was safe to leave edits aside until I've had time to gather information from senior members of the group.
 
 
