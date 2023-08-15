@@ -745,9 +745,17 @@ JWG: Trying to make this step more symmetric with the previous one.
 
 > When in a man page and you need to get out, just type `q`
 
+JWG: Punctuation.
+
+> When in a man page and you need to get out, just type `q`^.^
+
 > TASK: Open the man page for `mv`. Can you give a brief description of what the command `mv` does?
 
 > - If you don't see it highlighted, you may have typed something by mistake or your console colors may not be optimized. If you typed something by mistake, just retype `/-l` etc.
+
+JWG: We have no other attempts at addressing console configuration, so there's effectively no way for a student to fix console colors if that is the problem here. Should it even be mentioned? Is this a problem that actually occurs in practice? Do students actually get hung up here with any consistency or do they manage to find the relevant text even without highlighting?
+
+> - If you don't see it highlighted, you may have typed something by mistake^,^ or your console colors may not be ~~optimized~~^set up properly^. ~~If you typed something by mistake, just retype `/-l` etc.~~ ^Try retyping `/-l`.^
 
 > <question 3>
 
