@@ -615,7 +615,7 @@ JWG: While I'm trying not to make serious content edits right now I've seen enou
 
 JWG: Aligning content to the list pattern. Tempted to expound further here but it would slow the pace of the exercise.
 
-> The fourth ^command^ sends you backwards (up) a level. ^Why does it do that? `..`, pronounced "dot-dot", is a special shorthand meaning the parent of the directory at that point on the path. Similarly, `.` means the current directory. Why would you need that?^
+> The fourth ^command^ sends you backwards (up) a level. ^Why does it do that? `..`, pronounced "dot-dot", is a special shorthand meaning the parent of the directory at that point on the path. Similarly, `.` means the current directory. (Why would you need that? A full explanation would take too long at this point, but suffice to say that the `.` helps you specify a file that's in your current directory in cases where it would be ambiguous otherwise.)^
 
 > TASK: `cd` to `/bin` then `cd` back to your home directory.
 
@@ -657,13 +657,13 @@ JWG: Grammar, punctuation.
 
 JWG: Maybe I'll have to roll this back but I'm going to make an executive decision here and say that if we're teaching serious Linux users, they can use proper vocabulary like "directory" without much handholding.
 
-> That's a lot of info! What you see ~~is~~ ^are^ all the files and ^directories^ in the ^directory (folder) where^ you are ~~at~~ currently ^working^.
+> That's a lot of info! What you see ~~is~~ ^are^ all the files and ~~folders~~ ^directories^ in the ^directory (folder) where^ you are ~~at~~ currently ^working^.
 
 > - The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. `rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.
 
 JWG: Discussion of octal permissions representation is not relevant to this usage of ls, and of limited merit given most modern distributions of chmod support the symbolic permission notation. This might be a good place to refer to an external source since it isn't a necessary point to understand in order to complete the scenario.
 
-> - The first column is ^a string of characters indicating^ the type of file followed by ^its^ permissions. ^A^ `–` ^at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based on the user owning the file, users in the group owning the file, or all other users, hence the permission string repeats each `rwx` three times. Finer control over permissions is possible, but those details are not displayed by `ls`.^ ~~`rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.~~
+> - The first column is ^a string of characters indicating^ the type of file followed by ^its^ permissions. ^A^ `–` ^at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based on the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.)^ ~~`rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.~~
 
 > - The next column is the number of links or directories in the folder
 
@@ -724,7 +724,7 @@ JWG: The informal grammar was bugging me and punctuation didn't fix the vibe.
 
 > To search inside a man page, you use a `/` . Now type `/-l` and hit enter. You will probably see the page move to the first occurrence found and on top of that you should see that `-l` was highlighted. To move around your search keep hitting `n` (stands for next) until you see `-l` highlighted to the left. This will be above `-L` Long listing stands for listing the items in a row as seen in figure 2
 
-JWG: Trying to get the punctuation and voice more consistent.
+JWG: Trying to get the punctuation and voice more consistent. Also it seems like "figure 2" might have been an explicit thing at one time - do we need to add some sort of title to the ls -la example so that there's an anchor to refer back to?
 
 > #### ^Find "^-l^"^
 
