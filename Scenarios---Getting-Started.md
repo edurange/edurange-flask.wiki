@@ -582,12 +582,17 @@ JWG: The first of several things presented as important or urgent that have no b
 
 > ## Commands 
 
-> What is a command? Commands are executable programs that you can call from your command-line terminal. The most common place to look for bash commands is in the `/bin` folder. Let's get started right away and use two different commands.
+> What is a command? Commands are executable programs that you can call from your command-line terminal. The most common place to look for ~~bash~~ ^shell^ commands is in the `/bin` folder. Let's get started right away and use two different commands.
 
 > ### cd
 
 > `cd` stands for "change directory", meaning to navigate to a new folder.
 > Type each of the following. One at a time. Hitting enter after each
+
+JWG: Punctuation.
+
+> `cd` stands for "change directory", meaning to navigate to a new folder.
+> Type each of the following~~.~~^,^ /one at a time~~.~~^,^ /hitting enter after each^.^
 
 > ```sh
 > cd /
@@ -602,13 +607,25 @@ JWG: The first of several things presented as important or urgent that have no b
 
 > The third command sends you to your home directory
 
+JWG: While I'm trying not to make serious content edits right now I've seen enough logs where students spam cd or ls that the following seems like it might be a helpful point.
+
+> The third command sends you to ^the default location,^ your home directory^, because no path was specified with the command.^
+
 > The fourth sends you backwards (up) a level.
+
+JWG: Aligning content to the list pattern. Tempted to expound further here but it would slow the pace of the exercise.
+
+> The fourth ^command^ sends you backwards (up) a level. ^Why does it do that? `..`, pronounced "dot-dot", is a special shorthand meaning the parent of the directory at that point on the path. Similarly, `.` means the current directory. Why would you need that?^
 
 > TASK: `cd` to `/bin` then `cd` back to your home directory.
 
 > ### ls
 
 > `ls` "lists" the files and directories of where you are now.
+
+JWG: I don't see anything to be gained by scoping the behavior of ls just to the current directory.
+
+> `ls` "lists" files and directories.
 
 > Type
 
@@ -624,6 +641,12 @@ JWG: The first of several things presented as important or urgent that have no b
 
 > Now type
 
+JWG: Grammar, punctuation.
+
+> There are parameters and options you can give a command. What if you wanted to ^both^ list the permissions of a file and find hidden files? (Yes^,^ there are hidden files!)
+
+> Now type^:^
+
 > ```sh
 > ls -la
 > ```
@@ -632,7 +655,15 @@ JWG: The first of several things presented as important or urgent that have no b
 
 > That's a lot of info! What you see is all the files and folders in the folder you are at currently.
 
+JWG: Maybe I'll have to roll this back but I'm going to make an executive decision here and say that if we're teaching serious Linux users, they can use proper vocabulary like "directory" without much handholding.
+
+> That's a lot of info! What you see ~~is~~ ^are^ all the files and ^directories^ in the ^directory (folder) where^ you are ~~at~~ currently ^working^.
+
 > - The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. `rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.
+
+JWG: Discussion of octal permissions representation is not relevant to this usage of ls, and of limited merit given most modern distributions of chmod support the symbolic permission notation. This might be a good place to refer to an external source since it isn't a necessary point to understand in order to complete the scenario.
+
+> - The first column is ^a string of characters indicating^ the type of file followed by ^its^ permissions. ^A^ `–` ^at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based on the user owning the file, users in the group owning the file, or all other users, hence the permission string repeats each `rwx` three times. Finer control over permissions is possible, but those details are not displayed by `ls`.^ ~~`rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.~~
 
 > - The next column is the number of links or directories in the folder
 
@@ -646,12 +677,30 @@ JWG: The first of several things presented as important or urgent that have no b
 
 > - And finally the file name
 
+JWG: A little bit of cleanup. Also this is the first reference to touch. I'm tempted to remove it but for now I'll just format it so the it's obvious that the term corresponds to a command.
+
+> - The ~~next~~ ^second^ column is the number of links or ^sub-^directories in the ~~folder~~ ^directory, if this file is a directory. (In Linux, we tend to think of all things as files; even directories are just a special type of file.)^
+
+> - The ~~3rd~~ ^third^ column is the user that owns the folder/file^.^
+
+> - The ~~4th~~ ^fourth^ ~~column~~ is the group that owns the folder/file^.^
+
+> - The ~~5th~~ ^fifth^ is the size of the file/folder^.^
+
+> - The ~~6th~~ ^sixth^ is the ~~month day~~ ^date^ and time it was last edited~~/~~^ (or `touch`ed).^
+
+> - And finally^,^ the file name^.^
+
 
 
 
 > ### Man Pages
 
 > Man Pages is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
+
+JWG: Just formatting.
+
+> ^"^Man /pages^"^ is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
 
 > Type
 
@@ -663,15 +712,32 @@ JWG: The first of several things presented as important or urgent that have no b
 
 > Remember we typed `ls -la`? Let's learn what `-l` and `-a` is!
 
+JWG: The informal grammar was bugging me and punctuation didn't fix the vibe.
+
+> Remember ^how^ we typed `ls -la`? Let's learn what `-l` and `-a` ~~is~~ ^do^!
+
 
 
 > #### -l
 
 > To search inside a man page, you use a `/` . Now type `/-l` and hit enter. You will probably see the page move to the first occurrence found and on top of that you should see that `-l` was highlighted. To move around your search keep hitting `n` (stands for next) until you see `-l` highlighted to the left. This will be above `-L` Long listing stands for listing the items in a row as seen in figure 2
 
+JWG: Trying to get the punctuation and voice more consistent.
+
+> #### ^Find "^-l^"^
+
+> To search inside a man page, you ^can^ use ~~a~~ `/`~~.~~^;^ ~~Now~~ type `/-l` and hit enter. You ~~will probably~~ ^should^ see the page move to the first occurrence found and ~~on top of that you should see~~ that `-l` ~~was~~ ^is^ highlighted. ^You can jump to the next matching result by^ ~~To move around your search keep~~ hitting `n` (stands for ^"^next^"^)^.^ ^Press `n`^ until you see `-l` highlighted to the left~~.~~^;^ /this will be above ^the line for^ `-L`^.^ ^The^ /long listing ^option shows results with details in columns as seen in the earlier exercise.^ ~~stands for listing the items in a row as seen in figure 2~~
+
 > #### -a
 
 > Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (stands for back) until you find the entry for `-a` which is above `-A`. The man page is telling you that files that start with `.` like `.bashrc` (which are typically hidden) are now going to be displayed.
+
+JWG: Trying to make this step more symmetric with the previous one.
+
+> #### ^Find "^-a^"^
+
+> Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (stands for back) until you find the entry for `-a` which is above `-A`. The ^explanation on the^ man page ^might be a little terse. Remember when we mentioned that files can be hidden? By default, `ls` ignores file names that start with `.`. The all option specifies^ ~~is telling you~~ that files that start with `.` like `.bashrc` (which are typically hidden) ~~are now going to~~ ^should^ be displayed.~~ 
+
 
 > #### q
 
