@@ -625,7 +625,7 @@ JWG: Aligning content to the list pattern. Tempted to expound further here but i
 
 JWG: I don't see anything to be gained by scoping the behavior of ls just to the current directory.
 
-> `ls` "lists" files and directories.
+> `ls` "lists" ~~the~~ files and directories ~~of where you are now~~.
 
 > Type
 
@@ -698,11 +698,13 @@ JWG: A little bit of cleanup. Also this is the first reference to touch. I'm tem
 
 > Man Pages is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
 
+> Type
+
 JWG: Just formatting.
 
 > ^"^Man /pages^"^ is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
 
-> Type
+> Type^:^
 
 > ```sh
 > man ls
