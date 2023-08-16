@@ -32,7 +32,7 @@ csrf_protect.exempt(blueprint_routing_sister)
 
 The first thing we need to do is declare a **new** BluePrint instance.  That's this line: ```blueprint_routing_sister = Blueprint('public_sister', __name__)``` Obviously you want to name it something else like earlier mentioned.  Where you see `public_sister`, that is the directory name I used for my extra file, but you can/probably should just leave it in the regular public folder. That's your call.
 
-Next, we'll **import** the currently existing db session and make a reference of it with ```db_ses = db.session```. (you can use any name but that is our convention, so to keep things clear, that's recommended). You'll use this instance reference variable for all your database queries.
+Next, we'll **import** the currently existing db session and make a reference of it with ```db_ses = db.session```. (you can use any name but that is our convention, so to keep things clear, that's recommended). You'll use this `db_ses` instance reference variable for all your database queries.
 
 The next line is very important, and isn't as bad as it looks.  Basically, we have two different CSRF token schemes running currently, one for the legacy app, and one for Edurange-React.  This line will disable the protection that the legacy app will try to impose on your routes, which we don't want. ```csrf_protect.exempt(blueprint_routing_sister)```.  To be clear, your route will still be protected if you choose to do so by way of a CSRF token check (which you definitely should do for production, but is okay to skip for early development).  There will be a whole other section on tokens, though, so for now we just disable it and move on.
 
