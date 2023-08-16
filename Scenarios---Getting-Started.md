@@ -481,7 +481,7 @@ JWG: I'm tempted to rework this significantly but I'd like to have a larger disc
 
 > Use the credentials and IP Address provided on the scenario page to SSH into the exercise
 
-JWG: May come back to this to elaborate instructions, add styling for emphasis. Should we consider a short definition of an IP address, or describing authorization conventions such as the <user>@<domain> idiom?
+JWG: May come back to this to elaborate instructions, add styling for emphasis. Should we consider a short definition of an IP address, or describing authorization conventions such as the `<user>@<domain>` idiom?
 
 > Use the credentials and IP /address provided on the scenario page to SSH into the exercise^.^
 
