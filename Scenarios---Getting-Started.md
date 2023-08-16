@@ -706,7 +706,7 @@ JWG: A little bit of cleanup. Also this is the first reference to touch. I'm tem
 
 JWG: Just formatting.
 
-> ^"^Man /pages^"^ is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
+> ^"^Man /pages^"^ is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files~~?~~^,^ `ls`~~!~~^?^ Let's find that man page.
 
 > Type^:^
 
