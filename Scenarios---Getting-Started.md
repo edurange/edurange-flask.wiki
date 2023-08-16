@@ -473,7 +473,7 @@ JWG: The de facto introductory scenario. I felt this one was a bit on the easy s
 
 > Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by the malicious corporations and individuals and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here. To protect yourself, your company and your community. And it all starts here, at the beginning, with a terminal command prompt.
 
-JWG: I'm tempted to rework this significantly but I'd like to have a larger discussion about what we're doing with this prose throughout the scenarios. Just a few basic corrections for now. I did feel like "corporations and individuals" was a weird mix of specific and vague (ie why not state actors, terrorists?) and so I substituted an umbrella term. Perhaps we could use something of a story bible to introduce some standards and guidance on how the fictional aspect of the scenarios are presented.
+JWG: I'm tempted to rework this significantly but I'd like to have a larger discussion about what we're doing with this prose throughout the scenarios. Just a few basic corrections for now. I did feel like "corporations and individuals" was a weird mix of specific and vague (ie why not state actors, terrorists?) and so I substituted an umbrella term. Perhaps we could use something of a story bible to introduce some standards and guidance on how the fictional aspect of the scenarios are presented. Can we at least consider a title more exciting than intern?
 
 > Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by ~~the~~ malicious ~~corporations and individuals~~ ^influences^ and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here~~.~~ ^; /to protect yourself, your company and your community. ^This is^ O the beginning - ~~And~~ it all starts here, ~~at ~~O~~the beginning,~~ with a terminal command prompt.
 
@@ -481,9 +481,9 @@ JWG: I'm tempted to rework this significantly but I'd like to have a larger disc
 
 > Use the credentials and IP Address provided on the scenario page to SSH into the exercise
 
-JWG: May come back to this to elaborate instructions, add styling for emphasis.
+JWG: May come back to this to elaborate instructions, add styling for emphasis. Should we consider a short definition of an IP address, or describing authorization conventions such as the <user>@<domain> idiom?
 
-> Use the credentials and IP Address provided on the scenario page to SSH into the exercise^.^
+> Use the credentials and IP /address provided on the scenario page to SSH into the exercise^.^
 
 
 
@@ -493,6 +493,10 @@ JWG: May come back to this to elaborate instructions, add styling for emphasis.
 > ## Using the Terminal Commands
 
 > When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the terminal. The terminal is a text based representation of your computer (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
+
+JWG: We go from using 'terminal' to 'command line' without explicitly defining them as synonymous for our purposes. Should we distinguish the two? Should the concept of other serial connections be defined in contrast, eg to TTY text mode delivering a command prompt?
+
+> When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the ^command line through a^ terminal. The ~~terminal~~^command line^ is a text based representation of your computer (rather than graphical). Learning to use the ~~terminal~~^command line^ will help you along your path to protecting your community and your self.
 
 > Why should you learn the command line?
 
@@ -508,7 +512,7 @@ JWG: Just punctuation consistency.
 
 JWG: Kind of a preferential change here; trying to appeal to students' prior experience.
 
-> - ^Just like keyboard shortcuts in a GUI, the command line is quick to use.^ ~~Doing~~ /Anything from ~~a simple task of renaming a file,~~ changing a user information ~~and~~ ^to^ searching for files is faster and easier through command line once you are comfortable with it.
+> - ^Just like keyboard shortcuts in a GUI, the command line is quick to use.^ ~~Doing~~ /Anything from ~~a simple task of renaming a file,~~ changing a user information ~~and~~ ^to^ searching for files is faster and easier through ^the^ command line once you are comfortable with it.
 
 > - Scalability
 
@@ -564,7 +568,7 @@ JWG: I think this could use a general rework and/or some illustrations to help. 
 
 > The root, signified by a `/` , is the beginning of your files. But you can also log in as the root user. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as student you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
 
-JWG: I think it's unnecessary to jump into this ambiguity in this manner. It's like we've sought out a confusing bit of UNIX trivia, not something that flows from educational content being presented in this scenario. Additionally, it seems incongruous to be presenting this information as something students need to be warned of, but assuming that they are already familiar enough with the filesystem to know confidently where their own home directory is. I won't remove it, but I think it goes down easier with a little additional context provided before.
+JWG: I think it's unnecessary to jump into this ambiguity in this manner. It's like we've sought out a confusing bit of UNIX trivia, not something that flows from educational content being presented in this scenario. Additionally, it seems incongruous to present this information as something students need to be warned of, but then assume that they are already familiar enough with the filesystem to know confidently where their own home directory is. I won't remove it, but I think it goes down easier with a little additional context provided before.
 
 > ^In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because they have control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. For example:^
 
@@ -771,12 +775,32 @@ JWG: We have no other attempts at addressing console configuration, so there's e
 > ```
 >  You should see something similar to `/home/yourusername`. To learn more type `man pwd` , then to get out of that page type `q`
 
+JWG: Formatting, punctuation.
+
+> `pwd` stands for "/print working directory" - it will tell you where you are within the filesystem.
+
+> Now type ~~in~~^:^
+
+> ```sh
+> pwd
+> ```
+
+>  You should see something similar to `/home/yourusername`. To learn more type `man pwd` ~~,~~^.^ ^(Remember,^ ~~then to get out of that page~~ type `q` ^to exit when you're done with `man`.)^
+
+
+> TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
+
+JWG: Not changing for now but I'd like to revisit the wording of "Travel as deep as that folder will go."
 
 > TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
 
 > ### sudo
 
 > Sometimes commands can only be run as a super user. This is when the command sudo comes to use (which stands for: superuser do). This gives unprivileged users access to privileged commands. The use of sudo in EDURange is restricted, however.
+
+JWG: Minor touchup to spelling, punctuation. But why is it here? Wouldn't it be more meaningful/memorable if it were discussed relative to the other information about root? None of the points about privileged commands really get reinforced afterwards - are they making an effective impression on students? Also, this is the first use of the term superuser - should it be defined relative to root, since that already has been discussed? Further, isn't it a little too specific to say that use is just restricted in edurange? It's restricted in most systems. Should we mention the sudoers file, or that sudo attempts get logged for security?
+
+> Sometimes commands can only be run as a ~~super user~~^superuser^. This is when the command ^`^sudo^`^ comes to use (which stands for: "superuser do"). This gives unprivileged users access to privileged commands. The use of ^`^sudo^`^ in EDURange is restricted, however.
 
 
 
