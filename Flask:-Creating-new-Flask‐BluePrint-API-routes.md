@@ -36,7 +36,7 @@ The next line is very important, and isn't as bad as it looks.  Basically, we ha
 
 The next thing is to define our actual route.  Here is an example:
 
- @blueprint_routing_sister.route("/home_sister/api/myAPIcall", methods=["POST"]
+@blueprint_routing_sister.route("/home_sister/api/myAPIcall", methods=["POST"]
 def myAPIcall():
     
     data = request.json
