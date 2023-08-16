@@ -36,7 +36,7 @@ The next line is very important, and isn't as bad as it looks.  Basically, we ha
 
 The next thing is to define our actual route.  Here is an example:
 
-``` @blueprint_routing_sister.route("/home_sister/api/myAPIcall", methods=["POST"]
+ @blueprint_routing_sister.route("/home_sister/api/myAPIcall", methods=["POST"]
 def myAPIcall():
     
     data = request.json
@@ -44,7 +44,7 @@ def myAPIcall():
 
     databaseUser = db_ses.query(User).filter(User.id == userId).first()
 
-    return jsonify(message: here's your user ID {userId}) ```
+    return jsonify(message: here's your user ID {userId}) 
 
 Again, you will want to replace the `_sister` with your own unique extension and use the blueprint instance you declared earlier.  However, it is important that you do not use a route like this `/api/myApiCall` for legacy CSRF protection reasons.  It just won't work.  So just add any arbitrary route root name in front of it and you'll be fine.
 
