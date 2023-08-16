@@ -11,7 +11,7 @@ Introduction:
 
   Normally, it would make sense to start "at the start", in React, but in this case I think it will be more clear if we start in Flask, and that's where I recommend you read first, with "Flask: Creating new Flask-BluePrint API routes" below.
 
-  - [Flask: Creating new Flask-BluePrint API routes](https://github.com/edurange/edurange-flask/wiki/Getting-Started-with-React)
+  - [Flask: Creating new Flask-BluePrint API routes](https://github.com/edurange/edurange-flask/wiki/Flask:-Creating-new-Flask%E2%80%90BluePrint-API-routes)
   - [React: Making API Requests](https://github.com/edurange/edurange-flask/wiki/React:-Making-API-Requests)
   - [Flask: processing, and responding to API requests](https://github.com/edurange/edurange-flask/wiki/Front-End-Overview)
   - [React-Flask: User Identification && Auth (tokens)]
