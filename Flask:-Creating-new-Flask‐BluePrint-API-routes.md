@@ -49,8 +49,6 @@ def myAPIcall():
 ```
 Again, you will want to replace the `_sister` with your own unique extension and use the blueprint instance you declared earlier.  However, it is important that you do not use a route like this `/api/myApiCall` for legacy CSRF protection reasons.  It just won't work.  So just add any arbitrary route root name in front of it and you'll be fine.
 
-Also worth noting: you should probably use POST for most of your routes unless there's a good reason.  While technically, GET requests are 'supposed' to be for getting non-user-specific and non-sensitive items, they are much more complicated because they don't generally include a request body, which means they also don't have any JSON to parse.
-
 In this simple API route, we access an object called `request`, which is semi-magical in the sense that it simply becomes available when a route request is made.  In any case, within the request are various 'categories' of data, including `headers` and `json`, the latter of which comes from the `body` of the incoming request.  Here, we want the JSON, so we access it with the `.json` extension.
 
 Next, we pull the `id` property out of the json data (which is, as the name suggests, a JSON style unordered list object) and save it in a variable `userId`.
@@ -58,3 +56,6 @@ Next, we pull the `id` property out of the json data (which is, as the name sugg
 Next, a query is made to the User table, with filters to only return the user with the userId that was specified.
 
 Finally, a 'jsonified' return is sent back to the requester (in JSON format). 
+
+note: You should probably use POST for most of your routes unless there's a good reason.  While technically, GET requests are 'supposed' to be for getting non-user-specific and non-sensitive items, they are much more complicated because they don't generally include a request body, which means they also don't have any JSON to parse.
+
