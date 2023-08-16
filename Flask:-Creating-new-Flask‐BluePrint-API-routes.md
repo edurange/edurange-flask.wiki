@@ -28,5 +28,8 @@ csrf_protect.exempt(blueprint_routing_sister)
 
 
 
-  The amount of imports you should need at this point should be fairly minimal  The first thing you need to do is declare your BluePrint instance.
+  As you can see, the number of imports you should need at this point should be fairly low, and I think you'll find you won't need a lot more for most things apart from what's included here.  
 
+The first thing we need to do is declare a **new** BluePrint instance.  That's this line: ```blueprint_routing_sister = Blueprint('public_sister', __name__)```
+
+as well as **import** the currently existing db session and make a copy (instance?) of it. (not quite sure on the technicals there). ```blueprint_routing_sister = Blueprint('public_sister', __name__)```
