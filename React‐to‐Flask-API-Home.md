@@ -12,7 +12,7 @@ In this way, common things like smartphones or red box machines or even a basic 
 The point of all this is that when we are defining API routes, the intent is to both grant powerful abilities to users, devs, and other pieces of our app, but also to restrict those powers to exactly the functionality they need and nothing more. And furthermore, to abstract away the implementation as much as reasonably possible (on the Flask end), not only for user experience, but for application safety and security.
 --End Introduction--
 
-  This Wiki section will include an example of some of a "single" API route from start to end.  
+  This Wiki section will include an example of a "single" API route from start to end.  
   
   Note: BluePrint (or Flask-BluePrint) is a library that does the backend routing in our app, but it runs in Flask, so when you see BluePrint, it is more-or-less synonymous with Flask when it comes to backend routing.
   
