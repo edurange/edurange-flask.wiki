@@ -9,7 +9,7 @@ But actually, I think the most important quality of an API is to define what **c
 
 In this way, common things like smartphones or red box machines or even a basic car are essentially operated by way of API.  
 
-The point of all this is that when we are defining API routes, the intent is to both grant powerful abilities to users, devs, and other pieces of our app, but also to restrict those powers to exactly the functionality they need and nothing more. And furthermore, to abstract away the implementation as much as reasonably possible, not only for user experience, but for application safety and security.
+The point of all this is that when we are defining API routes, the intent is to both grant powerful abilities to users, devs, and other pieces of our app, but also to restrict those powers to exactly the functionality they need and nothing more. And furthermore, to abstract away the implementation as much as reasonably possible (on the Flask end), not only for user experience, but for application safety and security.
 --End Introduction--
 
   This Wiki section will include an example of some of a "single" API route from start to end.  
