@@ -7,4 +7,4 @@
   - [Conventions](https://github.com/edurange/edurange-flask/wiki/React-Project-Conventions)
   - [Security](https://github.com/edurange/edurange-flask/wiki/Front-End-Security)
   - [Accessibility](https://github.com/edurange/edurange-flask/wiki/Accessibility-Matters)
-  - [React-to-flask API Home](https://github.com/edurange/edurange-flask/wiki/React-to-Flask-API-Home)
+  - [React-to-flask API Home](https://github.com/edurange/edurange-flask/wiki/React%E2%80%90to%E2%80%90Flask-API-Home)
