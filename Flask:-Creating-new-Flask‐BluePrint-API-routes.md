@@ -1,7 +1,7 @@
 
 When you're learning to create new API routes, you're probably going to feel intimidated to 'mess something up', but if you follow this guide, you'll see that, while it does take some time to get the hang of this stuff, mistakes can be rolled back by simply commenting out errant code, or at the very worst, disabling your 'views' file.
 
-Speaking of `views` files, the first thing you will need to do is create a new views file of your own, where you will define your new routes.  The easiest way to do that is to simply copy paste from the original `public/views.py`, or from a template that you will find in this wiki (not yet implemented).
+Speaking of `views` files, the first thing you will need to do is create a new views file of your own, where you will define your new routes.  The easiest way to do that is to simply copy paste from the original `public/views.py`, or from a template that you will find in this wiki or in the window below.
 
 After that, rename the file to something unique and brief that you will use as an extension for all of your 'mirror' files.  When I did this, I just slapped a `_sister` to the end of all my files and important variables where confusion might become an issue, so `csrf_token` became `csrf_token_sister`, `home.html` became `home_sister.html`, and `views.py` became `views_sister.py` (to be clear, when I say 'became' I mean I made an extra, not a replacement!).  By keeping a common naming convention like this, and using it any time there could be confusion, I had no problem confusing which file to use at which time.
 
