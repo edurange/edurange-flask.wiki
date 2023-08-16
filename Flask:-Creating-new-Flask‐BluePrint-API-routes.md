@@ -37,8 +37,7 @@ Next, we'll **import** the currently existing db session and make a reference of
 The next line is very important, and isn't as bad as it looks.  Basically, we have two different CSRF token schemes running currently, one for the legacy app, and one for Edurange-React.  This line will disable the protection that the legacy app will try to impose on your routes, which we don't want. ```csrf_protect.exempt(blueprint_routing_sister)```.  To be clear, your route will still be protected if you choose to do so by way of a CSRF token check (which you definitely should do for production, but is okay to skip for early development).  There will be a whole other section on tokens, though, so for now we just disable it and move on.
 
 The next thing is to define our actual route.  Here is an example:
-```
-@blueprint_routing_sister.route("/home_sister/api/myAPIcall", methods=["POST"]
+```@blueprint_routing_sister.route("/home_sister/api/myAPIcall", methods=["POST"]
 def myAPIcall():
     
     data = request.json
@@ -47,6 +46,7 @@ def myAPIcall():
     databaseUser = db_ses.query(User).filter(User.id == userId).first()
 
     return jsonify(message: here's your user ID {userId})```
+
 Again, you will want to replace the `_sister` with your own unique extension and use the blueprint instance you declared earlier.  However, it is important that you do not use a route like this `/api/myApiCall` for legacy CSRF protection reasons.  It just won't work.  So just add any arbitrary route root name in front of it and you'll be fine.
 
 In this simple API route, we access an object called `request`, which is semi-magical in the sense that it simply becomes available when a route request is made.  In any case, within the request are various 'categories' of data, including `headers` and `json`, the latter of which comes from the `body` of the incoming request.  Here, we want the JSON, so we access it with the `.json` extension.
