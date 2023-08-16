@@ -30,7 +30,7 @@ csrf_protect.exempt(blueprint_routing_sister)
 
   As you can see, the number of imports you should need at this point should be fairly low, and I think you'll find you won't need a lot more for most things apart from what's included here. That said, never forget you have the original `views.py` to lean on in case you're feeling like something is missing...
 
-The first thing we need to do is declare a **new** BluePrint instance.  That's this line: ```blueprint_routing_sister = Blueprint('public_sister', __name__)``` Obviously you want to name it something else like earlier mentioned.
+The first thing we need to do is declare a **new** BluePrint instance.  That's this line: ```blueprint_routing_sister = Blueprint('public_sister', __name__)``` Obviously you want to name it something else like earlier mentioned.  Where you see `public_sister`, that is the directory name I used for my extra file, but you can/probably should just leave it in the regular public folder. That's your call.
 
 as well as **import** the currently existing db session and make a reference of it as `db_sess`. (you can use any name but that is our convention, so to keep things clear, that's recommended). You'll use this instance reference variable for all your database queries `db_ses = db.session`
 
