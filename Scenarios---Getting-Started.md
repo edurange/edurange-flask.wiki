@@ -810,6 +810,10 @@ JWG: Minor touchup to spelling, punctuation. But why is it here? Wouldn't it be 
 
 > Not all files appear as they really are. Just because you see a file that says, `imanimage.png` does not mean that it is an image. It could be a text file or a harmful file if executed! So... how do you protect yourself? One way is with the file command!
 
+JWG: PNG is a less commonly seen file format for most users; adding some context to make it clear that the file extension is the clue suggesting it's an image.
+
+> Not all files appear as they really are. Just because you see a file ~~that says~~^named^, `imanimage.png` does not mean that ~~it is an image~~^there is PNG image data inside^. It could be a text file^,^ or ~~a harmful file if executed~~ ^even contain harmful executable code^! ^File extensions are a convention for keeping things organized - not an enforced rule or a promise about what the file actually is. Whoever creates the file chooses its name and extension, however they like.^ So~~... how do you protect yourself~~^, how can you get more information on what a file actually contains^? One way is with the ~~file~~^`file`^ command!
+
 > ### file
 
 > To find out what a file really is regardless of its extension is file. Check out the man page. Give it a peruse by typing in man file. What type of options are there with file? Now let's test it. Type `q` to get out of the man page.
@@ -817,6 +821,16 @@ JWG: Minor touchup to spelling, punctuation. But why is it here? Wouldn't it be 
 > There are 2 files in your Linux box in a folder at your home directory called `/toLearn` . One is called `cat.jpg` and the other is `dog.jpg`
 
 > Both look like images to me! But if you type in `ls -l` you will notice that one is a lot larger in size than the other. One is about 25,000 bytes whereas the other is only about 20. Now let's see what is really going on.
+
+JWG: Some weird grammar, missed quoting commands, etc.
+
+> To find out what a file really is regardless of its extension^,^ ~~is file~~ ^try `file`^. Check out the man page~~. Give it a peruse by typing in man file~~ ^using `man file`^. What type of options are there with ~~file~~^`file`^? Now let's test it. Type `q` to get out of the man page.
+
+> There are 2 files in ~~your Linux box in a folder at your home directory~~ ^a directory^ called `~~/~~toLearn`^, under your home directory^. One is called `cat.jpg` and the other is `dog.jpg`^.^
+
+> Both look like images ~~to me!~~^, right?^ But if you type in `ls -l` you will notice that one is a lot larger in size than the other. One is about 25,000 bytes whereas the other is only about 20. ~~Now~~ /Let's see what is really going on.
+
+
 
 > Type
 
@@ -827,6 +841,30 @@ JWG: Minor touchup to spelling, punctuation. But why is it here? Wouldn't it be 
 > You'll see something like, dog.jpg: ASCII text
 
 > Now type
+
+> ```sh
+> file cat.jpg
+> ```
+
+> You'll see something like, cat.jpg: JPEG image data, Exif standard: TIFF image data, ... etc.
+
+JWG: Formatting.
+
+> Type^:^
+
+> ```sh
+> file dog.jpg
+> ```
+
+> You'll see something like ^
+
+> ```sh
+> > dog.jpg: ASCII text
+> ```
+
+> ^
+
+> Now type^:^
 
 > ```sh
 > file cat.jpg
