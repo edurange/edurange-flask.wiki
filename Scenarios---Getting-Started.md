@@ -689,7 +689,7 @@ JWG: A little bit of cleanup. Also this is the first reference to touch. I'm tem
 
 > - The ~~4th~~ ^fourth^ ~~column~~ is the group that owns the folder/file^.^
 
-> - The ~~5th~~ ^fifth^ is the size of the file/folder^.^
+> - The ~~5th~~ ^fifth^ is the size of the ~~file/~~folder^/folder.^
 
 > - The ~~6th~~ ^sixth^ is the ~~month day~~ ^date^ and time it was last edited~~/~~^ (or `touch`ed).^
 
@@ -856,10 +856,11 @@ JWG: Formatting.
 > file dog.jpg
 > ```
 
-> You'll see something like ^
+> You'll see something like^:
 
 > ```sh
-> > dog.jpg: ASCII text
+> user@GettingStarted$ file dog.jpg
+> dog.jpg: ASCII text
 > ```
 
 > ^
@@ -870,13 +871,26 @@ JWG: Formatting.
 > file cat.jpg
 > ```
 
-> You'll see something like, cat.jpg: JPEG image data, Exif standard: TIFF image data, ... etc.
+> You'll see something like^:
+
+> ```sh
+> user@GettingStarted$ file cat.jpg
+> cat.jpg: JPEG image data, Exif standard: TIFF image data, ... etc.
+> ```
+
+> ... etc.^
 
 > ### cat
 
 > Now let's learn a new command, cat. cat prints out the text from a file.
 
 > Type
+
+JWG: Formatting. Won't for now, but I could add some info about the name and purpose of cat here to make this more in line with discussion of other commands.
+
+> Now let's learn a new command, ~~cat~~^`cat`^. ~~cat~~^`cat`^ prints out the text from a file.
+
+> Type^:^
 
 > ```sh
 > cat dog.jpg
@@ -885,6 +899,18 @@ JWG: Formatting.
 > You should see something like:
 
 > `meow I am a doggo`
+
+JWG: Formatting.
+
+> ```sh
+> cat dog.jpg
+> ```
+
+> Go through to the end^.^ You should see something like:
+
+> ```sh
+> meow I am a doggo
+> ```
 
 > TASK: In your home directory there is a folder called `stuff`. Open that up and find out what file types are in there. One is a text file (ASCII). `cat` that and find the secret code inside.
 
@@ -895,19 +921,37 @@ JWG: Formatting.
 
 > ## Case Sensitivity/touch/echo/Angle Brackets
 
+JWG: Just a little vocabulary change for now. But this is a real grab bag of a section - should this maybe be reorganized into other parts?
+
+> ## Case Sensitivity~~/~~^,^ touch~~/~~^,^ echo~~/~~^, and^ ~~Angle Brackets~~^Input/Output Redirection^
+
 > ### Case Sensitivity
 
 > Case sensitivity means that HoW yoU labEL yoUR files matters. If you search for a file called hiya.docx, it would not be the same as finding a file, hiyA.docX.
 
+JWG: Changing to a definition rather than an implied example. Is there room for discussion of other systems that are typically case sensitive/insensitive?
+
+> Case sensitivity means that ~~HoW yoU labEL yoUR files matters~~^lower case characters are considered different than their upper case equivalents^. ^Most, but not all, Linux systems have case-sensitive file systems.^ If you search for a file called hiya.docx, it would not be the same as finding a file, hiyA.docX.
+
 > ### touch
 
 > `touch` is a command that ‘touches' a file. If the file exists it updates its modified date. If the file does not exist, then the file will be created with nothing in it. `man touch` to learn more.
+
+JWG: Slight changes to wording.
+
+> `touch` is a command that ‘touches' a file. If the file exists `touch` updates its modified date. If the file does not exist, then ~~the~~ ^an empty^ file will be created ~~with nothing in it~~ ^at that location^. `man touch` to learn more.
 
 > ### echo
 
 > `echo` will copy what you write to stdout (standard out, explained more later). You can use this in many different ways.
 
 > Type
+
+JWG: Relating this back to previously introduced concepts, name cleanup. I'd like to change "You can use this in many different ways." as well because the uses are not necessarily intuitive and I feel this kind of unquantified assertion can be discouraging to beginners.
+
+> `echo` will copy what you write ^back^ to ^the terminal standard output^ ~~stdout~~ (~~standard out~~ ^stdout^, ~~explained more later~~ ^which we'll explain further below^). You can use this in many different ways.
+
+> Type^:^
 
 > ```sh
 > echo "This is echoed"
@@ -921,12 +965,24 @@ JWG: Formatting.
 
 > Type
 
+JWG: Vocabulary/formatting cleanup. Should we mention that < and << will be covered later?
+
+> ### ~~Angle Brackets~~ Input/Output Redirection
+
+> ^Redirection operators, written with /angle /brackets as^ `>` `>>` `<` ^and^ `<<`^are used to automatically copy the output of one file or command to the input of another^. They have many uses. `>` /will replace a file with what you input. If the file already ~~existed~~ ^exists,^ `>` will delete everything in that file and replace it with what you sent it. In contrast if you use `>>`, this will append what you sent to the bottom of the file, leaving the rest of the file intact. Let's give it a try.
+
+> Type^:^
+
 > ```sh
 > echo "This is cool" > newfile
 > cat newfile
 > ```
 
 > Now type
+
+JWG: Formatting.
+
+> Now type^:^
 
 > ```sh
 > echo "This is cool too" > newfile
@@ -936,6 +992,12 @@ JWG: Formatting.
 > You can see that `>` will replace any text with what you send it. While `>>` will append to a file
 
 > Type
+
+JWG: Formatting, punctuation.
+
+> You can see that `>` will replace any text with what you send it~~.~~^,^ /while `>>` will append to a file^.^
+
+> Type^:^
 
 > ```sh
 > echo "This is another thing" >> secondfile
@@ -947,6 +1009,10 @@ JWG: Formatting.
 
 > Type
 
+JWG: Formatting.
+
+> Type^:^
+
 > ```sh
 > cat newfile >> secondfile
 > cat secondfile
@@ -954,7 +1020,15 @@ JWG: Formatting.
 
 > You can see the newfile appended to the end of secondfile whereas if you cat newfile it will still only have what we added to it earlier.
 
+JWG: Punctuation, grammar. Some vocabulary changes might be good (appended is kind of uncommon).
+
+> You can see the ^contents of^ newfile appended to the end of secondfile whereas if you ~~cat~~^`cat`^ newfile it will still only have what we ~~added~~^wrote^ to it earlier.
+
 > TASK: There is a folder in your home directory called `textfiles`. There are three files, append them all to a new file called, `alltogether.txt` in your personal directory. (Your home directory)
+
+JWG: Punctuation, grammar, vocabulary.
+
+> TASK: There is a ~~folder~~^directory^ in your home ~~directory~~ called `textfiles`. ~~There~~^Inside^ are three files~~,~~^;^ append them all to a new file called~~,~~ `alltogether.txt` in your ~~personal directory. (Your~~ home directory~~)~~^.^
 
 > The tip below is NOT required but only if you want a harder task!
 
@@ -962,7 +1036,19 @@ JWG: Formatting.
 
 > `echo "one"; echo "two"; echo "three";`
 
+JWG: Original had weird grammar, rewrite was easier than direct corrections.
+
+> ~~The tip below is NOT required but only if you want a harder task!~~
+
+> ~~There are many ways to~~ ^Optionally, for an extra challenge, there are ways to^ accomplish this in one line~~,~~. /Here is a hint for one way ^to do it.^~~,~~ /Type^:^
+
+> `echo "one"; echo "two"; echo "three"~~;~~`
+
 > One of the most useful tricks you can use angle brackets for is suppressing error messages. If you want to suppress all errors that may result from a command, add '2>/dev/null' to the end of your command. Ex: "find . filename 2>/dev/null". To learn more about what the number 2 stands for there, and what /dev/null is, read this reference on tty streams: <link TODO>
+
+JWG: I would like to come back to this, both to pick an external resource and also to add some more info to distinguish this part from the preceding task. Got rid of the exemplary qualifier because this is actually a pretty boring trick, and most students won't have seen explosions of output where redirecting error output actually helps. I think we can do a better job at elaborating the points here than I would expect from a reference on TTY. Problem though; find hasn't been introduced yet, so we don't have a great example case at hand.
+
+> One ~~of the most~~ useful tricks you can ~~use angle brackets for~~ ^do with redirection operators^ is suppress~~ing~~ error messages. ^Say you have a command that produces lots of output, like searching through a big directory with `find`, and sometimes that command produces errors, for example when `find` tries to search a directory for which you don't have permissions.^ If you want to ^just focus on the normal output, and^ suppress all errors that may result ~~from a command~~, add '2>/dev/null' to the end of your command. ~~Ex~~^For example^: "find . filename 2>/dev/null". To learn more about what the number 2 stands for ~~there~~, and what /dev/null is, read this reference on tty streams: <link TODO>
 
 
 > <question 5>
@@ -975,6 +1061,10 @@ JWG: Formatting.
 
 > vim is a program that is used to edit files, and will hopefully be your new best friend! There are different editors out there for example, nano and emacs. To create a file just type
 
+JWG: Editorial comment - this is cruel. Also we're not showing how to use other editors, do they really belong here with such fleeting mentions?
+
+> ~~vim~~^`vim`^ is a program that is used to edit files, and ~~will~~ hopefully ^it will^ be your new best friend! ~~There are different editors out there for example, nano and emacs.~~ To create a file ^with `vim`^ just type^:^
+
 > ```sh
 > vim mynewfile.txt
 > ```
@@ -985,9 +1075,25 @@ JWG: Formatting.
 > vim thisisfun
 > ```
 
+JWG: We haven't covered exiting vim yet, so we shouldn't expect students to be able to invoke it twice while following the directions in order. Do we want them specifically to open the existing file?
+
+> ~~Or
+
+> ```sh
+> vim thisisfun
+> ```~~
+
 > To edit a file that is already created it's the same procedure, just make sure not to misspell it or you'll create a new file with that spelling.
 
+JWG: Add some qualified language for clarity.
+
+> To edit a file that is already created it's the same procedure~~,~~ ^-^ just make sure not to misspell ~~it~~ ^the file's name in the command^ or you'll create a new file with that spelling.
+
 > Once you are in vim the main key strokes to editing a file are:
+
+JWG: Formatting, front loading some information about how vim differs from GUI text editors. Do I mention less used vim modes? What mode vim starts in by default?
+
+> ^`vim` works a little different than editors or word processors you may have encountered before. `vim` has two "modes"; one for reading and scrolling through a file called "command mode", and another for making changes to the file called "insert mode". Some keystrokes are only available in a certain mode, or do different things according to which mode you're in. ^ Once you are in ~~vim~~^`vim`^ the main keystrokes to editing a file are:
 
 > - `i` - This puts you in edit mode to type and delete text like you normally would
 
@@ -1003,13 +1109,45 @@ JWG: Formatting.
 
 > `$` - will take you to the end of a line
 
+JWG: Punctuation, vocabulary.
+
+> - `i` - This puts you in ~~edit~~ ^insert^ mode to type and delete text like you normally would^.^
+
+> - `esc` - Hitting the escape key will take you out of ~~edit~~ ^insert^ mode. 
+
+> ^-^ `:w` - ~~These~~^This^ keystroke~~s~~ will save the file. `w` stands for write.
+
+> ^-^ `:q!` - To quit without saving. Did you edit a file and don't want to commit that change? ~~These~~^This^ keystroke~~s~~ will exit ~~vim~~^'vim'^ and NOT save your file.
+
+> - `:q` - ~~These~~^This^ keystroke~~s~~ will quit ~~the vim program~~^`vim`^. ~~You can also do `:wq` to save the file and quit right away.~~ `:q` will not work unless you have saved your file or you have made no changes what-so-ever. ^You can also do `:wq` to save the file and quit right away.^
+
+> `dd` - When you are ^in command mode (^NOT in ~~edit~~ ^insert^ mode^)^ this will delete an entire line. ~~(~~Make sure your cursor is on the line you want to delete~~)~~.
+
+> `u` - If you make changes that you didn't mean to, you can press `u` for 'undo'^.^ ~~-~~ And if you undo too many things you can press ~~Ctrl+R~~^`ctrl+r`^ to 'redo'^.^
+
+> `0` - ^A^ zero will take you to the beginning of a line^.^
+
+> `$` - ^The dollar sign^ will take you to the end of a line^.^
+
 > There is a LOT that vim can do but we won't list it all here. Do a search on the internet to learn more! You can also check out a vim command cheat sheet, here and here. But at the end of this lesson will be a couple more commands that you will find to be amazingly helpful! You can also check out vimtutor:
 
 > ```sh
 > vimtutor
 > ```
 
+JWG: External links are missing/broken. We should have a larger discussion on which external resources we really want to use (and can expect to have longevity/not change URLs) and which things we should create as our own documentation/copy.
+
+> There is a LOT that vim can do^, too much to^ ~~but we won't~~ list it all here. ~~Do a search on the internet to learn more! You can also check out a vim command cheat sheet, here and here.~~ ~~But at~~^By^ the end of this lesson ^we^ will ~~be a couple~~ ^will introduce a few^ more commands that you will find to be ~~amazingly~~ helpful~~!~~^.^ ^Do a search on the internet to learn more! `vim` is a popular and widely used tool, and there are many resources on it, even whole books.^ You can also check out ~~vimtutor~~^`vimtutor`, a command line tutorial that comes with most `vim` installs^:
+
+> ```sh
+> vimtutor
+> ```
+
 > TASK: In your home directory in a folder called `editme` there is a file called `editme.txt`, open that up in vim. Delete lines 4 and 5 and add 2 more lines of anything you would like at the end of the file. Don't forget to save.
+
+JWG: Punctuation.
+
+> TASK: In your home directory ~~in~~^there is^ a folder called `editme`^, and underneath^ there is a file called `editme.txt`~~,~~ ^.^ /Open that up in ~~vim~~^`vim`^. Delete lines 4 and 5 and add ~~2~~^two^ more lines of anything you would like at the end of the file. Don't forget to save.
 
 > ### Regular Expressions
 
@@ -1021,6 +1159,16 @@ JWG: Formatting.
 
 > [regular expressions 2](https://regexr.com)
 
+JWG: This is tough, I need to break down what's being said here. Definition, synopsis, focus on the * wildcard as it's what gets used in the subsequent task. I'd like to replace the subsequent external references because I don't think they're reliable for our use, but I haven't found a good replacement yet.
+
+> Regular expressions are used to ^search text. They can^ help you find something on your computer and can be used in ~~programming to enhance~~ your programs ^to make handling textual data easier^. ~~There are a LOT of websites out there that teach you all about it but the gist is that you can use symbols like a `*` to mean something when parsing through text.~~ ^Like 'vim' earlier, regular expressions (or "regex") are a topic so big they have their own dedicated guides. For now we'll just cover one function of a regular expression: the "*" ("star") wildcard.^ ~~For example the `*` is a wild card.~~ ^To use a regular expression, the expression is compared to a piece of text. The regex is a string of text too; some symbols mean what they literally represent, like alphanumeric characters, while other special characters or substrings in the regex (often punctuation characters) have dynamic meanings, like the `*` wildcard. In the case of `*`, it means that this part of the regex can match any string.^ Let's say I wanted to find a file with the word ~~spekter~~^`spekter`^ in it~~.~~ ^,^/but there could be other text before and after the ~~word spekter~~ ^literal characters `specter`^. ~~So I could say search for, spekter.~~ ^This is the classic use for the `*` wildcard. Using `*`, I could search using the regex `*spekter*`.^ This means, ^"Match zero or more of any character, then match the literal string 'spekter', then match zero or more of any character."^ Or more casually,^ ^"^/Search for ~~spekter~~ ^'spekter'^ and I don't care if there is anything else before or after.^"^
+
+> ^There are other wildcards besides from the `*` that do different things, such as to match a single character, and you can go further to mix the way wildcards work with specific selections of characters or even substrings.^ To learn about how powerful regular expressions are check out these sites:
+
+> [regexone.com](https://regexone.com)
+
+> [regexr.com](https://regexr.com)
+
 > ### find
 
 > This leads us to find. find is a very helpful tool that you can use to find things on your computer. Take a moment to peruse the man page for find. (man find) Get an idea of how it is used.
@@ -1031,11 +1179,33 @@ JWG: Formatting.
 > find . -type f -iname *spekter*
 > ```
 
+JWG: This example is explicitly given earlier, right? It's more alluded to. Changing some wording around that - maybe it's excess but I feel self-conscious about find being introduced this late, even though we mention it obliquely before. I'll propose it rather than add it at this pass - change the example paths so that they demonstrate the root as well as short and long paths relative to root. It isn't yet introduced at all, but this would also be a natural place to reinforce understanding of the ~/ shorthand for paths relative to the home directory. Manipulating relative paths is an important concept and the home path is the natural place to do it when teaching CLI.
+
+> This leads us to ~~find~~^`find`^. ~~find~~^`find`^ is a very helpful tool that you can use to find things on your computer. Take a moment to peruse the man page for ~~find~~^`find`^. (~~man find~~^`man find`^) Get an idea of how it is used.
+
+> An example as ~~given~~^discussed^ earlier:
+
+> ```sh
+> find . -type f -iname *spekter*
+> ```
+
 > - What you see is the command find. The next `.` is telling us where we want to find. It's the path. The dot means, search in this location where I am at. We could also type in `/Documents` or a full path from the root. Where ever you need to search.
 
 > - The parameter `-type` is telling find that you specifically want to find a type of object, in this case, `f` stands for a regular file.
 
 > - `-iname` is telling the name of the file we are looking for. You can also use `-name` but `-iname` is case insensitive. This means that my search will pull up, SpeKter as well.
+
+> - Lastly, the `*`'s on either side again tell find that I want everything with spekter in it, regardless of what is around it. If I did not add that, my find will pull up nothing.
+
+JWG: Some basic styling consistency. I'd like to introduce the term flag/option here when discussing parameters, especially since students almost certainly encountered the term when reading all those man pages. The ways in which different commands specify their options and optional parameters can be confusing, I think it could bear more explanation.
+
+> - What you see is the command ~~find~~^`find`^.^
+
+> ^ The ~~next~~ `.` ^parameter is a path that tells `find`^ ~~is telling us~~ where we want to ^search^ ~~find.~~^; in this case^ /it's the ~~path~~ ^current working directory^. ^(Remember ^/the dot ~~means, search in this location~~ ^is shorthand for the directory^ where ~~I am at~~ ^you are^. We could also type in `/Documents` or a full path from the root ^`/`^. ~~Where ever~~^Wherever^ you need to search.
+
+> - The parameter `-type` ~~is telling find~~ ^tell `find`^ that you ~~specifically~~ want to find a ^specific^ type of object~~,~~^.^ /In this case, ^the following parameter^ `f` stands for a regular file.
+
+> - `-iname` is telling ^`find` to search based on^ the name of the file we are looking for. You can also use `-name` but `-iname` is case insensitive. This means that my search will pull up, SpeKter as well.
 
 > - Lastly, the `*`'s on either side again tell find that I want everything with spekter in it, regardless of what is around it. If I did not add that, my find will pull up nothing.
 
