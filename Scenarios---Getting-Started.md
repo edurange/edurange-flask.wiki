@@ -497,7 +497,7 @@ JWG: May come back to this to elaborate instructions, add styling for emphasis. 
 
 JWG: We go from using 'terminal' to 'command line' without explicitly defining them as synonymous for our purposes. Should we distinguish the two? Should the concept of other serial connections be defined in contrast, eg to TTY text mode delivering a command prompt?
 
-> When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the ^command line through a^ terminal. The ~~terminal~~^command line^ is a text based representation of your computer (rather than graphical). Learning to use the ~~terminal~~^command line^ will help you along your path to protecting your community and your self.
+> When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To ~~really~~ get into the ‘guts' of your computer and ~~to~~ really learn how to control it we will learn how to use the ^command line through a^ terminal. The ~~terminal~~^command line^ is a text based representation of your computer (rather than graphical). Learning to use the ~~terminal~~^command line^ will help you along your path to protecting your community and your self.
 
 > Why should you learn the command line?
 
@@ -513,7 +513,7 @@ JWG: Just punctuation consistency.
 
 JWG: Kind of a preferential change here; trying to appeal to students' prior experience.
 
-> - ^Just like keyboard shortcuts in a GUI, the command line is quick to use.^ ~~Doing~~ /Anything from ~~a simple task of renaming a file,~~ changing a user information ~~and~~ ^to^ searching for files is faster and easier through ^the^ command line once you are comfortable with it.
+> - ^Just like keyboard shortcuts in a GUI, the command line is quick to use.^ ~~Doing~~ /Anything from ~~a simple task of renaming a file, changing a user information and~~ ^starting a program to^ searching for files is faster and easier through ^the^ command line once you are comfortable with it.
 
 > - Scalability
 
@@ -567,7 +567,7 @@ JWG: I think this could use a general rework and/or some illustrations to help. 
 
 > ### `/` vs. logging in as root
 
-> The root, signified by a `/` , is the beginning of your files. But you can also log in as the root user. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as student you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
+> The root, signified by a `/` , is the beginning of your files. But you can also log in as the root user. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. ^OThe root user saves their files in `/root`, /just like if you were logged in as student you would typically save your files in `/home/student`.~~, whereas Othe root user saves their files in `/root`.~~
 
 JWG: I think it's unnecessary to jump into this ambiguity in this manner. It's like we've sought out a confusing bit of UNIX trivia, not something that flows from educational content being presented in this scenario. Additionally, it seems incongruous to present this information as something students need to be warned of, but then assume that they are already familiar enough with the filesystem to know confidently where their own home directory is. I won't remove it, but I think it goes down easier with a little additional context provided before.
 
@@ -581,7 +581,7 @@ JWG: I think it's unnecessary to jump into this ambiguity in this manner. It's l
 
 JWG: The first of several things presented as important or urgent that have no bearing on the task at hand. Does this serve the tone of the scenario? I tried to qualify it a little but I fear my addition was more of a tangent than anything else.
 
-> A root user is someone who has access to everything on the computer. They could even delete everything in a computer. ~~It is~~ /Best practices ^are^ to disable root or use a VERY strong password~~.~~ ^(^for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words^)^. ^When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!^
+> A root user is someone who has access to everything on the computer. They could even delete everything ~~in a~~ ^on the^ computer. ~~It is~~ /Best practices ^are^ to disable root or use a VERY strong password~~.~~ ^(^for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words^)^. ^When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!^
 
 
 
@@ -597,7 +597,7 @@ JWG: The first of several things presented as important or urgent that have no b
 JWG: Punctuation.
 
 > `cd` stands for "change directory", meaning to navigate to a new folder.
-> Type each of the following~~.~~^,^ /one at a time~~.~~^,^ /hitting enter after each^.^
+> Type each of the following~~.~~^,^ /one at a time~~.~~^,^ /hitting enter after each^:^
 
 > ```sh
 > cd /
@@ -694,7 +694,7 @@ JWG: A little bit of cleanup. Also this is the first reference to touch. I'm tem
 
 > - The ~~6th~~ ^sixth^ is the ~~month day~~ ^date^ and time it was last edited~~/~~^ (or `touch`ed).^
 
-> - And finally^,^ the file name^.^
+> - And finally^,^ the file name^ in the seventh column, on the far right.^
 
 
 
@@ -733,7 +733,7 @@ JWG: Trying to get the punctuation and voice more consistent. Also it seems like
 
 > #### ^Find "^-l^"^
 
-> To search inside a man page, you ^can^ use ~~a~~ `/`~~.~~^;^ ~~Now~~ type `/-l` and hit enter. You ~~will probably~~ ^should^ see the page move to the first occurrence found and ~~on top of that you should see~~ that `-l` ~~was~~ ^is^ highlighted. ^You can jump to the next matching result by^ ~~To move around your search keep~~ hitting `n` (stands for ^"^next^"^)^.^ ^Press `n`^ until you see `-l` highlighted to the left~~.~~^;^ /this will be above ^the line for^ `-L`^.^ ^The^ /long listing ^option shows results with details in columns as seen in the earlier exercise.^ ~~stands for listing the items in a row as seen in figure 2~~
+> To search inside a man page, you ^can^ use ~~a~~ `/`~~.~~^;^ ~~Now~~ type `/-l` and hit enter. You ~~will probably~~ ^should^ see the page move to the first occurrence ^of `-l`^ found and ~~on top of that you should see~~ that `-l` ~~was~~ ^is^ highlighted. ^You can jump to the next matching result by^ ~~To move around your search keep~~ hitting `n` (stands for ^"^next^"^)^.^ ^Press `n`^ until you see `-l` highlighted to the left~~.~~^;^ /this will be above ^the line for^ `-L`^.^ ^The^ /long listing ^option shows results with details in columns as seen in the earlier exercise.^ ~~stands for listing the items in a row as seen in figure 2~~
 
 > #### -a
 
@@ -1361,344 +1361,188 @@ JWG: I feel this could use a tonal rewrite but I don't feel comfortable tackling
 
 # Getting Started
 
-> # Getting Started
+## Welcome to Cybersec
 
-JWG: The de facto introductory scenario. I felt this one was a bit on the easy side, and had some repetitions and digressions that could be trimmed, but overall it seems like a good example.
+### Your Briefing
 
-> ## Welcome to Cybersec
+Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by malicious influences and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here; to protect yourself, your company and your community. This is the beginning - it all starts here, with a terminal command prompt.
 
-> ### Your Briefing
+### How to Connect
 
-> Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by the malicious corporations and individuals and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here. To protect yourself, your company and your community. And it all starts here, at the beginning, with a terminal command prompt.
+Use the credentials and IP address provided on the scenario page to SSH into the exercise.
 
-JWG: I'm tempted to rework this significantly but I'd like to have a larger discussion about what we're doing with this prose throughout the scenarios. Just a few basic corrections for now. I did feel like "corporations and individuals" was a weird mix of specific and vague (ie why not state actors, terrorists?) and so I substituted an umbrella term. Perhaps we could use something of a story bible to introduce some standards and guidance on how the fictional aspect of the scenarios are presented. Can we at least consider a title more exciting than intern?
 
-> Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by ~~the~~ malicious ~~corporations and individuals~~ ^influences^ and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here~~.~~ ^; /to protect yourself, your company and your community. ^This is^ O the beginning - ~~And~~ it all starts here, ~~at ~~O~~the beginning,~~ with a terminal command prompt.
 
-> ### How to Connect
 
-> Use the credentials and IP Address provided on the scenario page to SSH into the exercise
 
-JWG: May come back to this to elaborate instructions, add styling for emphasis. Should we consider a short definition of an IP address, or describing authorization conventions such as the `<user>@<domain>` idiom?
 
-> Use the credentials and IP /address provided on the scenario page to SSH into the exercise^.^
+## Using the Terminal Commands
 
+When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To get into the 'guts' of your computer and really learn how to control it we will learn how to use the command line through a terminal. The command line is a text based representation of your computer (rather than graphical). Learning to use the command line will help you along your path to protecting your community and your self.
 
+Why should you learn the command line?
 
+- You gain greater control over the system (computer) because you have more options.
 
+- You can script repetitive tasks. A GUI interface just doesn't have the option to loop.
 
+- Just like keyboard shortcuts in a GUI, the command line is quick to use. Anything from starting a program to searching for files is faster and easier through the command line once you are comfortable with it.
 
-> ## Using the Terminal Commands
+- Creating scripts and having logical control structures like loops provide all the tools you need to create new programs and commands. This isn't just a convenience feature - it allows you handle tasks simultaneously and automatically so that you can concentrate on the big picture.
 
-> When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the terminal. The terminal is a text based representation of your computer (rather than graphical). Learning to use the terminal will help you along your path to protecting your community and your self.
+- In a GUI, the computer sorts information into windows, menus, buttons, etc. - to make it easier for a human operator to perform certain workflows. The command line takes a much simpler approach - to make it more flexible for a programmer to design new workflows. While there are many commands that do many things, on the command line, everything is controlled and reported by text.
 
-JWG: We go from using 'terminal' to 'command line' without explicitly defining them as synonymous for our purposes. Should we distinguish the two? Should the concept of other serial connections be defined in contrast, eg to TTY text mode delivering a command prompt?
+- Stable design: sometimes it is the only interface you have. The command line has been a part of computing for a long time. It is ubiquitous, even if it is often invisible to the end user. Because so many systems depend on it, it is stable, reliable, fast and lightweight. So lightweight, in fact, that you might be surprised at how many devices you can talk to through the command line. As cybersecurity specialist, it will be an important tool - sometimes the only tool you have.
 
-> When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To really get into the ‘guts' of your computer and to really learn how to control it we will learn how to use the ^command line through a^ terminal. The ~~terminal~~^command line^ is a text based representation of your computer (rather than graphical). Learning to use the ~~terminal~~^command line^ will help you along your path to protecting your community and your self.
+In summation, it allows you to work faster than a GUI, provides built-in automation, and you'll find it on almost any system.
 
-> Why should you learn the command line?
 
-> - You gain greater control over the system (computer) because you have more options
 
-JWG: Just punctuation consistency.
 
-> - You gain greater control over the system (computer) because you have more options^.^
 
-> - You can script repetitive tasks. A GUI interface just doesn't have the option to loop.
+## Linux File System
 
-> - Doing anything from a simple task of renaming a file, changing a user information and searching for files is faster and easier through command line once you are comfortable with it.
+### Hierarchy
 
-JWG: Kind of a preferential change here; trying to appeal to students' prior experience.
+Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`.
 
-> - ^Just like keyboard shortcuts in a GUI, the command line is quick to use.^ ~~Doing~~ /Anything from ~~a simple task of renaming a file,~~ changing a user information ~~and~~ ^to^ searching for files is faster and easier through ^the^ command line once you are comfortable with it.
+### `/` vs. logging in as root
 
-> - Scalability
+In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because they have control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. For example:
 
-JWG: Added elaboration in place of bullet point.
+The root, signified by just `/`, is the beginning of all the system's files. But if you were to log in as the root user, your home directory - where your files are typically saved - would be the folder `/root`, not the root node, `/`. The `/root` folder is not to be confused with the `/`, the beginning of all the files. The root user saves their files in `/root`, just like if you were logged in as the user `student` you would typically save your files in `/home/student`.
 
-> - ~~Scalability~~ ^Creating scripts and having logical control structures like loops provide all the tools you need to create new programs and commands. This isn't just a convenience feature - it allows you handle tasks simultaneously and automatically so that you can concentrate on the big picture.
+### Important
 
-> - Scriptability
+A root user is someone who has access to everything on the computer. They could even delete everything on the computer. Best practices are to disable root or use a _very_ strong password (for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words). When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!
 
-JWG: This isn't saying anything we haven't both alluded to and stated explicitly.
 
-> ~~- Scriptability~~
 
-> - Simple design
+## Commands 
 
-> - Simple interface
+What is a command? Commands are executable programs that you can call from your command line terminal. The most common place to look for shell commands is in the `/bin` folder. Let's get started right away and use two different commands.
 
-JWG: These are vague and overlapping, both with each other and the other adjacent items on the list. I think they're better served by concrete arguments. Not satisfied with my addition. It's a little wordy and also manages to not explicitly explain that CLI commands can be composed together.
+### `cd`
 
-> ~~- Simple design~~
+`cd` stands for "change directory", meaning to navigate to a new folder.
 
-> ~~- Simple interface~~
+Type each of the following, one at a time, hitting enter after each:
 
-> ^- In a GUI, the computer sorts information into windows, menus, buttons, etc. - to make it easier for a human operator to perform certain workflows. The command line takes a much simpler approach - to make it more flexible for a programmer to design new workflows. While there are many commands that do many things, on the command line, everything is controlled and reported by text.
+```sh
+cd /
+cd /root
+cd
+cd ../
+```
 
-> - Stable design: sometimes it is the only interface you have
+The first command sends you to the root of your entire file system.
 
-JWG: Do we want topical titles on all of these? I can do that.
+The second command sends you to the user root folder, but notice that you don't have permissions to that directory.
 
-> - ^Stable design: sometimes it is the only interface you have^ The command line has been a part of computing for a long time. It is ubiquitous, even if it is often invisible to the end user. Because so many systems depend on it, it is stable, reliable, fast and lightweight. So lightweight, in fact, that you might be surprised at how many devices you can talk to through the command line. As cybersecurity specialist, it will be an important tool - sometimes the only tool you have.
+The third command sends you to the default location, your home directory, because no path was specified with the command.
 
-> In summation, it allows you to do stuff faster than GUI and provides built in automation support.
+The fourth command sends you backwards (up) a level. Why does it do that? `..`, pronounced "dot-dot", is a special shorthand meaning the parent of the directory at that point on the path. Similarly, `.` means the current directory. (Why would you need that? A full explanation would take too long at this point, but suffice to say that the `.` helps you specify a file that's in your current directory in cases where it would be ambiguous otherwise.)
 
-JWG: 
+TASK: `cd` to `/bin` then `cd` back to your home directory.
 
-> In summation, it allows you to ~~do stuff~~ ^work^ faster than ^a^ GUI^,^ ~~and~~ provides built^-^in automation^,^ ~~support~~ ^and you'll find it on almost any system^.
+### `ls`
 
+`ls` "lists" files and directories.
 
+Type:
 
+```sh
+ls
+```
 
+<question 1>
 
-> ## Linux File System
+<question 2>
 
-> ### Hierarchy
+There are parameters and options you can give a command. What if you wanted to both list the permissions of a file and find hidden files? (Yes, there are hidden files!)
 
-> Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`
+Now type:
 
-JWG: I think this could use a general rework and/or some illustrations to help. For now I'm just going to add a trailing period.
+```sh
+ls -la
+```
 
-> Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`^.^
+Then hit enter.
 
-> ### `/` vs. logging in as root
+That's a lot of info! What you see are all the files and directories in the directory (folder) where you are currently working.
 
-> The root, signified by a `/` , is the beginning of your files. But you can also log in as the root user. When you do this, your home directory (where your files are typically saved) is in the folder `/root` not at, `/`. The `/root` folder is not to be confused with the slash (root) the beginning of all the files. Just like if you were logged in as student you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
+- The first column is a string of characters indicating the type of file followed by its permissions. A `–` at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based on the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.)
 
-JWG: I think it's unnecessary to jump into this ambiguity in this manner. It's like we've sought out a confusing bit of UNIX trivia, not something that flows from educational content being presented in this scenario. Additionally, it seems incongruous to present this information as something students need to be warned of, but then assume that they are already familiar enough with the filesystem to know confidently where their own home directory is. I won't remove it, but I think it goes down easier with a little additional context provided before.
+- The second column is the number of links or sub-directories in the directory, if this file is a directory. (In Linux, we tend to think of all things as files; even directories are just a special type of file.)
 
-> ^In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because they have control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. For example:^
+- The third column is the user that owns the folder/file.
 
-> The root, signified by ~~a~~ ^just^ `/`, is the beginning of ~~your~~ ^all the system's^ files. But ~~you can also~~ ^if you were to^ log in as the root user~~. When you do this~~, your home directory ~~(~~ ^-^where your files are typically saved ^-^ ~~)~~ ~~is in~~ ^would be^ the folder `/root`^,^ not ^the root node^~~at~~, `/`. The `/root` folder is not to be confused with the ~~slash (root)~~ ^`/`^ the beginning of all the files. Just like if you were logged in as ~~student~~ ^the user `student`^ you would typically save your files in `/home/student`, whereas the root user saves their files in `/root`.
+- The fourth is the group that owns the folder/file.
 
-> ### Important
+- The fifth is the size of the folder/file.
 
-> A root user is someone who has access to everything on the computer. They could even delete everything in a computer. It is best practices to disable root or use a VERY strong password. For example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words.
+- The sixth is the date and time it was last edited (or `touch`ed).
 
-JWG: The first of several things presented as important or urgent that have no bearing on the task at hand. Does this serve the tone of the scenario? I tried to qualify it a little but I fear my addition was more of a tangent than anything else.
+- And finally, the file name in the seventh column, on the far right.
 
-> A root user is someone who has access to everything on the computer. They could even delete everything in a computer. ~~It is~~ /Best practices ^are^ to disable root or use a VERY strong password~~.~~ ^(^for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words^)^. ^When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!^
 
 
 
-> ## Commands 
+### Man Pages
 
-> What is a command? Commands are executable programs that you can call from your command-line terminal. The most common place to look for ~~bash~~ ^shell^ commands is in the `/bin` folder. Let's get started right away and use two different commands.
+"Man pages" is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files, `ls`? Let's find that man page.
 
-> ### cd
+Type:
 
-> `cd` stands for "change directory", meaning to navigate to a new folder.
-> Type each of the following. One at a time. Hitting enter after each
+```sh
+man ls
+```
 
-JWG: Punctuation.
+and hit enter.
 
-> `cd` stands for "change directory", meaning to navigate to a new folder.
-> Type each of the following~~.~~^,^ /one at a time~~.~~^,^ /hitting enter after each^.^
+Remember how we typed `ls -la`? Let's learn what `-l` and `-a` do!
 
-> ```sh
-> cd /
-> cd /root
-> cd
-> cd ../
-> ```
 
-> The first command sends you to the root of your entire file system.
 
-> The second command sends you to the user root folder, but notice that you don't have permissions to that directory.
+#### Find "-l"
 
-> The third command sends you to your home directory
+To search inside a man page, you can use `/`; type `/-l` and hit enter. You should see the page move to the first occurrence of `-l` found and that `-l` is highlighted. You can jump to the next matching result by hitting `n` (which stands for "next"). Press `n` until you see `-l` highlighted to the left; this will be above the line for `-L`. The "long" listing option shows results with details in columns as seen in the earlier exercise.
 
-JWG: While I'm trying not to make serious content edits right now I've seen enough logs where students spam cd or ls that the following seems like it might be a helpful point.
+#### Find "-a"
 
-> The third command sends you to ^the default location,^ your home directory^, because no path was specified with the command.^
+Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (which stands for "back") until you find the entry for `-a` which is above `-A`. The explanation on the man page might be a little terse. Remember when we mentioned that files can be hidden? By default, `ls` ignores file names that start with `.`. The "all" option specifies that files that start with `.` like `.bashrc` (which are typically hidden) should be displayed.
 
-> The fourth sends you backwards (up) a level.
 
-JWG: Aligning content to the list pattern. Tempted to expound further here but it would slow the pace of the exercise.
+#### `q`
 
-> The fourth ^command^ sends you backwards (up) a level. ^Why does it do that? `..`, pronounced "dot-dot", is a special shorthand meaning the parent of the directory at that point on the path. Similarly, `.` means the current directory. (Why would you need that? A full explanation would take too long at this point, but suffice to say that the `.` helps you specify a file that's in your current directory in cases where it would be ambiguous otherwise.)^
+When in a man page and you need to get out, just type `q`.
 
-> TASK: `cd` to `/bin` then `cd` back to your home directory.
+TASK: Open the man page for `mv`. Can you give a brief description of what the command `mv` does?
 
-> ### ls
+If you don't see it highlighted, you may have typed something by mistake, or your console colors may not be set up properly. Try retyping `/-l`.
 
-> `ls` "lists" the files and directories of where you are now.
+<question 3>
 
-JWG: I don't see anything to be gained by scoping the behavior of ls just to the current directory.
 
-> `ls` "lists" ~~the~~ files and directories ~~of where you are now~~.
 
-> Type
+### pwd
 
-> ```sh
-> ls
-> ```
+`pwd` stands for "print working directory" - it will tell you where you are within the filesystem.
 
-> <question 1>
+Now type:
 
-> <question 2>
+```sh
+pwd
+```
 
-> There are parameters and options you can give a command. What if you wanted to list the permissions of a file and find hidden files? (Yes there are hidden files!)
+You should see something similar to `/home/yourusername`. To learn more type `man pwd`. (Remember, type `q` ^to exit when you're done with `man`.)
 
-> Now type
 
-JWG: Grammar, punctuation.
+TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
 
-> There are parameters and options you can give a command. What if you wanted to ^both^ list the permissions of a file and find hidden files? (Yes^,^ there are hidden files!)
+### sudo
 
-> Now type^:^
-
-> ```sh
-> ls -la
-> ```
-
-> Then hit enter.
-
-> That's a lot of info! What you see is all the files and folders in the folder you are at currently.
-
-JWG: Maybe I'll have to roll this back but I'm going to make an executive decision here and say that if we're teaching serious Linux users, they can use proper vocabulary like "directory" without much handholding.
-
-> That's a lot of info! What you see ~~is~~ ^are^ all the files and ~~folders~~ ^directories^ in the ^directory (folder) where^ you are ~~at~~ currently ^working^.
-
-> - The first column is the type of file followed by permissions. `–` means a regular file. `d` is a directory (folder). `l` is a link. `rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.
-
-JWG: Discussion of octal permissions representation is not relevant to this usage of ls, and of limited merit given most modern distributions of chmod support the symbolic permission notation. This might be a good place to refer to an external source since it isn't a necessary point to understand in order to complete the scenario.
-
-> - The first column is ^a string of characters indicating^ the type of file followed by ^its^ permissions. ^A^ `–` ^at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based on the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.)^ ~~`rwx` are the permission for each file. `rwx` stands for `7` so `rwxrwxrwx` would be `777`. These correspond to binary. There are 3 bits. `000` would stand for `0`. `111` is `7`. `101` is `5`, etc. Each file has visible 3 permissions User, Group, Anyone.~~
-
-> - The next column is the number of links or directories in the folder
-
-> - The 3rd column is the user that owns the folder/file
-
-> - The 4th column is the group that owns the folder/file
-
-> - The 5th is the size of the file/folder
-
-> - The 6th is the month day and time it was last edited/touched
-
-> - And finally the file name
-
-JWG: A little bit of cleanup. Also this is the first reference to touch. I'm tempted to remove it but for now I'll just format it so the it's obvious that the term corresponds to a command.
-
-> - The ~~next~~ ^second^ column is the number of links or ^sub-^directories in the ~~folder~~ ^directory, if this file is a directory. (In Linux, we tend to think of all things as files; even directories are just a special type of file.)^
-
-> - The ~~3rd~~ ^third^ column is the user that owns the folder/file^.^
-
-> - The ~~4th~~ ^fourth^ ~~column~~ is the group that owns the folder/file^.^
-
-> - The ~~5th~~ ^fifth^ is the size of the ~~file/~~folder^/folder.^
-
-> - The ~~6th~~ ^sixth^ is the ~~month day~~ ^date^ and time it was last edited~~/~~^ (or `touch`ed).^
-
-> - And finally^,^ the file name^.^
-
-
-
-
-> ### Man Pages
-
-> Man Pages is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files? `ls`! Let's find that man page.
-
-> Type
-
-JWG: Just formatting.
-
-> ^"^Man /pages^"^ is short for manual pages. These are text documents with lots of information on commands. Remember the command we did for listing our files~~?~~^,^ `ls`~~!~~^?^ Let's find that man page.
-
-> Type^:^
-
-> ```sh
-> man ls
-> ```
-
-> and hit enter.
-
-> Remember we typed `ls -la`? Let's learn what `-l` and `-a` is!
-
-JWG: The informal grammar was bugging me and punctuation didn't fix the vibe.
-
-> Remember ^how^ we typed `ls -la`? Let's learn what `-l` and `-a` ~~is~~ ^do^!
-
-
-
-> #### -l
-
-> To search inside a man page, you use a `/` . Now type `/-l` and hit enter. You will probably see the page move to the first occurrence found and on top of that you should see that `-l` was highlighted. To move around your search keep hitting `n` (stands for next) until you see `-l` highlighted to the left. This will be above `-L` Long listing stands for listing the items in a row as seen in figure 2
-
-JWG: Trying to get the punctuation and voice more consistent. Also it seems like "figure 2" might have been an explicit thing at one time - do we need to add some sort of title to the ls -la example so that there's an anchor to refer back to?
-
-> #### ^Find "^-l^"^
-
-> To search inside a man page, you ^can^ use ~~a~~ `/`~~.~~^;^ ~~Now~~ type `/-l` and hit enter. You ~~will probably~~ ^should^ see the page move to the first occurrence found and ~~on top of that you should see~~ that `-l` ~~was~~ ^is^ highlighted. ^You can jump to the next matching result by^ ~~To move around your search keep~~ hitting `n` (stands for ^"^next^"^)^.^ ^Press `n`^ until you see `-l` highlighted to the left~~.~~^;^ /this will be above ^the line for^ `-L`^.^ ^The^ /long listing ^option shows results with details in columns as seen in the earlier exercise.^ ~~stands for listing the items in a row as seen in figure 2~~
-
-> #### -a
-
-> Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (stands for back) until you find the entry for `-a` which is above `-A`. The man page is telling you that files that start with `.` like `.bashrc` (which are typically hidden) are now going to be displayed.
-
-JWG: Trying to make this step more symmetric with the previous one.
-
-> #### ^Find "^-a^"^
-
-> Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (stands for back) until you find the entry for `-a` which is above `-A`. The ^explanation on the^ man page ^might be a little terse. Remember when we mentioned that files can be hidden? By default, `ls` ignores file names that start with `.`. The all option specifies^ ~~is telling you~~ that files that start with `.` like `.bashrc` (which are typically hidden) ~~are now going to~~ ^should^ be displayed.~~ 
-
-
-> #### q
-
-> When in a man page and you need to get out, just type `q`
-
-JWG: Punctuation.
-
-> When in a man page and you need to get out, just type `q`^.^
-
-> TASK: Open the man page for `mv`. Can you give a brief description of what the command `mv` does?
-
-> - If you don't see it highlighted, you may have typed something by mistake or your console colors may not be optimized. If you typed something by mistake, just retype `/-l` etc.
-
-JWG: We have no other attempts at addressing console configuration, so there's effectively no way for a student to fix console colors if that is the problem here. Should it even be mentioned? Is this a problem that actually occurs in practice? Do students actually get hung up here with any consistency or do they manage to find the relevant text even without highlighting?
-
-> - If you don't see it highlighted, you may have typed something by mistake^,^ or your console colors may not be ~~optimized~~^set up properly^. ~~If you typed something by mistake, just retype `/-l` etc.~~ ^Try retyping `/-l`.^
-
-> <question 3>
-
-
-
-> ### pwd
-
-> `pwd` stands for "Print working directory" - it will tell you where you are within the filesystem.
-> Now type in
-
-> ```sh
-> pwd
-> ```
->  You should see something similar to `/home/yourusername`. To learn more type `man pwd` , then to get out of that page type `q`
-
-JWG: Formatting, punctuation.
-
-> `pwd` stands for "/print working directory" - it will tell you where you are within the filesystem.
-
-> Now type ~~in~~^:^
-
-> ```sh
-> pwd
-> ```
-
->  You should see something similar to `/home/yourusername`. To learn more type `man pwd` ~~,~~^.^ ^(Remember,^ ~~then to get out of that page~~ type `q` ^to exit when you're done with `man`.)^
-
-
-> TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
-
-JWG: Not changing for now but I'd like to revisit the wording of "Travel as deep as that folder will go."
-
-> TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
-
-> ### sudo
-
-> Sometimes commands can only be run as a super user. This is when the command sudo comes to use (which stands for: superuser do). This gives unprivileged users access to privileged commands. The use of sudo in EDURange is restricted, however.
-
-JWG: Minor touchup to spelling, punctuation. But why is it here? Wouldn't it be more meaningful/memorable if it were discussed relative to the other information about root? None of the points about privileged commands really get reinforced afterwards - are they making an effective impression on students? Also, this is the first use of the term superuser - should it be defined relative to root, since that already has been discussed? Further, isn't it a little too specific to say that use is just restricted in edurange? It's restricted in most systems. Should we mention the sudoers file, or that sudo attempts get logged for security?
-
-> Sometimes commands can only be run as a ~~super user~~^superuser^. This is when the command ^`^sudo^`^ comes to use (which stands for: "superuser do"). This gives unprivileged users access to privileged commands. The use of ^`^sudo^`^ in EDURange is restricted, however.
+Sometimes commands can only be run as a superuser. This is when the command `sudo` comes to use (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` in EDURange is restricted, however.
 
 
 
@@ -2250,3 +2094,29 @@ JWG: I feel this could use a tonal rewrite but I don't feel comfortable tackling
 
 
 > <question 7>
+
+# Review Notes
+
+Undefined/under-defined vocabulary:
+
+- shell
+- terminal
+- binary
+- sudo
+
+
+Missing concepts:
+
+- everything is a file
+- permissions
+- sudoers
+
+
+Inconsistent styling:
+
+- use of quotes/code quotes in section titles
+
+
+Nonsequitur:
+
+- sudo
