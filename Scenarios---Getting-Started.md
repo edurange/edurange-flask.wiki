@@ -1883,6 +1883,7 @@ Missing concepts:
 - paths
 - tab completion
 - escaping whitespace and other special characters
+- relative vs absolute paths
 
 
 Inconsistent styling:
