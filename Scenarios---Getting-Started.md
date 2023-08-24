@@ -1881,6 +1881,8 @@ Missing concepts:
 - permissions
 - sudoers
 - paths
+- tab completion
+- escaping whitespace and other special characters
 
 
 Inconsistent styling:
