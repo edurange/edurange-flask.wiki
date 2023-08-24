@@ -1896,3 +1896,10 @@ Inconsistent styling:
 Nonsequitur:
 
 - sudo
+
+
+Outside of the copy:
+
+- External links load in the current context; should pop new window/tab
+- cowsay and fortune are not included in the current scenario package
+- I recall being able to complete the final task, but Damiana reports being unable to find the final file - verify existence?
