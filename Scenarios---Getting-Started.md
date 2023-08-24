@@ -1786,7 +1786,7 @@ The command `less` is used to open larger files, page by page. It allows you mor
 
 `less` and other "pager" programs like it date back to time when memory for terminal scroll back was limited or not available at all. `less` remains a useful tool when working with files on the command line. It happens that many of its advanced search features are similar to those found in `vim`.
 
-### fortune
+### `fortune`
 
 `fortune` gives you, well, a fortune! Go ahead give it a whirl!
 
