@@ -1888,6 +1888,7 @@ Inconsistent styling:
 - use of quotes/code quotes in section titles
 - filenames/paths
 - keystroke modifiers
+- parameters/optional input for commands (square/angle brackets, etc.)
 
 
 Nonsequitur:
