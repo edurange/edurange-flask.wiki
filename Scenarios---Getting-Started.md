@@ -1449,7 +1449,7 @@ cd ../
 
 The first command sends you to the root of your entire file system.
 
-The second command sends you to the user root folder, but notice that you don't have permissions to that directory.
+The second command sends you to the user root folder, but notice that you don't have permissions to `cd` to that directory.
 
 The third command sends you to the default location, your home directory, because no path was specified with the command.
 
@@ -1483,7 +1483,7 @@ Then hit enter.
 
 That's a lot of info! What you see are all the files and directories in the directory (folder) where you are currently working.
 
-- The first column is a string of characters indicating the type of file followed by its permissions. A `–` at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based on the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.)
+- The first column is a string of characters indicating the type of file followed by its permissions. A `–` at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based for the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.) The `chmod` command can be used to change the permissions.
 
 - The second column is the number of links or sub-directories in the directory, if this file is a directory. (In Linux, we tend to think of all things as files; even directories are just a special type of file.)
 
@@ -1518,7 +1518,7 @@ Remember how we typed `ls -la`? Let's learn what `-l` and `-a` do!
 
 #### Find "-l"
 
-To search inside a man page, you can use `/`; type `/-l` and hit enter. You should see the page move to the first occurrence of `-l` found and that `-l` is highlighted. You can jump to the next matching result by hitting `n` (which stands for "next"). Press `n` until you see `-l` highlighted to the left; this will be above the line for `-L`. The "long" listing option shows results with details in columns as seen in the earlier exercise.
+To search inside a man page, you can use `/`; type `/-l` and hit enter. You should see the page move to the first occurrence of `-l` found and that `-l` is highlighted. You can jump to the next matching result by hitting `n` (which stands for "next"). Press `n` until you see `-l` highlighted at the beginning of the line; this is where the option is defined and will be above the line for `-L`. The "long" listing option shows results with details in columns as seen in the earlier exercise.
 
 #### Find "-a"
 
@@ -1535,7 +1535,9 @@ If you don't see it highlighted, you may have typed something by mistake, or you
 
 <question 3>
 
+### Tip: command and file name completion
 
+Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, can hit tab, and the shell will try to complete it. The nice thing is that if the completion is ambiguous, the shell will stop at the point of ambiguity.
 
 ### `pwd`
 
@@ -1554,9 +1556,9 @@ TASK: `cd` into your home directory and then type `ls` and you will see a direct
 
 ### `sudo`
 
-Sometimes commands can only be run as a superuser. This is when the command `sudo` comes to use (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` in EDURange is restricted, however.
+Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to small number of users.
 
-
+Give an example.
 
 
 
