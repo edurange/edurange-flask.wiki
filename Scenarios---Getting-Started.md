@@ -1547,7 +1547,7 @@ If you don't see it highlighted, you may have typed something by mistake, or you
 
 Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, you can hit tab, and the shell will try to complete it. The nice thing is that if the completion is not unique, the shell will only complete to the point of ambiguity.
 
-A note on filenames: Using spaces in filenames does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, but it is better not to create the problem in the first place.
+A note on filenames: Using spaces in a filename does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, but it is better not to create the problem in the first place.
 
 
 ### `pwd`
@@ -1650,7 +1650,7 @@ Case sensitivity means that lower case characters are considered different than 
 
 ### echo
 
-`echo` will copy what you write back to the terminal standard output (STDOUT, which we'll explain further below). You can use this in many different ways.
+`echo` is a simple and versatile command. It can evaluate an expression and write it to the terminal standard output (STDOUT, which we'll explain further below). You can use this in many different ways. A simple example is where the expression is a string literal.
 
 Type:
 
@@ -1662,7 +1662,7 @@ You will see that it was repeated back to you!
 
 ### Input/Output Redirection
 
-Redirection operators, written with angle brackets as `>`, `>>`, `<` and `<<` are used to automatically write the contents of a file to the input of a command, or the output of a command to a file. They have many uses. `>` will replace a file with what you input. If the file already exists, `>` will delete everything in that file and replace it with what you sent it. In contrast if you use `>>`, this will append what you sent to the bottom of the file, leaving the rest of the file intact. Let's give it a try.
+Redirection operators, which are binary operators, are written with angle brackets as `>`, `>>`, `<` and `<<` are used to automatically write the output of a command to a file or a file to standard input (STDIN) of a command. They have many uses. `>` will replace a file with what is output by the left hand side (LHS). If the file already exists, `>` will replace the file with what you sent it, in effect deleting the previous content. In contrast if you use `>>`, this will append what you sent to the bottom of the file, leaving the rest of the file intact. Let's give it a try.
 
 Type:
 
