@@ -1497,8 +1497,14 @@ That's a lot of info! What you see are all the files and directories in the dire
 
 - And finally, the file name in the seventh column, on the far right.
 
+#### globbing with ls
 
+If there are a lot of files in a directory, it can be useful to restrict `ls` to a subset that match a pattern. This is called globbing. For example, if
+you are only interested in files with the extension `.jpg`, you can use
 
+ls *.jpg
+
+This will be discussed below.
 
 ### Man Pages
 
@@ -1537,7 +1543,10 @@ If you don't see it highlighted, you may have typed something by mistake, or you
 
 ### Tip: command and file name completion
 
-Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, can hit tab, and the shell will try to complete it. The nice thing is that if the completion is ambiguous, the shell will stop at the point of ambiguity.
+Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, you can hit tab, and the shell will try to complete it. The nice thing is that if the completion is not unique, the shell will only complete to the point of ambiguity.
+
+A note on filenames: Using spaces in filenames does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, but it is better not to create the problem in the first place.
+
 
 ### `pwd`
 
@@ -1549,7 +1558,7 @@ Now type:
 pwd
 ```
 
-You should see something similar to `/home/yourusername`. To learn more type `man pwd`. (Remember, type `q` ^to exit when you're done with `man`.)
+You should see something similar to `/home/yourusername`. To learn more type `man pwd`. (Remember, type `q` to exit when you're done with `man`.)
 
 
 TASK: `cd` into your home directory and then type `ls` and you will see a directory called `follow_Me`. Travel as deep as that folder will go. When you get to the end there is a file whose name is a randomized number. Find that.
