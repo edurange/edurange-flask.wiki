@@ -1502,7 +1502,9 @@ That's a lot of info! What you see are all the files and directories in the dire
 If there are a lot of files in a directory, it can be useful to restrict `ls` to a subset that match a pattern. This is called globbing. For example, if
 you are only interested in files with the extension `.jpg`, you can use
 
+```sh
 ls *.jpg
+```
 
 This will be discussed below.
 
