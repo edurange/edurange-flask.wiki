@@ -1376,22 +1376,23 @@ JWG: I feel this could use a tonal rewrite but I don't feel comfortable tackling
 
 ### Your Briefing
 
-Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by malicious influences and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here; to protect yourself, your company and your community. This is the beginning - it all starts here, with a terminal command prompt.
+Congratulations and welcome to CyberSec. As an intern you will need to complete this training on how to use the command line. You may need to strengthen your command line skills before you can complete the other parts of your training. Remember, this world is being controlled by malicious influences and we must learn to protect ourselves from their invasive attacks. We must protect our data. This is why you are here; to protect yourself, your organization and your community. This is the beginning - it all starts here, with a terminal command prompt.
 
 ### How to Connect
 
-Use the credentials and IP address provided on the scenario page to SSH into the exercise.
+Use the credentials and IP address provided on the scenario page to SSH into the exercise. SSH is an important network protocol that is used in most of our scenarios, so you need some minimal knowledge on how to use it on your OS.
 
 
 
+## Using the Terminal Commands in the Linux shell
 
+When using your computer (Mac, Linux, Windows), you often need to interact with the operating system, e.g. the file system.
+A shell is a program that allows you to interact with the OS in text mode, also called the command line or CLI.
 
+Graphical user interfaces (GUI) are generally designed to not let the user make a mistake. However, they can sometimes restrict the user beyond that requirement. Text-based interfaces often allow you to make more mistakes, but they give you more freedom.
+To get into the guts of your computer and really learn how to control it we will learn how to use the command line through a terminal. Learning to use the command line is your first goal in this adventure.
 
-## Using the Terminal Commands
-
-When using your computer (Mac, Linux, Windows) you typically are using a GUI (Graphical User Interface). It's a pretty representation of how your computer works. To get into the guts of your computer and really learn how to control it we will learn how to use the command line through a terminal. The command line is a text based representation of your computer (rather than graphical). Learning to use the command line will help you along your path to protecting your community and your self.
-
-Why should you learn the command line?
+More reasons why you should you learn the command line
 
 - You gain greater control over the system (computer) because you have more options.
 
@@ -1415,23 +1416,23 @@ In summation, it allows you to work faster than a GUI, provides built-in automat
 
 ### Hierarchy
 
-Linux folders and files are arranged like an upside down tree, where the slash `/` is called the root node, or beginning, of all your files in the entire computer. The root is the base of the tree and as you go down it keeps splitting into branches and leaves. The leaves would be a file and the branches are folders. This means that if you want to search the entire file system, you need to start at `/`.
+Linux folders and files are arranged a tree structure, where the root node is the beginning of a path to any file in the entire file system. The root node is typed as the slash `/`. The leaves of the tree are the individual files. This means that if you want to search the entire file system, you need to start at `/`.
 
-### `/` vs. logging in as root
+### root has more than one meaning
 
-In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because they have control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. For example:
+In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because this user has control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. On Windows, this user is generally called administrator, but the name can be changed. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. For example:
 
-The root, signified by just `/`, is the beginning of all the system's files. But if you were to log in as the root user, your home directory - where your files are typically saved - would be the folder `/root`, not the root node, `/`. The `/root` folder is not to be confused with the `/`, the beginning of all the files. The root user saves their files in `/root`, just like if you were logged in as the user `student` you would typically save your files in `/home/student`.
+The root, signified by just `/`, is the beginning of all the system's files. But if you were to log in as the root user, your home directory - where you can save files - would be the folder `/root`, not the root node, `/`. The `/root` folder is not to be confused with the `/`, the beginning of the path to all the files. When a user logs in, their directory is set to their home directory. For other users, their home directories are found in `/home/` e.g. if you were logged in as the user `student` your home directory would typically be `/home/student`.
 
 ### Important
 
-A root user is someone who has access to everything on the computer. They could even delete everything on the computer. Best practices are to disable root or use a _very_ strong password (for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words). When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!
+A root user is someone who has access to everything on the computer. They could even delete everything on the computer. Best practices are to disable root login or use a _very_ strong password (for example using numbers, letters, capitals, special symbols and a random sampling of each, and no dictionary words). When setting up your own systems, be aware of how the root user and privileges are configured and controlled. Some systems might not ask to set up credentials initially, leaving the root password set to a default value after install. That might be convenient for an attacker, but don't let it happen to a system of your own!
 
 
 
 ## Commands 
 
-What is a command? Commands are executable programs that you can call from your command line terminal. The most common place to look for shell commands is in the `/bin` folder. Let's get started right away and use two different commands.
+What is a shell command? Commands are executable programs that you can call from your command line terminal. The most common place to look for shell commands is in the `/bin` folder. Let's get started right away and use two different commands.
 
 ### `cd`
 
@@ -1456,7 +1457,7 @@ The fourth command sends you backwards (up) a level. Why does it do that? `..`, 
 
 TASK: `cd` to `/bin` then `cd` back to your home directory.
 
-### `ls`
+### `ls` and file access control
 
 `ls` "lists" files and directories.
 
