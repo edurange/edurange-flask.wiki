@@ -1547,7 +1547,7 @@ If you don't see it highlighted, you may have typed something by mistake, or you
 
 Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, you can hit tab, and the shell will try to complete it. The nice thing is that if the completion is not unique, the shell will only complete to the point of ambiguity.
 
-A note on filenames: Using spaces in a filename does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, but it is better not to create the problem in the first place.
+A note on filenames: Using spaces in a filename does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, including tab completion, but it is better not to create the problem in the first place.
 
 
 ### `pwd`
@@ -1567,9 +1567,11 @@ TASK: `cd` into your home directory and then type `ls` and you will see a direct
 
 ### `sudo`
 
-Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to small number of users.
+Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to small number of users. For example, a superuser could do
+```sh
+sudo ls /root
+```
 
-Give an example.
 
 
 
@@ -1707,58 +1709,31 @@ Optionally, for an extra challenge, there are ways to accomplish this in one lin
 
 `echo "one"; echo "two"; echo "three"`
 
-One useful trick you can do with redirection operators is suppress error messages. Say you have a command that produces lots of output, like searching through every sub-directory a big directory with `find`, and sometimes that command produces errors, for example when `find` tries to search a directory for which you don't have permissions. If you want to just focus on the normal output, and suppress all errors that may result, add '2>/dev/null' to the end of your command. For example: `find . filename 2>/dev/null`. To learn more about what the number two stands for, and what `/dev/null` is, read this reference on TTY streams: <link TODO>
+One useful trick you can do with redirection operators is suppress error messages. Say you have a command that produces lots of output, like searching through every sub-directory a big directory with `find`, and sometimes that command produces errors, for example when `find` tries to search a directory for which you don't have permissions. If you want to just focus on the normal output, and suppress all errors that may result, add '2>/dev/null' to the end of your command. For example: 
+```sh
+find . filename 2>/dev/null
+```
+To learn more about what the number two stands for, and what `/dev/null` is, read this reference on TTY streams: <link TODO>
 
 
 <question 5>
 
 
 
-## `vim`, Regular Expressions, and `find`
 
-### `vim`
 
-`vim` is a program that is used to edit files, and hopefully it will be your new best friend! To create a file with `vim` just type:
+> ### `bash` Globbing vs Regular Expressions
 
+We mentioned globbing earlier as a way to do pattern matching on the command line (`bash`). It can be used with many shell commands. The `*` wildcard in the pattern can match any string. For example, if I wanted to find a file with the string `spekter` in it, but there could be other text before and after the literal characters `spekter`, then I could use `*spekter*`. This means, "Match zero or more of any character, then match the literal string 'spekter', then match zero or more of any character." Or more casually, "Search for 'spekter' and I don't care if there is anything else before or after." This would match any of the following:
 ```sh
-vim mynewfile.txt
+spekter
+spekters
+allspekters
 ```
 
-To edit a file that is already created it's the same procedure - just make sure not to misspell the file's name in the command or you'll create a new file with that spelling.
+Regular expressions are used to search text. They can help you find something on your computer and can be used in your programs to make handling textual data easier. Like 'vim' earlier, regular expressions (or "regex") are a topic so big they have their own dedicated guides. For now we'll just cover one function of a regular expression: the "*" ("star") wildcard. To use a regular expression, the expression is compared to a piece of text. The regex is a string of text too; some symbols mean what they literally represent, like alphanumeric characters, while other special characters or substrings in the regex (often punctuation characters) have dynamic meanings, like 
 
-`vim` works a little different than editors or word processors you may have encountered before. `vim` has two "modes"; one for reading and scrolling through a file called "command mode", and another for making changes to the file called "insert mode". Some keystrokes are only available in a certain mode, or do different things according to which mode you're in. By default `vim` starts in command mode. Once you are in `vim` the main keystrokes to editing a file are:
-
-- `i` - This puts you in insert mode to enter and edit text like you normally would in any other text editor or word processor.
-
-- `esc` - Hitting the escape key will take you out of insert mode and into command mode. 
-
-- `:w` - This keystroke will save the file. `w` stands for "write".
-
-- `:q!` - To quit without saving. Did you edit a file and don't want to commit that change? This keystroke will exit 'vim' and _not_ save your file.
-
-- `:q` - This keystroke will quit `vim`. `:q` will not work unless you have saved your file or you have made no changes whatsoever. You can also do `:wq` as a shortcut to save the file and quit right away.
-
-- `dd` - When you are in command mode (_not_ in insert mode) this will delete an entire line. (Make sure your cursor is on the line you want to delete.)
-
-- `u` - If you make changes that you didn't mean to, you can press `u` for "undo". And if you undo too many things you can press `ctrl+r` to "redo".
-
-- `0` - A zero will take you to the beginning of a line.
-
-- `$` - The dollar sign will take you to the end of a line.
-
-There is a _lot_ that `vim` can do, too much to list it all here. By the end of this lesson we will will introduce a few more commands that you will find to be helpful. Do a search on the internet to learn more! `vim` is a popular and widely used tool, and there are many resources on it, even whole books. You can also check out `vimtutor`, a command line tutorial that comes with most `vim` installs:
-
-```sh
-vimtutor
-```
-
-TASK: In your home directory there is a folder called `editme`, and inside there is a file called `editme.txt`. Open that up in `vim`. Delete lines 4 and 5 and add two more lines of anything you would like at the end of the file. Don't forget to save.
-
-> ### Regular Expressions
-
-Regular expressions are used to search text. They can help you find something on your computer and can be used in your programs to make handling textual data easier. Like 'vim' earlier, regular expressions (or "regex") are a topic so big they have their own dedicated guides. For now we'll just cover one function of a regular expression: the "*" ("star") wildcard. To use a regular expression, the expression is compared to a piece of text. The regex is a string of text too; some symbols mean what they literally represent, like alphanumeric characters, while other special characters or substrings in the regex (often punctuation characters) have dynamic meanings, like the `*` wildcard. In the case of `*`, it means that this part of the regex can match any string. 
-
-Let's say I wanted to find a file with the word `spekter` in it, but there could be other text before and after the literal characters `spekter`. This is the classic use for the `*` wildcard. Using `*`, I could search using the regex `*spekter*`. This means, "Match zero or more of any character, then match the literal string 'spekter', then match zero or more of any character." Or more casually, "Search for 'spekter' and I don't care if there is anything else before or after."
+L
 
 There are other wildcards besides from the `*` that do different things, such as to match a single character, and you can go further to mix the way wildcards work with specific selections of characters or even substrings. To learn about how powerful regular expressions are check out these sites:
 
@@ -1919,3 +1894,43 @@ Outside of the copy:
 - External links load in the current context; should pop new window/tab
 - cowsay and fortune are not included in the current scenario package
 - I recall being able to complete the final task, but Damiana reports being unable to find the final file - verify existence?
+
+## `vim`, Regular Expressions, and `find`
+
+### `vim`
+
+`vim` is a program that is used to edit files, and hopefully it will be your new best friend! To create a file with `vim` just type:
+
+```sh
+vim mynewfile.txt
+```
+
+To edit a file that is already created it's the same procedure - just make sure not to misspell the file's name in the command or you'll create a new file with that spelling.
+
+`vim` works a little different than editors or word processors you may have encountered before. `vim` has two "modes"; one for reading and scrolling through a file called "command mode", and another for making changes to the file called "insert mode". Some keystrokes are only available in a certain mode, or do different things according to which mode you're in. By default `vim` starts in command mode. Once you are in `vim` the main keystrokes to editing a file are:
+
+- `i` - This puts you in insert mode to enter and edit text like you normally would in any other text editor or word processor.
+
+- `esc` - Hitting the escape key will take you out of insert mode and into command mode. 
+
+- `:w` - This keystroke will save the file. `w` stands for "write".
+
+- `:q!` - To quit without saving. Did you edit a file and don't want to commit that change? This keystroke will exit 'vim' and _not_ save your file.
+
+- `:q` - This keystroke will quit `vim`. `:q` will not work unless you have saved your file or you have made no changes whatsoever. You can also do `:wq` as a shortcut to save the file and quit right away.
+
+- `dd` - When you are in command mode (_not_ in insert mode) this will delete an entire line. (Make sure your cursor is on the line you want to delete.)
+
+- `u` - If you make changes that you didn't mean to, you can press `u` for "undo". And if you undo too many things you can press `ctrl+r` to "redo".
+
+- `0` - A zero will take you to the beginning of a line.
+
+- `$` - The dollar sign will take you to the end of a line.
+
+There is a _lot_ that `vim` can do, too much to list it all here. By the end of this lesson we will will introduce a few more commands that you will find to be helpful. Do a search on the internet to learn more! `vim` is a popular and widely used tool, and there are many resources on it, even whole books. You can also check out `vimtutor`, a command line tutorial that comes with most `vim` installs:
+
+```sh
+vimtutor
+```
+
+TASK: In your home directory there is a folder called `editme`, and inside there is a file called `editme.txt`. Open that up in `vim`. Delete lines 4 and 5 and add two more lines of anything you would like at the end of the file. Don't forget to save.
