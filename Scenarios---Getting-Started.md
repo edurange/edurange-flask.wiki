@@ -1812,24 +1812,6 @@ fortune | cowsay
 
 You might not use `fortune` or `cowsay` much in your security work, but pipes will be unavoidable.
 
-### More `vim`
-
-There are a few more useful commands in `vim` that might help you up ahead.
-
-If you want to open up multiple files at the same time you can do:
-
-```sh
-vim fileone filetwo.c filethree.h filefour.cc
-```
-
-You can also open up another file or create a new file while you are still in `vim` with:
-
-```sh
-:e anotherfile.js
-```
-
-With multiple files open, you can jump from file to file with the `:n` and `:prev` keystrokes.
-
 
 
 ## Final Mission
@@ -1929,6 +1911,26 @@ vimtutor
 ```
 
 TASK: In your home directory there is a folder called `editme`, and inside there is a file called `editme.txt`. Open that up in `vim`. Delete lines 4 and 5 and add two more lines of anything you would like at the end of the file. Don't forget to save.
+
+### More `vim`
+
+There are a few more useful commands in `vim` that might help you up ahead.
+
+If you want to open up multiple files at the same time you can do:
+
+```sh
+vim fileone filetwo.c filethree.h filefour.cc
+```
+
+You can also open up another file or create a new file while you are still in `vim` with:
+
+```sh
+:e anotherfile.js
+```
+
+With multiple files open, you can jump from file to file with the `:n` and `:prev` keystrokes.
+
+
 
 Information on regular expressions
 [regexone.com](https://regexone.com)
