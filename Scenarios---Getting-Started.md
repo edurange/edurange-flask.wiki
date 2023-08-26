@@ -1567,7 +1567,7 @@ TASK: `cd` into your home directory and then type `ls` and you will see a direct
 
 ### `sudo`
 
-Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to small number of users. For example, a superuser could do
+Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to a small number of users. For example, a superuser could do
 ```sh
 sudo ls /root
 ```
