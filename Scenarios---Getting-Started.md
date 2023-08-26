@@ -1731,7 +1731,7 @@ spekters
 allspekters
 ```
 
-On the other hand, regular expressions are used to search text. They can help you find something on your computer in a file and can be used in your programs to make handling textual data easier. Regular expressions (or "regex") is a big topic in itself and is important for using the command `grep`. globbing and regex are both used for pattern matching, but they are not the same, so don't mix them up. In particular, '*' in a regex has a completely different meaning and is not a wildcard.
+On the other hand, regular expressions are used to search text. They can help you find something on your computer in a file and can be used in your programs to make handling textual data easier. Regular expressions (or "regex") is a big topic in itself and is important for using the command `grep`. Globbing and regex are both used for pattern matching, but they are not the same, so don't mix them up. In particular, '*' in a regex has a completely different meaning from that in globbing and is not a wildcard.
 
 There are other wildcards besides from the `*` that do different things, such as to match a single character, and you can go further to mix the way wildcards work with specific selections of characters or even substrings. 
 
