@@ -1722,7 +1722,7 @@ To learn more about what the number two stands for, and what `/dev/null` is, rea
 
 
 
-> ### `bash` Globbing vs Regular Expressions
+### Shell Globbing vs Regular Expressions
 
 We mentioned globbing earlier as a way to do pattern matching on the command line (`bash`). It can be used with many shell commands, e.g. `ls`, `cat`. The `*` wildcard in the pattern can match any string. For example, if I wanted to find a file with the substring `spekter` in it, then I could use `*spekter*`. This means, "Match zero or more characters before, then match the literal string 'spekter', then match zero or more characters after." Or more casually, "Search for 'spekter' and I don't care if there is anything else before or after." This would match any of the following:
 ```sh
