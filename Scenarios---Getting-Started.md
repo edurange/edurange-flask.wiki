@@ -1724,26 +1724,21 @@ To learn more about what the number two stands for, and what `/dev/null` is, rea
 
 > ### `bash` Globbing vs Regular Expressions
 
-We mentioned globbing earlier as a way to do pattern matching on the command line (`bash`). It can be used with many shell commands. The `*` wildcard in the pattern can match any string. For example, if I wanted to find a file with the string `spekter` in it, but there could be other text before and after the literal characters `spekter`, then I could use `*spekter*`. This means, "Match zero or more of any character, then match the literal string 'spekter', then match zero or more of any character." Or more casually, "Search for 'spekter' and I don't care if there is anything else before or after." This would match any of the following:
+We mentioned globbing earlier as a way to do pattern matching on the command line (`bash`). It can be used with many shell commands, e.g. `ls`, `cat`. The `*` wildcard in the pattern can match any string. For example, if I wanted to find a file with the substring `spekter` in it, then I could use `*spekter*`. This means, "Match zero or more characters before, then match the literal string 'spekter', then match zero or more characters after." Or more casually, "Search for 'spekter' and I don't care if there is anything else before or after." This would match any of the following:
 ```sh
 spekter
 spekters
 allspekters
 ```
 
-Regular expressions are used to search text. They can help you find something on your computer and can be used in your programs to make handling textual data easier. Like 'vim' earlier, regular expressions (or "regex") are a topic so big they have their own dedicated guides. For now we'll just cover one function of a regular expression: the "*" ("star") wildcard. To use a regular expression, the expression is compared to a piece of text. The regex is a string of text too; some symbols mean what they literally represent, like alphanumeric characters, while other special characters or substrings in the regex (often punctuation characters) have dynamic meanings, like 
+On the other hand, regular expressions are used to search text. They can help you find something on your computer in a file and can be used in your programs to make handling textual data easier. Regular expressions (or "regex") is a big topic in itself and is important for using the command `grep`. globbing and regex are both used for pattern matching, but they are not the same, so don't mix them up. In particular, '*' in a regex has a completely different meaning and is not a wildcard.
 
-L
+There are other wildcards besides from the `*` that do different things, such as to match a single character, and you can go further to mix the way wildcards work with specific selections of characters or even substrings. 
 
-There are other wildcards besides from the `*` that do different things, such as to match a single character, and you can go further to mix the way wildcards work with specific selections of characters or even substrings. To learn about how powerful regular expressions are check out these sites:
-
-[regexone.com](https://regexone.com)
-
-[regexr.com](https://regexr.com)
 
 ### `find`
 
-This leads us to `find`. `find` is a very helpful tool that you can use to find things on your computer. Take a moment to peruse the man page for `find`. (`man find`) Get an idea of how it is used.
+Another command that can use globbing is `find`. `find` is a very helpful tool that you can use to find things on your computer. Take a moment to peruse the man page for `find`. (`man find`) Get an idea of how it is used.
 
 An example as discussed earlier:
 
@@ -1753,7 +1748,7 @@ find . -type f -iname *spekter*
 
 What you see is the command `find`.
 
-- The `.` parameter is a path that tells `find` where we want to search; in this case it's the current working directory. (Remember the dot is shorthand for the directory where you are. We could also type in `/Documents` or a full path from the root `/`. Wherever you need to search.
+- The `.` parameter is a path that tells `find` where to start the search; in this case it's the current working directory. (Remember the dot is shorthand for the directory where you are. We could also type in `/Documents` or a full path from the root `/`. Wherever you need to search.
 
 - The parameter `-type` tell `find` that you want to find a specific type of object. In this case, the following parameter `f` stands for a regular file.
 
@@ -1934,3 +1929,8 @@ vimtutor
 ```
 
 TASK: In your home directory there is a folder called `editme`, and inside there is a file called `editme.txt`. Open that up in `vim`. Delete lines 4 and 5 and add two more lines of anything you would like at the end of the file. Don't forget to save.
+
+Information on regular expressions
+[regexone.com](https://regexone.com)
+
+[regexr.com](https://regexr.com)
