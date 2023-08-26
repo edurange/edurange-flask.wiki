@@ -1581,7 +1581,7 @@ Not all files appear as they really are. Just because you see a file named `iman
 
 ### `file`
 
-To find out what a file really is regardless of its extension, try `file`. Check out the man page using `man file`. What type of options are there with `file`? Now let's test it. Type `q` to get out of the man page.
+To find out what a file really is regardless of its extension, you could examine the bytes, but `file` can often do this for us. Check out the man page using `man file`. What type of options are there with `file`? Now let's test it. Type `q` to get out of the man page.
 
 There are 2 files in a directory called `toLearn`, under your home directory. One is called `cat.jpg` and the other is `dog.jpg`.
 
