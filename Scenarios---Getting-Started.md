@@ -1393,7 +1393,7 @@ A shell is a program that allows you to interact with the OS in text mode, also 
 Graphical user interfaces (GUI) are generally designed to not let the user make a mistake. However, they can sometimes restrict the user beyond that requirement. Text-based interfaces often allow you to make more mistakes, but they give you more freedom.
 To get into the guts of your computer and really learn how to control it we will learn how to use the command line through a terminal. Learning to use the command line is your first goal in this adventure.
 
-More reasons why you should you learn the command line
+More reasons why you should you learn the command line:
 
 - You gain greater control over the system (computer) because you have more options.
 
@@ -1421,9 +1421,9 @@ Linux folders and files are arranged a tree structure, where the root node is th
 
 ### root has more than one meaning
 
-In a Linux system, control over the root node is protected by restricting it to a single user. Naturally, early systems engineers chose to call this user `root`, which became a convention. Because this user has control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. On Windows, this user is generally called administrator, but the name can be changed. With both the root user and root node being important parts of system operation, you'll come across ambiguities sometimes. 
+In a Linux system, control over the root node is protected by restricting it to a single user. Early systems engineers chose to call this user `root`, which became a convention. Because this user has control of the root node, and thus anything stored on the system at all, the root user became the de facto authority over most things security-related. (On Windows, this user is instead called administrator by default, but the name can be changed.)
 
-The root, signified by just `/`, is the beginning of all the system's files. But if you were to log in as the root user, your home directory - where you can save files - would be the folder `/root`, not the root node, `/`. The `/root` folder is not to be confused with the `/`, the beginning of the path to all the files. When a user logs in, their directory is set to their home directory. For other users, their home directories are found in `/home/` e.g. if you were logged in as the user `student` your home directory would typically be `/home/student`.
+With both the root user and root node being important vocabulary for system administration, you'll come across ambiguities sometimes. The root, signified by just `/`, is the beginning of all the system's files. But if you were to log in as the root user, your home directory - where you can save files - would be the folder `/root`, not the root node, `/`. The `/root` folder is not to be confused with the `/`, the beginning of the path to all the files.
 
 ### Important
 
@@ -1450,7 +1450,7 @@ cd ../
 
 The first command sends you to the root of your entire file system.
 
-The second command sends you to the user root folder, but notice that you don't have permissions to `cd` to that directory.
+The second command sends you to the root user's home directory, but notice that you don't have permissions to `cd` to that directory.
 
 The third command sends you to the default location, your home directory, because no path was specified with the command.
 
@@ -1472,7 +1472,7 @@ ls
 
 <question 2>
 
-There are parameters and options you can give a command. What if you wanted to both list the permissions of a file and find hidden files? (Yes, there are hidden files!)
+There are parameters and options you can give a command to change how it behaves. What if you wanted to both list the permissions of a file and find hidden files? (Yes, there are hidden files!)
 
 Now type:
 
@@ -1484,7 +1484,7 @@ Then hit enter.
 
 That's a lot of info! What you see are all the files and directories in the directory (folder) where you are currently working.
 
-- The first column is a string of characters indicating the type of file followed by its permissions. A `–` at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based for the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.) The `chmod` command can be used to change the permissions.
+- The first column is a string of characters indicating the type of file followed by its permissions. A `–` at the beginning means a regular file. `d` is a directory (folder). `l` is a link. The rest of the string is either `-` or `r`, `w`, and `x`. `r` here stands for "read", `w` for "write" and `x` for "execute". `-` in the position of one of the letters means that type of permission is denied. Permissions can be set based for the user owning the file, users in the group owning the file, or all other users, and so the permission string repeats each `rwx` three times. (Finer control over permissions is possible, but those details are not displayed by `ls`.)
 
 - The second column is the number of links or sub-directories in the directory, if this file is a directory. (In Linux, we tend to think of all things as files; even directories are just a special type of file.)
 
@@ -1498,16 +1498,15 @@ That's a lot of info! What you see are all the files and directories in the dire
 
 - And finally, the file name in the seventh column, on the far right.
 
-#### globbing with ls
+#### globbing with `ls`
 
-If there are a lot of files in a directory, it can be useful to restrict `ls` to a subset that match a pattern. This is called globbing. For example, if
-you are only interested in files with the extension `.jpg`, you can use
+If there are a lot of files in a directory, it can be useful to restrict what `ls` looks at to a subset that match a pattern. This is called globbing. For example, if you are only interested in files with the extension `.jpg`, you can use:
 
 ```sh
 ls *.jpg
 ```
 
-This will be discussed below.
+This will be discussed in detail below.
 
 ### Man Pages
 
@@ -1529,6 +1528,8 @@ Remember how we typed `ls -la`? Let's learn what `-l` and `-a` do!
 
 To search inside a man page, you can use `/`; type `/-l` and hit enter. You should see the page move to the first occurrence of `-l` found and that `-l` is highlighted. You can jump to the next matching result by hitting `n` (which stands for "next"). Press `n` until you see `-l` highlighted at the beginning of the line; this is where the option is defined and will be above the line for `-L`. The "long" listing option shows results with details in columns as seen in the earlier exercise.
 
+If you don't see it highlighted, you may have typed something by mistake, or your console colors may not be set up properly. Try retyping `/-l`.
+
 #### Find "-a"
 
 Type `/-a` and hit enter. Hit `n` till you can't go any further. Now hit `b` (which stands for "back") until you find the entry for `-a` which is above `-A`. The explanation on the man page might be a little terse. Remember when we mentioned that files can be hidden? By default, `ls` ignores file names that start with `.`. The "all" option specifies that files that start with `.` like `.bashrc` (which are typically hidden) should be displayed.
@@ -1540,15 +1541,13 @@ When in a man page and you need to get out, just type `q`.
 
 TASK: Open the man page for `mv`. Can you give a brief description of what the command `mv` does?
 
-If you don't see it highlighted, you may have typed something by mistake, or your console colors may not be set up properly. Try retyping `/-l`.
-
 <question 3>
 
 ### Tip: command and file name completion
 
-Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, you can hit tab, and the shell will try to complete it. The nice thing is that if the completion is not unique, the shell will only complete to the point of ambiguity.
+If you are typing a long filename or path, you can hit tab, and the shell will try to complete it. If the completion is not unique, the shell will only complete to the point of ambiguity. And unlike auto-correct, tab completion only happens when you ask for it.
 
-A note on filenames: Using spaces in a filename does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, including tab completion, but it is better not to create the problem in the first place.
+A note on filenames: Using spaces in a filename does not play well with the shell because the shell will try to interpret space-separated strings as separate names or command parameters. There are various solutions to handle this, including tab completion, but it is better not to create the problem in the first place.
 
 
 ### `pwd`
@@ -1568,10 +1567,7 @@ TASK: `cd` into your home directory and then type `ls` and you will see a direct
 
 ### `sudo`
 
-Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to a small number of users. For example, a superuser could do
-```sh
-sudo ls /root
-```
+Access to some commands and files may need to be restricted, but as we said logging in as root gives the user permissions to do anything. The way to manage this safely is with sudo (which stands for "superuser do"). This gives unprivileged users access to privileged commands. The use of `sudo` is usually restricted to a small number of users referred to as superusers.
 
 
 
@@ -1582,9 +1578,9 @@ Not all files appear as they really are. Just because you see a file named `iman
 
 ### `file`
 
-To find out what a file really is regardless of its extension, you could examine the bytes, but `file` can often do this for us. Check out the man page using `man file`. What type of options are there with `file`? Now let's test it. Type `q` to get out of the man page.
+To find out what a file really is regardless of its extension, you could examine the bytes, but `file` can often do this for us automatically. Check out the man page using `man file`. What type of options are there with `file`? Now let's test it. Type `q` to get out of the man page.
 
-There are 2 files in a directory called `toLearn`, under your home directory. One is called `cat.jpg` and the other is `dog.jpg`.
+There are two files in a directory called `toLearn`, under your home directory. One is called `cat.jpg` and the other is `dog.jpg`.
 
 Both look like JPEG images, right? But if you type in `ls -l` you will notice that one is a lot larger in size than the other. One is about 25,000 bytes whereas the other is only about 20. Let's see what is really going on.
 
@@ -1651,7 +1647,7 @@ Case sensitivity means that lower case characters are considered different than 
 
 `touch` is a command that "touches" a file. If the file exists `touch` updates its modified date. If the file does not exist, then an empty file will be created at that location. As always, `man touch` to learn more.
 
-### echo
+### `echo`
 
 `echo` is a simple and versatile command. It can evaluate an expression and write it to the terminal standard output (STDOUT, which we'll explain further below). You can use this in many different ways. A simple example is where the expression is a string literal.
 
@@ -1700,7 +1696,7 @@ cat newfile >> secondfile
 cat secondfile
 ```
 
-You can see the contents of `newfile` appended to the end of `secondfile` whereas if you `cat` `newfile` it will still only have what we wrote to it earlier.
+You can see the contents of `newfile` appended to the end of `secondfile` whereas if you `cat newfile` it will still only have what we wrote to it earlier.
 
 TASK: There is a directory in your home called `textfiles`. Inside are three files; append them all to a new file called `alltogether.txt` in your home directory.
 
@@ -1710,10 +1706,14 @@ Optionally, for an extra challenge, there are ways to accomplish this in one lin
 
 `echo "one"; echo "two"; echo "three"`
 
-One useful trick you can do with redirection operators is suppress error messages. Say you have a command that produces lots of output, like searching through every sub-directory a big directory with `find`, and sometimes that command produces errors, for example when `find` tries to search a directory for which you don't have permissions. If you want to just focus on the normal output, and suppress all errors that may result, add '2>/dev/null' to the end of your command. For example: 
+### Tip: Use Redirection to Filter Output Streams
+
+One useful trick you can do with redirection operators is suppress error messages. Say you have a command that produces lots of output, like searching through every sub-directory a big directory with `find`, and sometimes that command produces errors, for example when `find` tries to search a directory for which you don't have permissions. If you want to just focus on the normal output, and suppress all errors that may result, add '2>/dev/null' to the end of your command. For example:
+
 ```sh
 find . filename 2>/dev/null
 ```
+
 To learn more about what the number two stands for, and what `/dev/null` is, read this reference on TTY streams: <link TODO>
 
 
@@ -1726,6 +1726,7 @@ To learn more about what the number two stands for, and what `/dev/null` is, rea
 ### Shell Globbing vs Regular Expressions
 
 We mentioned globbing earlier as a way to do pattern matching on the command line (`bash`). It can be used with many shell commands, e.g. `ls`, `cat`. The `*` wildcard in the pattern can match any string. For example, if I wanted to find a file with the substring `spekter` in it, then I could use `*spekter*`. This means, "Match zero or more characters before, then match the literal string 'spekter', then match zero or more characters after." Or more casually, "Search for 'spekter' and I don't care if there is anything else before or after." This would match any of the following:
+
 ```sh
 spekter
 spekters
@@ -1837,6 +1838,7 @@ Undefined/under-defined vocabulary:
 - sudo
 - path
 - string/text vocabulary like truncate, catenate, append, etc.
+- cat
 
 
 Application not demonstrated:
@@ -1846,6 +1848,7 @@ Application not demonstrated:
 
 Missing concepts:
 
+- shell
 - everything is a file
 - permissions
 - sudoers
@@ -1853,6 +1856,7 @@ Missing concepts:
 - tab completion
 - escaping whitespace and other special characters
 - relative vs absolute paths
+- superuser
 
 
 Inconsistent styling:
@@ -1875,7 +1879,26 @@ Outside of the copy:
 - cowsay and fortune are not included in the current scenario package
 - I recall being able to complete the final task, but Damiana reports being unable to find the final file - verify existence?
 
-Removed for another scenario:
+Removed for rework/reordering:
+
+When a user logs in, their directory is set to their home directory. For other users, their home directories are found in `/home/` e.g. if you were logged in as the user `student` your home directory would typically be `/home/student`.
+
+The `chmod` command can be used to change the permissions.
+
+Original:
+
+### Tip: command and file name completion
+
+Autocompletion can be very annoying, but filename completion can be very useful and save time. If you are typing a long filename or path, you can hit tab, and the shell will try to complete it. The nice thing is that if the completion is not unique, the shell will only complete to the point of ambiguity.
+
+A note on filenames: Using spaces in a filename does not play well with the shell because the shell will try to interpret it as separate names. There are various solutions to handle this, including tab completion, but it is better not to create the problem in the first place.
+
+For example, a superuser could do
+```sh
+sudo ls /root
+```
+
+
 
 ## `vim`, Regular Expressions, and `find`
 
