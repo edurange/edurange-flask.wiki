@@ -1,6 +1,7 @@
 - [Full Text](#full-text) - The current copy in use.
 - [Edit Version](#edit-version) - A raw edit including proofreading marks, commentary.
 - [Draft Version](#draft-version) - The proposed draft with edits integrated. [latest version]
+- [Review Notes](#review-notes) - Notes and discussion on proposed changes.
 
 
 
@@ -1824,6 +1825,8 @@ TASK: Our intelligence indicates that somewhere in your computer is an image fil
 
 <question 7>
 
+
+
 # Review Notes
 
 Undefined/under-defined vocabulary:
@@ -1871,6 +1874,8 @@ Outside of the copy:
 - External links load in the current context; should pop new window/tab
 - cowsay and fortune are not included in the current scenario package
 - I recall being able to complete the final task, but Damiana reports being unable to find the final file - verify existence?
+
+Removed for another scenario:
 
 ## `vim`, Regular Expressions, and `find`
 
