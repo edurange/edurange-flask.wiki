@@ -15,10 +15,6 @@ short:
 - Strive for readability and keep junior programmers in mind.
 - Though maintainers and linters have the authority, you may challenge them if you
   have good reason to do so.
-- Add a suitable linter configuration to your project if it does not have one.
-  You can take inspiration from well-established Python lab projects such as
-  [in-toto](https://github.com/in-toto/in-toto) and
-  [TUF](https://github.com/theupdateframework/tuf).
 - If you are familiar with auto-formatters such as `yapf`, `black`, `autopep8`,
   etc. feel free to share a config file that adheres to this guidelines
   document. :)
